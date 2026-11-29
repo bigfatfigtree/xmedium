@@ -1231,6 +1231,43 @@ dict(slug="what-should-be-on-a-small-business-homepage", cat="Marketing", cover=
 <p>So, what should be on a small business homepage? Say what you do, who it is for, and where you work in the first screen. Give one clear next step. Show proof before promises. Name the main services in the customer&rsquo;s words, answer the questions they always ask, and make contact effortless. That is the whole list. Everything else on the page should have to argue its way in.</p>
 """),
 
+dict(slug="how-do-customers-find-local-businesses-now", cat="Marketing", cover=False,
+     title="How Do Customers Find Local Businesses Now?",
+     dek="Search, maps, and AI answers have replaced the phone book and the walk-by. A local business is found in all three the same way: clear pages, an accurate map profile, and proof other people can check.",
+     date="November 29, 2026", iso="2026-11-29", mins=5,
+     hero=("layers", "collage-work"),
+     pull="A customer no longer finds you in one place. They find the version of you that search, maps, and AI answers can read, check, and repeat.",
+     answer="Customers find local businesses in three places now: search results, map listings, and AI answers that pull from both. A business shows up in all three the same way: clear pages that say what it does and where, an accurate map profile, and reviews and mentions other sites can check.",
+     takeaways=[
+       "Customers find you in search, on maps, and inside AI answers. All three read the same signals.",
+       "Your map profile and your website have to agree: same name, same services, same place, same hours.",
+       "Reviews and mentions on other sites are the proof machines repeat. Without them, you are a claim with no source."],
+     faq=[
+       ("How do customers find local businesses now?",
+        "Most start with a search or a map lookup for what they need near where they are, and many now read an AI answer first that summarizes a few businesses. Word of mouth still matters, but it is usually checked against what search, maps, and reviews show before anyone calls."),
+       ("Why does my business not show up in AI answers?",
+        "AI answers are built from pages and listings the system can read and cross-check. If your site does not say plainly what you do and where you work, your map profile is thin or inconsistent, and few other sites mention you, there is not enough clear material to cite you with confidence."),
+       ("What is the first thing a local business should fix?",
+        "Make the basics agree everywhere: your name, address, phone, hours, and services should read the same on your website, your map profile, and the main directories. Then make sure each main service has its own clear page on your site.")],
+     keys=["how customers find local businesses", "local search", "Google Business Profile", "AI search", "local SEO", "map listings", "local business marketing", "AI answers"],
+     body="""
+<p>A generation ago, a local business was found in a small number of ways: a sign on the street, a listing in the phone book, an ad in the local paper, and a recommendation from a neighbor. All four still exist in some form, but none of them is where most customers start now. The start has moved to a phone, and it usually takes less than a minute.</p>
+<p>That change is easy to describe and easy to underestimate. The customer has not changed what they want: the right business, near them, that they can trust, at a moment they are ready to act. What changed is the machinery between the wanting and the finding. That machinery now has three layers, and a business has to be readable in all three.</p>
+<h2>Where do customers actually start?</h2>
+<p>The first layer is ordinary search. A customer types or says what they need and where: a service, a town, sometimes just &ldquo;near me.&rdquo; The second layer is the map. For anything local, the map listing is often the real result page: the name, the rating, the hours, the photos, and the button to call or get directions, all without visiting a website at all. The third layer is newer. An AI answer now sits above or instead of the list, naming a few businesses in plain sentences and giving reasons. We covered how that layer changed search in <a href="/magazine/is-seo-dead/">whether SEO is dead and what AI search actually changed</a>: people still search, but the answer is increasingly written for them from sources a machine chose to trust.</p>
+<p>Most customers move through more than one layer without noticing. They read the AI answer, check the map listing it named, glance at the reviews, and then, if the business still looks right, visit the site to confirm the detail. A business can win the first layer and lose the sale in the second, which is why being found is no longer a single listing to fix. It is a chain, and the chain breaks at its weakest link.</p>
+[[pull]]
+<h2>What do search, maps, and AI answers read?</h2>
+<p>All three layers read roughly the same signals, which is the good news in this piece. They read your own pages first: does your site say, in plain words, what you do, who it is for, and where you work, with a separate clear page for each main service? They read your map profile: is the name, address, phone, hours, and category accurate and complete? And they read what other people say about you: reviews, mentions, and listings on other sites that confirm the same facts.</p>
+<p>Consistency is the quiet signal underneath all of it. When your website says one set of hours, your map profile says another, and a directory carries an old phone number, a human might forgive it. A machine reads it as uncertainty, and uncertain businesses get recommended less. The fix is unglamorous and entirely in your control: one true version of the basic facts, repeated the same way everywhere you appear. Our <a href="/ai-marketing-consulting/">AI marketing consulting page</a> makes the same point from the other side: AI systems can only repeat what they can read clearly and check against another source.</p>
+<h2>Why do reviews carry so much weight?</h2>
+<p>Because reviews are the one signal a business cannot simply write about itself. A rating, a run of recent comments in customers&rsquo; own words, and a business that replies like a person give search, maps, and AI answers something to cite that is not your own claim. That is why we treat reviews as a working system rather than a happy accident in <a href="/magazine/how-to-get-more-google-reviews/">how to get more Google reviews</a>: ask at the right moment, make it take under a minute, ask every customer, and answer each review.</p>
+<p>Mentions work the same way at one remove. A local paper, a partner, a directory, or a creator who names your business and links to it gives the machinery a second source for the same facts. No single mention changes much. A steady pattern of them is what turns a business from a name on a map into the answer a system reaches for first in its category and its town.</p>
+<h2>What should a local business do first?</h2>
+<p>Start with agreement. Check your website, your map profile, and your main directory listings side by side and make the name, address, phone, hours, and services match exactly. Then check the pages: each main service should have its own page on your site, written in the words customers use, saying who it is for and where you do it. Then check the proof: are there recent reviews, are you replying to them, and does anything outside your own site mention you at all?</p>
+<p>That order matters. Advertising can send more people to the chain, but it cannot repair a weak link in it. A business that is clear, consistent, and confirmed by others will be found by search, shown by maps, and named by AI answers, because all three are reading the same honest record. How do customers find local businesses now? They find the version of you that the machines can read, check, and repeat. Make that version true, plain, and the same everywhere, and being found stops being luck.</p>
+"""),
+
 ]
 
 
