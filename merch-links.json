@@ -73,5 +73,45 @@
   },
   "trucker_wordmark": {
     "One size": "https://buy.stripe.com/bJe7sM6wdawvcP15sH9R615"
+  },
+  "bird": {
+    "S": "https://buy.stripe.com/28E14o5s9gUT9CPcV99R616",
+    "M": "https://buy.stripe.com/aFa7sM3k18on16jg7l9R617",
+    "L": "https://buy.stripe.com/eVqfZig6NdIH3er4oD9R618",
+    "XL": "https://buy.stripe.com/14AdRa07P7kjaGT3kz9R619",
+    "2XL": "https://buy.stripe.com/9B6fZif2J7kj3er6wL9R61a",
+    "3XL": "https://buy.stripe.com/5kQ9AUcUBfQPeX908n9R61b"
+  },
+  "wave": {
+    "S": "https://buy.stripe.com/3cI8wQ1bTfQP4iv3kz9R61c",
+    "M": "https://buy.stripe.com/00waEYg6NfQPbKX1cr9R61d",
+    "L": "https://buy.stripe.com/fZu7sM8El1ZZ9CP08n9R61e",
+    "XL": "https://buy.stripe.com/28EbJ25s96gfcP1f3h9R61f",
+    "2XL": "https://buy.stripe.com/3cI28scUBawv4ivcV99R61g",
+    "3XL": "https://buy.stripe.com/8x2aEY2fX7kjdT5bR59R61h"
+  },
+  "editorial": {
+    "S": "https://buy.stripe.com/4gM9AU5s9eML02f7AP9R61i",
+    "M": "https://buy.stripe.com/00w28s6wd6gf8yL9IX9R61j",
+    "L": "https://buy.stripe.com/3cI5kE5s9dIHdT58ET9R61k",
+    "XL": "https://buy.stripe.com/4gM7sM2fXgUT4iv2gv9R61l",
+    "2XL": "https://buy.stripe.com/dRmbJ2g6NdIHcP11cr9R61m",
+    "3XL": "https://buy.stripe.com/dRmaEY07PgUT2an1cr9R61n"
+  },
+  "pines": {
+    "S": "https://buy.stripe.com/6oUfZi9IpgUTg1d3kz9R61o",
+    "M": "https://buy.stripe.com/9B600k5s99sr16jdZd9R61p",
+    "L": "https://buy.stripe.com/dRm9AU1bTeMLeX95sH9R61q",
+    "XL": "https://buy.stripe.com/6oU5kE7Ah0VV02f1cr9R61r",
+    "2XL": "https://buy.stripe.com/bJe28s7Ah7kjcP1f3h9R61s",
+    "3XL": "https://buy.stripe.com/5kQeVe6wddIH3eraN19R61t"
+  },
+  "fuji": {
+    "S": "https://buy.stripe.com/bJe3cwf2JcED9CPcV99R61u",
+    "M": "https://buy.stripe.com/00w4gA7AhdIH2an7AP9R61v",
+    "L": "https://buy.stripe.com/6oU4gA7AhdIHg1d8ET9R61w",
+    "XL": "https://buy.stripe.com/cNidRabQx3433er5sH9R61x",
+    "2XL": "https://buy.stripe.com/8x228sdYFeML2an3kz9R61y",
+    "3XL": "https://buy.stripe.com/eVq9AU3k1dIH3er5sH9R61z"
   }
 }
