@@ -1268,6 +1268,42 @@ dict(slug="how-do-customers-find-local-businesses-now", cat="Marketing", cover=F
 <p>That order matters. Advertising can send more people to the chain, but it cannot repair a weak link in it. A business that is clear, consistent, and confirmed by others will be found by search, shown by maps, and named by AI answers, because all three are reading the same honest record. How do customers find local businesses now? They find the version of you that the machines can read, check, and repeat. Make that version true, plain, and the same everywhere, and being found stops being luck.</p>
 """),
 
+dict(slug="what-is-a-media-plan-for-a-small-business", cat="Advertising", cover=False,
+     title="What Is a Media Plan for a Small Business?",
+     dek="A media plan is a short, written decision about where your business will show up, what it will say, how often, and what it will spend, made before any money moves. It turns scattered ads into one plan you can judge.",
+     date="November 30, 2026", iso="2026-11-30", mins=6,
+     hero=("layers", "collage-home"),
+     pull="A media plan is not a bigger budget. It is the decision, written down, of where you will show up and what showing up is supposed to earn.",
+     answer="A media plan for a small business is a short written plan that names the audience, the channels, the message, the timing, and the budget before any money is spent. It says where the business will show up, how often, and what result each channel is expected to produce.",
+     takeaways=[
+       "A media plan is five decisions written down: audience, channels, message, timing, and budget.",
+       "Start with one or two channels you can run well and sustain, not every channel at once.",
+       "Judge the plan by customers and inquiries, not by clicks, reach, or a busy report."],
+     faq=[
+       ("What is a media plan for a small business?",
+        "It is a short written plan, usually one page, that names who you are trying to reach, which channels you will use, what you will say, when you will run it, and what you will spend. It is made before money moves, so every dollar has a job."),
+       ("How much should a small business spend on media?",
+        "Spend what you can sustain every week on the channels that reach your customers, and judge it by what a new customer is worth to you. A small, steady spend on one or two channels teaches you more than a large spend spread thin for one month."),
+       ("What is the difference between a media plan and an ad?",
+        "An ad is one message in one place. A media plan is the set of decisions behind every ad: the audience, the channels, the order, the timing, and the budget. Ads made without a plan usually compete with each other instead of adding up.")],
+     keys=["media plan", "small business advertising", "media planning", "advertising channels", "small business marketing", "paid media", "local advertising"],
+     body="""
+<p>Most small businesses do not buy advertising in any planned way. An offer arrives, a sales call lands well, a competitor runs something visible, and money goes out in separate decisions that never meet each other. At the end of the quarter there is a pile of invoices and no clear answer to a simple question: what did any of it add up to?</p>
+<p>A media plan is the fix for that pile. It is not a large document and it is not a bigger budget. It is a short set of decisions, written down before money moves, so that each ad, post, and placement is part of one effort instead of a series of guesses. This piece explains what goes into one and how a small business writes its own.</p>
+<h2>What goes into a media plan?</h2>
+<p>Five things, and none of them needs special software. First, the audience: one specific group of customers, described plainly, the people most likely to buy what you sell and able to reach you. Second, the channels: the one or two places that audience already pays attention, chosen on purpose. Third, the message: the single idea each channel will carry, stated the way we describe <a href="/magazine/what-makes-a-good-ad-for-a-local-business/">what makes a good ad for a local business</a>, one customer, one problem, one clear next step.</p>
+<p>Fourth, the timing: when each channel runs, how often, and for how long before anyone judges it. Fifth, the budget: what each channel gets, in writing, at a level the business can sustain. A plan that fits on one page and answers those five points is a real media plan. A plan that cannot answer them is a hope with a price attached.</p>
+[[pull]]
+<h2>How do you choose the channels?</h2>
+<p>Start where intent already exists. If customers search for what you sell by name, search comes first. If the offer is new, visual, or bought when people see it, social comes first. We laid out that choice in full in <a href="/magazine/should-a-small-business-advertise-on-google-or-social-media-first/">whether a small business should advertise on Google or social media first</a>: the channel follows the customer&rsquo;s state of mind, not the salesperson&rsquo;s pitch.</p>
+<p>Then apply the sustain test. A channel you can fund and run well every week for a quarter teaches you what a customer costs. A channel you sample for two weeks teaches you nothing you can trust, because the result is mostly noise. Most small businesses are better served by one channel run properly and a second added later than by four channels run thin at the same time. Local creators, local radio, and community sponsorships belong in the same comparison, judged by the same standard: can this reach our customers, and can we keep it up?</p>
+<h2>What does a media plan actually change?</h2>
+<p>It changes the conversation about results. Without a plan, every quiet week feels like a failure and every busy week feels like proof, and neither feeling is evidence. With a plan, the business agreed in advance what each channel was supposed to produce, how long the test runs, and what number ends it. The review at the end of the month becomes a short, factual discussion instead of an argument about impressions.</p>
+<p>It also changes what the money buys. Channels chosen together can carry the same message in the same words, so a customer who sees the business in two places hears one clear idea twice instead of two different ideas once. That repetition is how a small business starts to feel familiar in its market, and familiarity is what most local buying decisions quietly run on.</p>
+<p>Writing the plan is the first step of the <a href="/services/">Grow work</a> we do with clients: fix the offer, choose the channels on purpose, run the smallest honest test, and let the result set the next round of spending. The plan is reviewed whenever the offer, the market, or the budget changes, and at least once a quarter either way.</p>
+<p>So, what is a media plan for a small business? It is the page that turns advertising from a series of reactions into one decision you made on purpose: these customers, in these places, with this message, for this long, at this cost. Write that page before the next dollar goes out, and every dollar after it has something to answer to.</p>
+"""),
+
 ]
 
 
