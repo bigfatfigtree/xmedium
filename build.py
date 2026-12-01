@@ -1304,6 +1304,43 @@ dict(slug="what-is-a-media-plan-for-a-small-business", cat="Advertising", cover=
 <p>So, what is a media plan for a small business? It is the page that turns advertising from a series of reactions into one decision you made on purpose: these customers, in these places, with this message, for this long, at this cost. Write that page before the next dollar goes out, and every dollar after it has something to answer to.</p>
 """),
 
+dict(slug="is-email-marketing-still-worth-it", cat="Marketing", cover=False,
+     title="Is Email Marketing Still Worth It for a Small Business?",
+     dek="Social feeds rent you attention by the day. An email list is the one audience you actually own, and it still works when each message has one job, one reader in mind, and one clear next step.",
+     date="December 1, 2026", iso="2026-12-01", mins=6,
+     hero=("layers", "collage-work"),
+     pull="A social post rents attention for a day. An email list is an audience you can reach again without paying for the introduction twice.",
+     answer="Yes, if you have a list of people who asked to hear from you and something useful to send. Email reaches customers directly, costs little to run, and is not rented from a social platform. It works when each message has one clear job and one clear next step.",
+     takeaways=[
+       "Email is the one audience a small business owns. A social following can be taken away by a feed change.",
+       "Send less, with a point: one reader, one useful idea, and one clear next step in every message.",
+       "Judge email by replies, bookings, and sales, not by open rates alone."],
+     faq=[
+       ("Is email marketing still worth it for a small business?",
+        "Yes, when the list is made of people who asked to hear from you and the messages are useful. Email reaches customers directly, without paying a platform for each view, and it keeps working on a schedule you control."),
+       ("How often should a small business send email?",
+        "As often as you have something worth sending, and no more. For most small businesses that is once or twice a month to start. A steady, useful pace beats a weekly message with nothing in it."),
+       ("What should a small business put in an email?",
+        "One thing. A useful answer, a real update, a new offer, or a story from the work, followed by one clear next step. If an email tries to say five things, readers remember none of them.")],
+     keys=["email marketing", "small business marketing", "email list", "customer retention", "direct marketing", "marketing channels", "small business growth"],
+     body="""
+<p>Every few years someone declares email dead. The inbox is crowded, the argument goes, nobody reads anything, and social media is where attention lives now. Then a business loses reach when a platform changes its feed, or an account gets locked, and the owner discovers the difference between an audience they rent and an audience they own. The email list is the second kind.</p>
+<p>This is not nostalgia. Email still works for a small business for a plain reason: it goes directly to a person who asked to hear from you, in a place they check every day, without an algorithm deciding whether your message deserves to be seen. That does not make every email good. It makes the channel worth using well.</p>
+<h2>Why does email still work when social feeds change?</h2>
+<p>A social following is real, and it matters for discovery. We wrote about that balance in <a href="/magazine/how-often-should-a-small-business-post-on-social-media/">how often a small business should post on social media</a>: post steadily, on the platforms your customers actually use. But a following is held on borrowed ground. The platform sets the reach, changes the rules, and can show your post to a small share of the people who chose to follow you.</p>
+<p>An email list works differently. The addresses were given to you, usually in exchange for something: a purchase, a booking, a useful download, a visit that went well. When you send, the message lands in the inbox. Whether it gets opened is on the subject line and on whether your last few emails were worth opening. That is a fair test, and it is one you control.</p>
+[[pull]]
+<h2>What should a small business actually send?</h2>
+<p>One thing at a time. The emails that work for a small business are short and specific: an answer to a question customers keep asking, a change worth knowing about, a seasonal offer with a clear end, a story from a real job, or a simple reminder that you exist and are good at what you do. Each one is written to one reader, not to a list. A person can tell the difference in the first two lines.</p>
+<p>Every message also needs one clear next step, and only one. Book, reply, buy, read, or come in. That is the same discipline behind <a href="/magazine/what-makes-a-good-ad-for-a-local-business/">what makes a good ad for a local business</a>: one customer, one problem, one next step. An email that asks for three things usually gets none of them, because the reader has to do the work of choosing, and most readers will not.</p>
+<h2>How do you build a list without buying one?</h2>
+<p>Slowly, and from your own customers. Ask at the point where value has already been delivered: after a purchase, after a booking, at the counter, on the receipt, and on your website where a visitor is already reading. Your homepage should make that ask easy to find, which is one reason we count a clear signup among <a href="/magazine/what-should-be-on-a-small-business-homepage/">what should be on a small business homepage</a>. Offer a reason to join that is honest: first word on new work, useful notes, or offers that only go to the list.</p>
+<p>Do not buy addresses. A bought list is people who never asked you for anything, and they behave that way. They ignore, delete, and report, and those reports damage your ability to reach the people who did ask. A small list of real customers who open what you send is worth more than a large list of strangers, in the same way a smaller local audience is worth more than a large distant one.</p>
+<h2>How should you judge whether it is working?</h2>
+<p>By what readers do, not by what the report makes easy to count. Open rates are a rough signal and a weakening one, because mail apps now open messages on a reader&rsquo;s behalf. Replies, clicks to a real page, bookings, and sales are the numbers that tell the truth. If people reply to your emails, the channel is alive. If they buy after them, it is earning.</p>
+<p>Judge over a few sends, not one. A single quiet email can be timing. A pattern of silence across three or four useful, well aimed messages usually means the offer or the list needs work, not that email itself stopped working. Fix the message before you blame the medium.</p>
+<p>So, is email marketing still worth it for a small business? Yes, and for the oldest reason in marketing: it is a direct line to people who already raised a hand. Keep the list yours, send only when you have something worth saying, give each message one job, and measure what readers do. That is email as part of the <a href="/services/">Grow work</a> we run for clients, and it is the channel most likely to still be working for you after the next feed change.</p>
+"""),
 ]
 
 
