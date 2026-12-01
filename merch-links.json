@@ -138,5 +138,13 @@
   "XL": "https://buy.stripe.com/00w4gA1bT3434iv1cr9R61Q",
   "2XL": "https://buy.stripe.com/4gMdRa6wd1ZZ6qD9IX9R61R",
   "3XL": "https://buy.stripe.com/dRm5kE3k15cb6qD9IX9R61S"
+ },
+ "rooney_backprint": {
+  "S": "https://buy.stripe.com/7sY8wQ1bT7kj7uHaN19R61T",
+  "M": "https://buy.stripe.com/14AcN64o57kj5mz9IX9R61U",
+  "L": "https://buy.stripe.com/3cIeVe7AhcED8yL5sH9R61V",
+  "XL": "https://buy.stripe.com/eVq5kE2fX9sr8yLg7l9R61W",
+  "2XL": "https://buy.stripe.com/eVqaEYf2JfQP3er2gv9R61X",
+  "3XL": "https://buy.stripe.com/9B6dRa4o5eMLeX96wL9R61Y"
  }
 }
