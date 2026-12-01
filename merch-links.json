@@ -115,12 +115,18 @@
   "3XL": "https://buy.stripe.com/eVq9AU3k1dIH3er5sH9R61z"
  },
  "rooney": {
-  "S": "https://buy.stripe.com/7sYdRa5s95cb6qDdZd9R61A",
-  "M": "https://buy.stripe.com/aFaaEY5s934316j2gv9R61B",
-  "L": "https://buy.stripe.com/8x29AUaMtcEDaGT08n9R61C",
-  "XL": "https://buy.stripe.com/28EcN61bT5cb5mz9IX9R61D",
-  "2XL": "https://buy.stripe.com/cNibJ2aMt9srbKX5sH9R61E",
-  "3XL": "https://buy.stripe.com/7sYaEY7Ah5cbg1dbR59R61F"
+  "Natural / S": "https://buy.stripe.com/7sYdRa5s95cb6qDdZd9R61A",
+  "Black / S": "https://buy.stripe.com/14AbJ2cUB7kjg1df3h9R61H",
+  "Natural / M": "https://buy.stripe.com/aFaaEY5s934316j2gv9R61B",
+  "Black / M": "https://buy.stripe.com/fZu3cw8ElcEDcP16wL9R61I",
+  "Natural / L": "https://buy.stripe.com/8x29AUaMtcEDaGT08n9R61C",
+  "Black / L": "https://buy.stripe.com/28E28s6wd8on9CP2gv9R61J",
+  "Natural / XL": "https://buy.stripe.com/28EcN61bT5cb5mz9IX9R61D",
+  "Black / XL": "https://buy.stripe.com/5kQ00k7AhdIHeX9dZd9R61K",
+  "Natural / 2XL": "https://buy.stripe.com/cNibJ2aMt9srbKX5sH9R61E",
+  "Black / 2XL": "https://buy.stripe.com/6oU7sM07Pawv16j2gv9R61L",
+  "Natural / 3XL": "https://buy.stripe.com/7sYaEY7Ah5cbg1dbR59R61F",
+  "Black / 3XL": "https://buy.stripe.com/8x2fZi2fXawv9CPg7l9R61M"
  },
  "rooney_trucker": {
   "One size": "https://buy.stripe.com/00w3cw4o50VV16jbR59R61G"
