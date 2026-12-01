@@ -130,5 +130,13 @@
  },
  "rooney_trucker": {
   "One size": "https://buy.stripe.com/00w3cw4o50VV16jbR59R61G"
+ },
+ "rooney_catgirl": {
+  "S": "https://buy.stripe.com/fZubJ27Ah6gf5mz2gv9R61N",
+  "M": "https://buy.stripe.com/4gM9AU3k1gUT9CP4oD9R61O",
+  "L": "https://buy.stripe.com/eVq28s4o5487dT54oD9R61P",
+  "XL": "https://buy.stripe.com/00w4gA1bT3434iv1cr9R61Q",
+  "2XL": "https://buy.stripe.com/4gMdRa6wd1ZZ6qD9IX9R61R",
+  "3XL": "https://buy.stripe.com/dRm5kE3k15cb6qD9IX9R61S"
  }
 }
