@@ -1341,6 +1341,44 @@ dict(slug="is-email-marketing-still-worth-it", cat="Marketing", cover=False,
 <p>Judge over a few sends, not one. A single quiet email can be timing. A pattern of silence across three or four useful, well aimed messages usually means the offer or the list needs work, not that email itself stopped working. Fix the message before you blame the medium.</p>
 <p>So, is email marketing still worth it for a small business? Yes, and for the oldest reason in marketing: it is a direct line to people who already raised a hand. Keep the list yours, send only when you have something worth saying, give each message one job, and measure what readers do. That is email as part of the <a href="/services/">Grow work</a> we run for clients, and it is the channel most likely to still be working for you after the next feed change.</p>
 """),
+dict(slug="how-can-a-small-business-use-ai-for-marketing", cat="Marketing", cover=False,
+     title="How Can a Small Business Use AI for Marketing Without Sounding Like a Robot?",
+     dek="AI can draft, sort, and research faster than any small team. It cannot know your customers, your town, or your standards. Use it for the first draft and keep a person on the last word.",
+     date="December 2, 2026", iso="2026-12-02", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="AI is good at the first draft and bad at the last word. A small business that keeps those jobs separate gets the speed without losing its voice.",
+     answer="A small business can use AI for marketing by giving it the drafting, sorting, and research jobs, and keeping the judgment, voice, and final check with a person. Feed it your own facts, edit every output in your own words, and never publish anything you have not read.",
+     takeaways=[
+       "Give AI the first draft, not the final word: drafting, sorting, and research are its strong jobs.",
+       "Feed it your own facts and your own voice. Generic input is why so much AI marketing sounds the same.",
+       "Read and edit everything before it goes out. If you would not say it to a customer in person, do not publish it."],
+     faq=[
+       ("How can a small business use AI for marketing?",
+        "Start with drafting, sorting, and research: first drafts of posts and emails, summaries of reviews and customer questions, and outlines for pages. Keep strategy, voice, and the final edit with a person who knows the business."),
+       ("Will AI marketing make a small business sound generic?",
+        "It will if you publish the first output unchanged and feed it nothing specific. It will not if you give it your real facts, examples, and wording, then edit the result the way you would edit a new hire&rsquo;s draft."),
+       ("What should a small business never let AI do alone?",
+        "Never let it publish unchecked, invent facts, prices, or reviews, or answer a customer complaint on its own. Those jobs need a person who is accountable for the words and knows what is actually true.")],
+     keys=["AI marketing", "small business marketing", "artificial intelligence", "content marketing", "marketing voice", "AI search", "small business growth"],
+     body="""
+<p>Most small businesses now have access to the same AI tools as a large company. The tools can draft a post, summarize a month of reviews, or outline a page in seconds. They can also produce marketing that sounds like everyone else&rsquo;s, because everyone else is starting from the same blank prompt. The difference is not the tool. It is the job you give it.</p>
+<p>A useful way to split the work is simple. AI is strong at speed jobs: first drafts, sorting, summarizing, and research. A person is strong at judgment jobs: knowing the customer, choosing what matters, and deciding what the business will actually stand behind. Our <a href="/ai-marketing-consulting/">AI marketing consulting</a> work starts from that split, because a tool that does both jobs at once usually does the second one badly.</p>
+<h2>What jobs should AI do first?</h2>
+<p>Start where the cost of a rough draft is low and the time saved is real. Drafting social posts from your own notes. Turning a list of customer questions into an outline for a page. Summarizing reviews so you can see the pattern instead of reading one comment at a time. Sorting inquiries, cleaning a list, or checking a draft for a missing step. In each case a person still decides, but they start from something instead of from a blank page.</p>
+<p>Research belongs on that list too, with a check attached. AI can gather how customers phrase a question and what competitors say about it. That matters more now that customers also ask AI tools where to buy, which is part of what we covered in <a href="/magazine/is-seo-dead/">whether SEO is dead in the age of AI search</a>. Use the research to write a better page in your own words. Do not copy the summary and call it finished.</p>
+[[pull]]
+<h2>Why does so much AI marketing sound the same?</h2>
+<p>Because it starts from nothing specific. Ask a tool for a post about quality service and fair prices and it will give you the average of every business that ever said that, in smooth sentences with no detail a customer could check. Readers can feel it, even when they cannot name it. The words are correct and empty at the same time.</p>
+<p>The fix is input, not clever prompting tricks. Give the tool your real facts: what you sell, who buys it, what a real job looked like last week, the words customers use when they call, and the things you will not claim because they are not true. A draft built from specific material sounds specific. A draft built from a category sounds like a category, and a category is not a reason to choose you.</p>
+<h2>How do you keep your voice in it?</h2>
+<p>Edit the way you would edit a capable new hire. Keep the structure if it helps, then replace general lines with the sentence you would actually say across the counter. Shorten it. Remove any claim you cannot prove. Read it out loud once: if you stumble over a phrase or would never say it to a customer standing in front of you, rewrite that line in plain words.</p>
+<p>Voice is not decoration. For a local business, voice is proof that a real person runs the place, knows the work, and will be there when something needs fixing. That proof is the same asset behind <a href="/magazine/how-do-customers-find-local-businesses-now/">how customers find local businesses now</a>: clear pages, accurate listings, and reviews and mentions that agree with each other. AI can help you produce those pages faster. It cannot be the person the pages describe.</p>
+<h2>What should AI never do on its own?</h2>
+<p>Three things. It should never publish without a person reading the final version. It should never invent facts, including prices, dates, reviews, customer names, or results you have not earned. And it should never handle an unhappy customer alone, because that conversation needs judgment and accountability, not a fast answer.</p>
+<p>Put those limits in writing for anyone on your team who uses the tools. The limit is not fear of the technology. It is the same standard you would apply to any employee: draft freely, check before it leaves the building, and never make up a fact to fill a gap.</p>
+<p>So, how can a small business use AI for marketing without sounding like a robot? Give it the first draft and keep the last word. Feed it your own facts, edit every line into your own voice, and publish only what a person has read and stands behind. That is how we run AI inside the <a href="/services/">services</a> we offer clients: speed where speed helps, and a named human responsible for everything a customer reads.</p>
+"""),
+
 ]
 
 
