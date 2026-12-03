@@ -1379,6 +1379,43 @@ dict(slug="how-can-a-small-business-use-ai-for-marketing", cat="Marketing", cove
 <p>So, how can a small business use AI for marketing without sounding like a robot? Give it the first draft and keep the last word. Feed it your own facts, edit every line into your own voice, and publish only what a person has read and stands behind. That is how we run AI inside the <a href="/services/">services</a> we offer clients: speed where speed helps, and a named human responsible for everything a customer reads.</p>
 """),
 
+dict(slug="is-local-radio-advertising-still-worth-it", cat="Media", cover=False,
+     title="Is Local Radio Advertising Still Worth It for a Small Business?",
+     dek="People still listen in cars, at work, and around town, and a familiar local voice still carries weight. Radio earns its place when it has a clear job in the plan and a result you can count.",
+     date="December 3, 2026", iso="2026-12-03", mins=6,
+     hero=("layers", "collage-extra"),
+     pull="Radio does not close the sale by itself. It makes your name the familiar one before the customer ever starts looking.",
+     answer="Yes, for the right business and the right job. Local radio still reaches people in cars and at work, builds recognition through repetition, and puts a trusted local voice behind a local business. It works best as part of a media plan, judged on calls, visits, and sales.",
+     takeaways=[
+       "Radio builds familiarity: repetition in cars and at work makes your name the one people remember when they need you.",
+       "Give radio one clear job in the plan, usually recognition and recall, and let search and your website handle the closing.",
+       "Judge it on calls, visits, and sales over a fair run, not on whether you personally heard the spot."],
+     faq=[
+       ("Is local radio advertising still worth it?",
+        "Yes, for a business that sells to people in one local market and needs to be remembered. Radio reaches listeners in cars and at work, repeats your name often, and borrows trust from a local voice. It is a poor fit if you need a result this week or sell far outside the station&rsquo;s area."),
+       ("How long should a small business run a radio schedule?",
+        "Long enough for repetition to work, which means a steady schedule over weeks and months rather than a short burst. Familiarity is the product radio sells, and familiarity takes repeated hearing. Set the run and the result you will judge before the first spot airs."),
+       ("How do you measure whether radio advertising is working?",
+        "Track what changes while the schedule runs: calls, walk-ins, branded searches for your name, and sales in the weeks that follow. Ask new customers how they heard about you and write the answers down. If nothing moves after a fair run, change the message, the station, or the plan.")],
+     keys=["local radio advertising", "small business advertising", "media planning", "local media", "radio marketing", "brand recognition", "local business marketing"],
+     body="""
+<p>Every few years someone declares local radio finished. Streaming took the music, podcasts took the talk, and phones took everything else, so why would a small business still buy spots on a local station? The honest answer is that radio lost the monopoly it once had, and it kept something the newer channels still struggle to copy: a local voice, heard repeatedly, by people who live where you sell.</p>
+<p>That is a narrower claim than the old one, and it is the right way to judge it. Radio is no longer the whole plan for most businesses. The question is whether it still earns a place inside one, which is the same test we apply in <a href="/magazine/what-is-a-media-plan-for-a-small-business/">what a media plan does for a small business</a>: every channel gets a job, a budget, and a result it has to produce.</p>
+<h2>What does local radio still do well?</h2>
+<p>It reaches people in the two places screens reach them worst: driving and working. A driver cannot read your post or watch your video. A person on a job site, in a kitchen, or behind a counter often has the radio on for hours. Those are long, repeated stretches of attention inside your own market, not impressions scattered across a country.</p>
+<p>It also repeats. A radio schedule says your name the same way, in the same voice, many times a week. Repetition is unglamorous and it is how memory works. When a pipe bursts, a car will not start, or a family needs a place to eat this weekend, the business that comes to mind first has a head start no last-minute ad can buy. Radio sells that head start.</p>
+<p>And it borrows trust. Listeners choose a morning host or a local station the way they choose a neighbor to listen to. A spot read in that setting, or a business mentioned by a voice people already like, lands differently from an anonymous ad in a feed. That trust does not transfer completely, and a bad business wastes it fast, but a good local business starts warmer on radio than it does cold in a scroll.</p>
+[[pull]]
+<h2>Where does radio fall short?</h2>
+<p>It is hard to count directly. A search ad can show you the click. A radio spot leaves no click to follow, so owners judge it by feel, and feel is a bad instrument. The owner hears the spot twice and calls it everywhere, or never hears it and calls it wasted. Neither tells you what customers did.</p>
+<p>It is also slow and broad. Radio builds recognition across a whole market over weeks. If you need bookings this weekend, need to reach one narrow group, or sell to people well outside the station&rsquo;s signal, radio is the wrong tool for that job. And a weak spot wastes the whole schedule: repetition makes a clear message familiar, and it makes a vague one familiar too. The basics in <a href="/magazine/what-makes-a-good-ad-for-a-local-business/">what makes a good ad for a local business</a> apply word for word on air: one customer, one problem, one clear next step.</p>
+<h2>How should a small business buy radio?</h2>
+<p>Start with the job. Write down, in one sentence, what radio is hired to do: usually, make your name the familiar one in your town so that when the need comes up, people think of you and search for you by name. Then buy for repetition inside that job, not for the biggest package a sales rep can build. A steady schedule on one or two stations your customers actually listen to beats a thin spread across every station in the market.</p>
+<p>Fit the rest of the plan around it. When radio does its job, the customer&rsquo;s next move is usually a search for your name, a visit to your site, or a call. Those places have to be ready: accurate listings, a homepage that says what you do and where, and a phone that gets answered. Radio creates the memory. Search and your website close it. Judging radio without fixing the closing steps blames the announcer for the storefront.</p>
+<p>Finally, decide the test before you start. Pick a fair run, long enough for repetition to build, and name the numbers you will watch: calls, walk-ins, searches for your business name, and sales. Ask every new customer how they heard about you and keep a simple count. That is plain, imperfect measurement, and it is far better than renewing or cancelling on a feeling.</p>
+<p>So, is local radio advertising still worth it for a small business? Yes, when the business sells locally, the message is clear, the schedule repeats long enough to be remembered, and the rest of the plan can catch the customer radio sends looking. Bought that way, radio is not nostalgia. It is the familiarity layer of a working plan, and it is part of the media work inside our <a href="/services/">services</a> when a client&rsquo;s market calls for it.</p>
+"""),
+
 ]
 
 
