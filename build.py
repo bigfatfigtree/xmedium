@@ -1416,8 +1416,42 @@ dict(slug="is-local-radio-advertising-still-worth-it", cat="Media", cover=False,
 <p>So, is local radio advertising still worth it for a small business? Yes, when the business sells locally, the message is clear, the schedule repeats long enough to be remembered, and the rest of the plan can catch the customer radio sends looking. Bought that way, radio is not nostalgia. It is the familiarity layer of a working plan, and it is part of the media work inside our <a href="/services/">services</a> when a client&rsquo;s market calls for it.</p>
 """),
 
-]
+dict(slug="how-to-choose-a-local-creator-for-your-business", cat="Marketing", cover=False,
+     title="How Do You Choose a Local Creator for Your Business?",
+     dek="The right local creator is not the one with the most followers. It is the one whose followers live near your business, trust the posts, and can actually walk through your door.",
+     date="December 4, 2026", iso="2026-12-04", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="A big follower count is a national number. A local business gets paid by the followers who live close enough to visit.",
+     answer="Choose a local creator by where their audience actually lives, not by total followers. Check the local share and local count before you choose, read recent posts for real local comments, agree the visit, the post, and the usage terms in writing, and judge the booking on visits and sales.",
+     takeaways=[
+       "Local share beats total followers: only the audience that lives near you can visit, book, or buy.",
+       "Read the recent posts, not the highlight reel: real local comments are the proof the audience is paying attention.",
+       "Put the visit, the post, and the usage terms in writing before anyone shows up."],
+     faq=[
+       ("How do you choose a local creator for your business?",
+        "Start with local reach: how many of the creator&rsquo;s followers live in your market, and what share of the audience that is. Then read recent posts for real comments from local people, check that the creator&rsquo;s style fits your business, and agree the visit, the post, and the terms in writing before you book."),
+       ("Is a creator with fewer followers ever the better choice?",
+        "Yes, often. A creator with a smaller audience that is mostly local can bring in real customers, while a much larger audience spread across the country may bring none. For a local business, the local count and the local percentage are the numbers that predict visits and sales."),
+       ("What should a local business agree before a creator visit?",
+        "Agree what the creator receives, a comped visit or a paid booking at their listed rate, what they will post and when, and how the business may reuse the content. A paid booking and wider reuse are different things, so name both plainly instead of assuming one covers the other.")],
+     keys=["local creator marketing", "influencer marketing", "local reach", "Magpie", "creator booking", "local business marketing", "follower count"],
+     body="""
+<p>Ask a local business owner how they picked a creator and the answer is usually a number: the follower count. It is the biggest number on the profile, the easiest one to compare, and, for a business that sells in one place, close to the wrong one. A follower count adds up everyone, everywhere, including people who will never be within a thousand miles of your door.</p>
+<p>The better question is smaller and more useful: of all those followers, how many live here? That is the idea behind <a href="https://magpielocal.com">Magpie</a>, the local creator platform we build in our lab. Magpie shows a creator&rsquo;s local reach, the local count and the local percentage, before a business chooses, and ranks creators by that local reach instead of by follower total. The reasoning is plain, and we laid it out in <a href="/magazine/why-local-reach-matters-more-than-follower-count/">why local reach matters more than follower count</a>: only nearby followers can visit, book, or buy.</p>
+<h2>What should you check before the follower count?</h2>
+<p>Start with the local numbers. Ask what share of the creator&rsquo;s audience lives in your market, and how many people that share actually is. A high percentage of a tiny audience may be only a handful of people. A modest percentage of a larger, genuinely local audience may be far more. You want both numbers, the count and the share, side by side, before you choose, not after the post goes up.</p>
+<p>Then check that the audience is real and paying attention. Read the recent posts, not the pinned highlights. Look for comments from people who sound local: neighbors tagging neighbors, questions about the place, people saying they went. A feed full of generic praise from accounts nowhere near your market tells a different story than a smaller feed full of locals making plans.</p>
+[[pull]]
+<h2>What makes a creator a good fit for your business?</h2>
+<p>Fit is the part no number settles. The creator&rsquo;s usual subjects should sit naturally next to what you sell: a food creator for a restaurant, a family creator for a family attraction, a home creator for a local service. Their past posts should look like something your customers would trust, in a voice your business can stand next to without wincing. If the creator has to pretend to care, the audience can tell, and the post reads like an ad nobody asked for.</p>
+<p>Professional basics matter too. Does the creator reply clearly, agree dates, and show up when they say they will? A short, plain exchange before the booking usually predicts the booking itself. Our page on <a href="/influencer-marketing-for-local-businesses/">influencer marketing for local businesses</a> covers how these bookings are normally structured, and it is worth reading before your first one.</p>
+<h2>What should you agree before the visit?</h2>
+<p>Put the whole arrangement in writing while it is still friendly. Name what the creator receives: a comped meal, service, or experience, or a paid booking at the creator&rsquo;s own listed rate. On Magpie, creators keep 97 percent of a paid booking, and payment lands within 48 hours after the booking is completed. Name what the creator will post, and roughly when. And name the usage terms separately: a paid booking includes one 90-day license for the business to reuse the content, and wider use is a separate license at the creator&rsquo;s fee. The cost side of all this is covered in <a href="/magazine/how-much-does-influencer-marketing-cost/">how much influencer marketing costs for a local business</a>.</p>
+<p>Finally, decide how you will judge it before anyone visits. Count what a local business can actually count: bookings, visits, calls, and sales in the days after the post, and ask new customers how they heard about you. One post is a small test, not a verdict on the whole channel. Judge the creator on whether the right people showed up, and judge the next booking on what you learned from the first.</p>
+<p>Choosing a local creator well is not complicated, but it is a different habit from the one the platforms teach. Ignore the biggest number on the profile. Ask where the audience lives, read the proof in the comments, agree the terms in writing, and count the customers who arrive. That is the whole method, and it is the standard we build to in the <a href="/labs/magpie/">Magpie case study in our lab</a>.</p>
+"""),
 
+]
 
 def hero_html(a):
     kind = a["hero"][0]
