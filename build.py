@@ -1451,6 +1451,42 @@ dict(slug="how-to-choose-a-local-creator-for-your-business", cat="Marketing", co
 <p>Choosing a local creator well is not complicated, but it is a different habit from the one the platforms teach. Ignore the biggest number on the profile. Ask where the audience lives, read the proof in the comments, agree the terms in writing, and count the customers who arrive. That is the whole method, and it is the standard we build to in the <a href="/labs/magpie/">Magpie case study in our lab</a>.</p>
 """),
 
+dict(slug="how-do-independent-artists-get-heard-without-a-label", cat="Music & Media", cover=False,
+     title="How Do Independent Artists Get Their Music Heard Without a Label?",
+     dek="A label used to own the doors: radio, retail, and press. Those doors are open now. What an independent artist needs instead is a song people repeat, a scene that carries it, and proof that grows in public.",
+     date="December 5, 2026", iso="2026-12-05", mins=6,
+     hero=("layers", "collage-work"),
+     pull="No one discovers a song once. They hear it three times from three people they trust, and the third time they go looking for it.",
+     answer="Independent artists get heard without a label by making one song easy to repeat and easy to share, playing and posting where a real local scene can carry it, working with creators who already reach the right listeners, and turning saves, shares, and second listens into proof.",
+     takeaways=[
+       "One song, repeated well, does more than a whole catalog posted once and forgotten.",
+       "A local scene is the first distribution system: rooms, creators, and listeners who know each other by name.",
+       "Saves, shares, and second listens are the proof to show next, not a total play count with no story behind it."],
+     faq=[
+       ("How do independent artists get their music heard without a label?",
+        "Start with one song that is easy to repeat and easy to share. Play it live and post it consistently where a real scene can hear it, work with local creators who reach the right listeners, and track saves, shares, and second listens as the proof that the song is moving."),
+       ("Do independent artists still need radio or playlists?",
+        "They can help, but they usually arrive after momentum, not before it. Radio and larger playlists tend to confirm a song that listeners are already saving and sharing. An artist who waits for them first is waiting at the last door instead of the first one."),
+       ("What should an independent artist measure first?",
+        "Measure repeat behavior: saves, shares, second listens, and people showing up in person. Those actions show a song is being chosen again, which is the early signal that it can travel. A large one-time play count, with no repeats behind it, shows far less.")],
+     keys=["independent artists", "music marketing", "how songs break", "music discovery", "local music scene", "creator marketing", "JAWNRA"],
+     body="""
+<p>For a long time, getting heard was a permission problem. A label controlled the recording budget, the radio relationships, the retail shelf, and the press introductions, and an artist without one stood outside those doors. The doors are still there, but they are no longer the only way in. Recording, distribution, and publishing a song to the world can now be done by the artist alone, from the same phone the audience listens on.</p>
+<p>That does not make it easy. It changes the problem. The hard part is no longer permission. It is repetition: getting the right listeners to hear one song more than once, from people they trust, until they go looking for it themselves. That is the same pattern we described in <a href="/magazine/how-does-a-song-break-now/">how a song breaks now</a>: a song breaks in small rooms first, through saves, shares, and second listens, long before a chart notices.</p>
+<h2>What is the first job, before any promotion?</h2>
+<p>Pick one song and make it easy to repeat. Not the whole catalog, not a new release every week with no follow-through. One song, with a clear opening, a part people can remember after one listen, and a version short enough to share without asking much of anyone. Listeners do an artist&rsquo;s distribution for free when the song gives them something to hand to a friend: a line, a moment, a feeling they want someone else to hear.</p>
+<p>Then say plainly who the song is for. &ldquo;Everyone&rdquo; is not an audience, it is a hope. A song for late-night drivers, for a hometown that feels smaller every year, or for people starting over at forty can be described in one sentence, and that sentence is what a creator, a booker, or a local page needs before they can pass it on. Vague music gets vague help.</p>
+[[pull]]
+<h2>Where does an independent artist actually get heard first?</h2>
+<p>In a scene, not on a feed. A local scene is a working distribution system: small rooms where the same people come back, other artists who share bills and audiences, local creators whose followers live nearby, and listeners who treat a recommendation as a favor between friends. Playing those rooms, showing up for other artists&rsquo; sets, and giving local creators a song they can genuinely use will move a record further than posting into a general feed and waiting.</p>
+<p>This is the part of the work our studio sees up close. Extra Medium is a marketing agency that also builds products in <a href="/labs/">Extra Medium Labs</a>, and the lesson transfers in both directions: a local audience that trusts the messenger beats a large audience that has never heard your name. Start where trust already exists, earn the repeat listens there, and let the proof travel outward.</p>
+<h2>What proof should an artist show, and to whom?</h2>
+<p>Show repeat behavior, in plain numbers you can explain. How many listeners saved the song. How many shared it. How many came back for a second listen, and how many showed up when it was played live. That is momentum, and momentum is the only version of the story a booker, a creator, or a partner can still act on. A total play count, with no repeats and no people behind it, is a number about the past.</p>
+<p>Keep that proof where anyone can check it: a simple page for the song, the live dates, and the honest numbers, updated as they grow. It is the same discipline we ask of any client in our <a href="/services/">services work</a>: one clear offer, real proof, and one clear next step. For an artist, the next step might be a booking inquiry, a creator asking for the next song early, or a room offering a better night. None of those arrive because an artist claimed to be next. They arrive because the repeats were visible.</p>
+<p>None of this replaces the song. Promotion can carry a good song further and faster, and it cannot make listeners repeat a song they do not want to hear again. But the order of work has changed for good. An independent artist no longer starts by asking a label for permission. They start by earning a second listen, in a real room, from real people, and they build outward from proof anyone can hear.</p>
+"""),
+
+
 ]
 
 def hero_html(a):
