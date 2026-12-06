@@ -1493,6 +1493,41 @@ dict(slug="how-do-independent-artists-get-heard-without-a-label", cat="Music & M
 """),
 
 
+dict(slug="how-to-get-more-referrals-for-a-local-business", cat="Advertising", cover=False,
+     title="How Do You Get More Referrals for a Local Business?",
+     dek="Referrals are not luck. They come from work worth repeating, a moment when asking feels natural, and a way to say it that a customer can pass on in one sentence.",
+     date="December 6, 2026", iso="2026-12-06", mins=6,
+     hero=("layers", "collage-home"),
+     pull="A referral is a customer doing your advertising for you, in their own words, to someone who already trusts them.",
+     answer="A local business gets more referrals by doing work customers can describe in one sentence, asking at the moment they are happiest, making the introduction easy with a simple link or card, and thanking the person who sent the new customer every time.",
+     takeaways=[
+       "Referrals start with work a customer can describe in one sentence, not work they only rate as fine.",
+       "Ask at the happiest moment, make the introduction take under a minute, and thank the sender every time.",
+       "Count referrals like any other channel: who sent them, how many arrived, and how many became customers."],
+     faq=[
+       ("How do you get more referrals for a local business?",
+        "Do work customers can describe plainly, ask at the moment they are happiest with the result, and make the introduction easy with a short link, a card, or a simple message they can forward. Then thank the sender and count what arrives."),
+       ("When is the best time to ask a customer for a referral?",
+        "At the moment the result is in front of them and they are pleased with it: the finished job, the good meal, the problem solved. That is when recommending you feels natural instead of like a favor, and when they can describe the work while it is still fresh."),
+       ("Should a local business pay for referrals?",
+        "A thank-you matters more than a payment. A small, unexpected thank-you to the sender keeps the relationship warm. Paying strangers for names turns a genuine recommendation into a transaction, and the person receiving it can usually tell the difference.")],
+     keys=["referrals", "word of mouth marketing", "local business marketing", "customer referrals", "referral program", "local advertising"],
+     body="""
+<p>Every local business owner knows the pattern. The best customers rarely arrive from an ad. They arrive because someone they trust said a name and added one sentence about why. That sentence does work no ad can buy: it carries a real experience, from a real person, to someone who was already listening. The question is whether a business leaves that to chance or builds for it on purpose.</p>
+<p>Referrals look like luck from the outside. From the inside they are a system with three parts: work worth repeating, a moment when asking feels natural, and an introduction that takes almost no effort. Miss any one of the three and the referrals slow down, even in a business customers genuinely like. This is the same lesson behind <a href="/magazine/how-to-get-more-google-reviews/">how you get more Google reviews</a>: asking has to become part of the job, at the right moment, in a way that is easy to act on.</p>
+<h2>What makes a customer able to refer you?</h2>
+<p>A customer can only pass on what they can describe. &ldquo;They were nice&rdquo; does not travel. &ldquo;They fixed our heat the same day and told us the price before they started&rdquo; does. The first job is to give every customer one clear sentence about your business: what you do, who it is for, and what you do differently that they actually experienced. If your own team cannot say that sentence the same way twice, your customers cannot say it at all.</p>
+<p>The second job is to be specific in the work itself. People repeat details, not general satisfaction. The follow-up call the next day. The photo of the finished job sent before the invoice. The name of the person who will show up, sent the night before. Small, concrete touches are the material a referral is made from, because they are the parts a customer can retell accurately to a neighbor.</p>
+[[pull]]
+<h2>When should you ask for a referral?</h2>
+<p>At the happiest moment, not at the most convenient one for you. The finished result is in front of the customer, the problem is solved, and they are already saying something kind about it. That is the moment a simple ask fits the conversation: if someone you know needs this done, we would be glad to help them the same way. Asked then, a referral feels like a natural next sentence. Asked weeks later in a generic email, it feels like homework.</p>
+<p>Then make the introduction take under a minute. Give the customer one thing to pass on: a short link, a card with your name and number, or a message they can forward as written. Every extra step loses people. This is where a clear page matters too. When the friend checks you out, your site should say the same sentence the customer said, with proof and one clear next step, which is exactly what we lay out in <a href="/magazine/what-should-be-on-a-small-business-homepage/">what should be on a small business homepage</a>.</p>
+<h2>How do you keep referrals coming?</h2>
+<p>Thank the sender, every time, and tell them what happened. A short personal note when a referred customer books does two things: it makes the sender glad they spoke up, and it reminds them to do it again. People repeat behavior that gets noticed. A referral that disappears into silence teaches the opposite lesson.</p>
+<p>Finally, count referrals like any other channel. Write down who sent each new customer, how many introductions arrived, and how many became paying work. That count tells you which customers are your real advocates, which moments produce the most introductions, and whether the effort is growing. It belongs in the same honest accounting as any ad spend, the discipline we describe in <a href="/magazine/what-is-a-media-plan-for-a-small-business/">what a media plan is for a small business</a>. What gets counted gets repeated.</p>
+<p>None of this needs a complicated program, points, or discounts for strangers. A local business earns referrals the plain way: work a customer can describe in one sentence, an ask at the moment they are happiest, an introduction that takes under a minute, and a thank-you that always arrives. Do those four things as a habit, and the best channel a local business has stops being an accident.</p>
+"""),
+
 ]
 
 def hero_html(a):
