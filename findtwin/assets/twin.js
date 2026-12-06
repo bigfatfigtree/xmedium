@@ -124,15 +124,37 @@
     if (d.artists) facts.push(["We both live on", d.artists]);
     if (!facts.length) facts.push(["Out there", "Listening to exactly this"]);
 
-    var y = 320;
+    /* Adaptive value size: pick the largest size whose whole fact stack
+       clears the footer zone, so a long artists line can never collide. */
+    var FOOTER_TOP = H - 240, START_Y = 290;
+    function linesFor(text, fs) {
+      ctx.font = "800 " + fs + "px Archivo, Helvetica, Arial, sans-serif";
+      var words = text.split(/\s+/), line = "", n = 1;
+      for (var i = 0; i < words.length; i++) {
+        var test = line ? line + " " + words[i] : words[i];
+        if (ctx.measureText(test).width > W - M * 2 && line) { n++; line = words[i]; } else { line = test; }
+      }
+      return Math.min(n, 2);
+    }
+    function stackHeight(fs) {
+      var lh = Math.round(fs * 1.16), off = fs + 8, gap = 44, total = 0;
+      facts.forEach(function (f) { total += off + lh * linesFor(f[1], fs) + gap; });
+      return total;
+    }
+    var sizes = [64, 58, 52, 46, 40], fs = sizes[sizes.length - 1];
+    for (var s = 0; s < sizes.length; s++) {
+      if (START_Y + stackHeight(sizes[s]) <= FOOTER_TOP) { fs = sizes[s]; break; }
+    }
+    var lh = Math.round(fs * 1.16), off = fs + 8, gap = 44;
+    var y = START_Y;
     facts.forEach(function (f) {
       ctx.fillStyle = "rgba(242,237,228,.45)";
       ctx.font = "500 24px Archivo, Helvetica, Arial, sans-serif";
       ctx.fillText(f[0].toUpperCase(), M, y);
       ctx.fillStyle = "#f2ede4";
-      ctx.font = "800 64px Archivo, Helvetica, Arial, sans-serif";
-      y = wrapText(f[1], M, y + 72, W - M * 2, 74, 2);
-      y += 58;
+      ctx.font = "800 " + fs + "px Archivo, Helvetica, Arial, sans-serif";
+      y = wrapText(f[1], M, y + off, W - M * 2, lh, 2);
+      y += gap;
     });
 
     ctx.fillStyle = "rgba(242,237,228,.45)";
