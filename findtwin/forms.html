@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Form definitions — Find Your Twin</title>
+</head>
+<body>
+<!-- Static definition of the twin-join form so Netlify Forms registers every
+     field on the xmedium.co site. The live form lives at /findtwin/. -->
+<form name="twin-join" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="twin-join">
+  <input name="bot-field">
+  <input type="email" name="email">
+  <input type="text" name="mode">
+  <input type="text" name="name">
+  <input type="text" name="contact_handle">
+  <input type="text" name="city">
+  <input type="number" name="age">
+  <input type="text" name="sign">
+  <input type="text" name="name_typed">
+  <input type="text" name="contact_handle_typed">
+  <input type="text" name="city_typed">
+  <input type="number" name="age_typed">
+  <input type="text" name="sign_typed">
+  <textarea name="top_artists"></textarea>
+  <textarea name="top_genres"></textarea>
+  <input type="text" name="twin_city">
+  <input type="number" name="twin_age">
+  <input type="text" name="twin_sign">
+  <input type="text" name="twin_play_hour">
+  <textarea name="twin_shared_artists"></textarea>
+  <input type="file" name="twin_card">
+  <input type="file" name="connection_card">
+</form>
+</body>
+</html>

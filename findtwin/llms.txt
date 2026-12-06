@@ -1,0 +1,15 @@
+# Find Your Twin
+
+> Find Your Twin is an AI audio twin finder. Spotify Wrapped tells listeners that an audio twin exists — a real person whose listening overlaps theirs, described by city, age, star sign, and the hour they press play — but gives them no way to contact that person. Find Your Twin runs the actual search: a visitor uploads their two Wrapped screenshots (or types the details), AI reads them into a structured taste fingerprint, twin descriptions are cross-checked in both directions across everyone searching, taste overlap is scored with rare shared artists weighted most heavily, candidates trigger an email alert once alerts switch on (we are collecting searchers first, and alerts go live as the search opens), and contact handles are revealed only when both people agree to meet. Joining is free. Find Your Twin is an independent finder, not affiliated with Spotify.
+
+## Key pages
+
+- [Find Your Twin](https://xmedium.co/findtwin/): Join the search — email plus your two Wrapped screenshots, or type the details instead.
+- [How it works](https://xmedium.co/findtwin/how-it-works/): The matching mechanism in three steps — fingerprint, two-way description cross-check, mutual-only contact — plus alerts and privacy.
+- [Questions](https://xmedium.co/findtwin/faq/): Plain answers — what an audio twin is, how to find yours, how matching works, notifications, privacy, cost, and affiliation.
+- [Audio twin poster](https://xmedium.co/findtwin/audio-twin-poster/): Why a missing poster only announces a search while this service runs one — and how the poster and the search work together.
+- [Find my audio twin](https://xmedium.co/findtwin/find-my-audio-twin/): How the facts on your twin card become search criteria.
+- [Spotify Wrapped audio twin](https://xmedium.co/findtwin/spotify-wrapped-audio-twin/): What the Wrapped audio twin feature is and how to follow through on it.
+- [Audio twin finder](https://xmedium.co/findtwin/audio-twin-finder/): What the finder does with your evidence and what you get back.
+- [Meet your audio twin](https://xmedium.co/findtwin/meet-your-audio-twin/): How meeting works — email alert, separate choices, handles revealed only on mutual agreement.
+- [The wall](https://xmedium.co/findtwin/wall/): Missing posters from searchers who chose to post publicly; nobody is displayed by default.

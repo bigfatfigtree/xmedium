@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Your Twin — the AI audio twin finder for Spotify Wrapped</title>
+<meta name="description" content="Spotify Wrapped told you an audio twin exists. Find Your Twin uses AI to actually find them — upload your two Wrapped screenshots, get matched, and meet only when you both say yes.">
+<link rel="canonical" href="https://xmedium.co/findtwin/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Find Your Twin">
+<meta property="og:title" content="Find Your Twin — we use AI to actually find yours">
+<meta property="og:description" content="Upload your two Spotify Wrapped screenshots. AI builds your taste fingerprint, searches everyone who joined, and connects you only when you both agree.">
+<meta property="og:url" content="https://xmedium.co/findtwin/">
+<meta property="og:image" content="https://xmedium.co/findtwin/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://xmedium.co/findtwin/assets/og.png">
+<meta name="twitter:title" content="Find Your Twin — we use AI to actually find yours">
+<meta name="twitter:description" content="Your Spotify Wrapped audio twin is a real person. Join the search — we are collecting searchers now, and email alerts switch on as matching opens.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0e0c'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23ff7a66'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/findtwin/assets/twin.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Find Your Twin",
+  "url": "https://xmedium.co/findtwin/",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Web",
+  "description": "An AI audio twin finder. Upload your two Spotify Wrapped screenshots or type the details; AI builds a taste fingerprint, matches twin descriptions in both directions plus rarity-weighted taste overlap, and reveals contact handles only when both people agree to meet.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+</head>
+<body>
+
+<header class="site-head"><div class="wrap">
+  <a class="wordmark" href="/findtwin/">Find Your Twin<span class="accent">.</span></a>
+  <span class="head-note">Audio twin finder</span>
+</div></header>
+
+<main class="hero"><div class="wrap">
+  <p class="label">Spotify Wrapped <span class="dot">&middot;</span> Audio Twin</p>
+  <h1>Find your<br>twin<span class="accent">.</span></h1>
+  <p class="lede">We use AI to actually find yours.</p>
+
+  <form class="join" id="joinForm" name="twin-join" method="POST" enctype="multipart/form-data"
+        data-netlify="true" netlify-honeypot="bot-field" novalidate>
+    <input type="hidden" name="form-name" value="twin-join">
+    <input type="hidden" name="mode" id="modeField" value="upload">
+    <p hidden><label>Don&rsquo;t fill this out: <input name="bot-field"></label></p>
+
+    <label class="field-label" for="email">Your email &mdash; where your match news will go</label>
+    <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+
+    <button type="button" class="btn" id="uploadBtn">Upload your Wrapped screenshots</button>
+    <button type="button" class="quiet-link" id="typeBtn">No screenshots handy? Type the details instead.</button>
+
+    <!-- UPLOAD MODE -->
+    <div class="panel" id="uploadPanel">
+      <h3>Your two Wrapped cards</h3>
+      <div class="file-drop">
+        <label class="field-label" for="twinCard">1 &middot; Your twin card</label>
+        <input type="file" id="twinCard" name="twin_card" accept="image/*">
+        <span class="fname" data-for="twinCard"></span>
+      </div>
+      <div class="file-drop">
+        <label class="field-label" for="connCard">2 &middot; The &ldquo;how you&rsquo;re connected&rdquo; card</label>
+        <input type="file" id="connCard" name="connection_card" accept="image/*">
+        <span class="fname" data-for="connCard"></span>
+      </div>
+      <p class="small">During processing, AI reads your screenshots and builds your taste fingerprint from them. Your screenshots are attached to your join submission and used only for that.</p>
+
+      <h3>About you</h3>
+      <div class="field"><label class="field-label" for="uName">First name or handle</label>
+      <input type="text" id="uName" name="name" autocomplete="name" placeholder="Alex"></div>
+      <div class="field"><label class="field-label" for="uHandle">Your contact handle &mdash; kept private until a mutual match</label>
+      <input type="text" id="uHandle" name="contact_handle" placeholder="@yourhandle"></div>
+      <div class="grid2">
+        <div class="field"><label class="field-label" for="uCity">Your city</label>
+        <input type="text" id="uCity" name="city" placeholder="Toronto"></div>
+        <div class="field"><label class="field-label" for="uAge">Your age</label>
+        <input type="number" id="uAge" name="age" min="13" max="110" placeholder="34"></div>
+      </div>
+      <div class="field"><label class="field-label" for="uSign">Your sign</label>
+      <select id="uSign" name="sign"><option value="">Choose&hellip;</option></select></div>
+
+      <h3>For your poster &mdash; what Spotify said about your twin <span style="text-transform:none;letter-spacing:0;color:var(--paper-faint)">(optional)</span></h3>
+      <div class="twin-fields"></div>
+
+      <button type="submit" class="btn">Start searching</button>
+      <p class="small form-note">Joining enters you into the search. We are collecting searchers now: matching runs in batches as the pool grows, and email alerts switch on once the alert sender is wired.</p>
+    </div>
+
+    <!-- TYPE MODE -->
+    <div class="panel" id="typePanel">
+      <h3>About you</h3>
+      <div class="field"><label class="field-label" for="tName">First name or handle</label>
+      <input type="text" id="tName" name="name_typed" placeholder="Alex"></div>
+      <div class="field"><label class="field-label" for="tHandle">Your contact handle &mdash; kept private until a mutual match</label>
+      <input type="text" id="tHandle" name="contact_handle_typed" placeholder="@yourhandle"></div>
+      <div class="grid2">
+        <div class="field"><label class="field-label" for="tCity">Your city</label>
+        <input type="text" id="tCity" name="city_typed" placeholder="Toronto"></div>
+        <div class="field"><label class="field-label" for="tAge">Your age</label>
+        <input type="number" id="tAge" name="age_typed" min="13" max="110" placeholder="34"></div>
+      </div>
+      <div class="field"><label class="field-label" for="tSign">Your sign</label>
+      <select id="tSign" name="sign_typed"><option value="">Choose&hellip;</option></select></div>
+      <div class="field"><label class="field-label" for="tArtists">Your top artists</label>
+      <textarea id="tArtists" name="top_artists" rows="2" placeholder="The artists at the top of your Wrapped, separated by commas"></textarea></div>
+      <div class="field"><label class="field-label" for="tGenres">Your top genres</label>
+      <textarea id="tGenres" name="top_genres" rows="2" placeholder="The genres at the top of your Wrapped, separated by commas"></textarea></div>
+
+      <h3>What Spotify said about your twin</h3>
+      <div class="twin-fields"></div>
+
+      <button type="submit" class="btn">Start searching</button>
+      <p class="small form-note">Joining enters you into the search. We are collecting searchers now: matching runs in batches as the pool grows, and email alerts switch on once the alert sender is wired.</p>
+    </div>
+
+    <p class="form-error" id="formError">Something went wrong sending that. Check your connection and try again &mdash; your poster below still works either way.</p>
+  </form>
+
+  <!-- THANK YOU -->
+  <div class="thanks" id="thanks">
+    <hr class="rule" style="margin:64px 0 44px">
+    <p class="label">You&rsquo;re in</p>
+    <h2 style="margin-top:18px">You&rsquo;re searching<span style="color:var(--salmon)">.</span></h2>
+    <p class="lede" style="max-width:52ch">You are in the pool from this moment. We are collecting searchers now: matching runs in batches as the pool grows, and when email alerts switch on, yours goes to <span id="thanksEmail" style="color:var(--salmon)"></span>. Nothing about you is shown to anyone unless you both agree to meet.</p>
+
+    <div class="poster-zone">
+      <div>
+        <canvas id="poster" width="1080" height="1350"></canvas>
+        <button type="button" class="btn" id="downloadPoster">Download your poster</button>
+      </div>
+      <div class="poster-fields">
+        <h3 style="margin-bottom:16px">Your missing poster</h3>
+        <p class="body" style="margin-bottom:22px">Post it where your twin might see it. Every fact on it comes from what Spotify told you about them &mdash; edit anything before you download.</p>
+        <div class="field"><label class="field-label" for="pCity">Twin&rsquo;s city</label><input type="text" id="pCity" data-poster="city"></div>
+        <div class="grid2">
+          <div class="field"><label class="field-label" for="pAge">Twin&rsquo;s age</label><input type="text" id="pAge" data-poster="age"></div>
+          <div class="field"><label class="field-label" for="pSign">Twin&rsquo;s sign</label><input type="text" id="pSign" data-poster="sign"></div>
+        </div>
+        <div class="field"><label class="field-label" for="pHour">Twin&rsquo;s play hour</label><input type="text" id="pHour" data-poster="hour" placeholder="7am"></div>
+        <div class="field"><label class="field-label" for="pArtists">Artists you share</label><textarea id="pArtists" data-poster="artists" rows="2"></textarea></div>
+        <div class="field"><label class="field-label" for="shareText">Share text</label>
+        <textarea id="shareText" rows="3" readonly></textarea></div>
+        <button type="button" class="btn ghost small-btn" id="copyShare">Copy share text</button>
+      </div>
+    </div>
+  </div>
+</div></main>
+
+<footer><div class="wrap"><div class="foot-inner">
+  <nav class="foot-links">
+    <a href="/findtwin/how-it-works/">How it works</a>
+    <a href="/findtwin/faq/">Questions</a>
+    <a href="/findtwin/wall/">The wall</a>
+    <a href="/findtwin/audio-twin-poster/">Audio twin poster</a>
+    <a href="/findtwin/find-my-audio-twin/">Find my audio twin</a>
+    <a href="/findtwin/spotify-wrapped-audio-twin/">Spotify Wrapped audio twin</a>
+    <a href="/findtwin/audio-twin-finder/">Audio twin finder</a>
+    <a href="/findtwin/meet-your-audio-twin/">Meet your audio twin</a>
+  </nav>
+  <p class="foot-note">Find Your Twin is a product of <a href="https://xmedium.co">Extra Medium</a>. An independent finder &mdash; not affiliated with Spotify.</p>
+</div></div></footer>
+
+<script src="/findtwin/assets/twin.js"></script>
+</body>
+</html>
