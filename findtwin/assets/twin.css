@@ -63,6 +63,7 @@ h1 .accent{color:var(--salmon)}
 }
 
 h2{font-weight:800;letter-spacing:-.015em;line-height:1.04;font-size:clamp(36px,6vw,62px)}
+h1.page-title{font-weight:800;letter-spacing:-.015em;line-height:1.04;font-size:clamp(36px,6vw,62px);margin-top:22px}
 h3{font-weight:700;font-size:19px;letter-spacing:-.01em}
 p.body,.body{color:var(--paper-dim);font-size:16.5px;line-height:1.65;max-width:62ch}
 .small{font-size:13px;color:var(--paper-faint);line-height:1.6}
