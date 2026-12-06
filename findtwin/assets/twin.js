@@ -1,4 +1,5 @@
-/* Find Your Twin — join flow, poster generator. No counts, no tracking pixels. */
+/* Find Your Twin — join flow, poster generator v2, direct social sharing.
+   No counts, no tracking pixels. */
 (function () {
   "use strict";
 
@@ -89,18 +90,77 @@
     };
   }
 
-  function wrapText(text, x, y, maxWidth, lineHeight, maxLines) {
-    var words = text.split(/\s+/), line = "", lines = 0;
+  /* The uploaded twin card, held in the browser and embedded into the poster.
+     No extraction is claimed — the card image itself is the visual, and the
+     facts come from the confirm fields the user fills from their card. */
+  var cardImg = null, cardReady = false;
+  var twinCardInput = document.getElementById("twinCard");
+  if (twinCardInput) {
+    twinCardInput.addEventListener("change", function () {
+      var file = twinCardInput.files && twinCardInput.files[0];
+      if (!file) { cardImg = null; cardReady = false; drawPoster(); return; }
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () { cardImg = img; cardReady = true; drawPoster(); };
+      img.onerror = function () { cardImg = null; cardReady = false; drawPoster(); };
+      img.src = url;
+    });
+  }
+
+  function uc(s) { return s.toUpperCase(); }
+  function hourLine(h) {
+    h = h.trim();
+    return /^up\b/i.test(h) ? uc(h) : "UP AT " + uc(h);
+  }
+
+  /* Fact blocks: the facts are the hero. Each block is drawn at a base size,
+     then the whole stack is scaled down until it fits its zone — so the
+     frame is full and balanced with 3, 4 or 5 facts, with or without the
+     embedded card image narrowing the column. */
+  function factBlocks(d) {
+    var blocks = [];
+    var head = [];
+    if (d.age) head.push(d.age);
+    if (d.sign) head.push(uc(d.sign));
+    if (head.length) blocks.push({ text: head.join(" · "), base: 112, lh: 1.04, maxLines: 1, gap: 34 });
+    if (d.city) blocks.push({ text: uc(d.city), base: 112, lh: 1.04, maxLines: 2, gap: 34 });
+    if (d.hour) blocks.push({ text: hourLine(d.hour), base: 86, lh: 1.06, maxLines: 1, gap: 40 });
+    if (d.artists) blocks.push({ text: d.artists, base: 64, lh: 1.14, maxLines: 3, gap: 0 });
+    if (!blocks.length) {
+      blocks.push({ text: "OUT THERE", base: 112, lh: 1.04, maxLines: 1, gap: 34 });
+      blocks.push({ text: "Listening to exactly this", base: 64, lh: 1.14, maxLines: 2, gap: 0 });
+    }
+    return blocks;
+  }
+
+  function wrapLines(text, fontPx, maxW, maxLines) {
+    ctx.font = "800 " + fontPx + "px Archivo, Helvetica, Arial, sans-serif";
+    var words = text.split(/\s+/), lines = [], line = "", overflow = false;
     for (var i = 0; i < words.length; i++) {
       var test = line ? line + " " + words[i] : words[i];
-      if (ctx.measureText(test).width > maxWidth && line) {
-        ctx.fillText(line, x, y); y += lineHeight; lines++;
-        if (lines >= maxLines) return y;
+      if (ctx.measureText(test).width > maxW && line) {
+        lines.push(line);
         line = words[i];
+        if (ctx.measureText(line).width > maxW) overflow = true;
       } else { line = test; }
     }
-    if (line) { ctx.fillText(line, x, y); y += lineHeight; }
-    return y;
+    if (line) lines.push(line);
+    if (lines.length > maxLines) overflow = true;
+    return { lines: lines.slice(0, maxLines), overflow: overflow };
+  }
+
+  function drawCover(img, x, y, w, h) {
+    var iw = img.naturalWidth, ih = img.naturalHeight;
+    if (!iw || !ih) return;
+    var scale = Math.max(w / iw, h / ih);
+    var sw = w / scale, sh = h / scale;
+    var sx = (iw - sw) / 2, sy = (ih - sh) * 0.22;
+    ctx.save();
+    ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
+    ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+    ctx.restore();
+    ctx.strokeStyle = "rgba(242,237,228,.30)"; ctx.lineWidth = 2;
+    ctx.strokeRect(x, y, w, h);
   }
 
   function drawPoster() {
@@ -116,46 +176,52 @@
 
     ctx.fillStyle = "#ff7a66"; ctx.fillRect(M, 188, 120, 5);
 
-    var facts = [];
-    if (d.city) facts.push(["Lives in", d.city]);
-    if (d.age) facts.push(["Age", d.age]);
-    if (d.sign) facts.push(["Sign", d.sign]);
-    if (d.hour) facts.push(["Presses play around", d.hour]);
-    if (d.artists) facts.push(["We both live on", d.artists]);
-    if (!facts.length) facts.push(["Out there", "Listening to exactly this"]);
+    /* content zone between the header rule and the footer block */
+    var ZONE_TOP = 262, ZONE_BOT = H - 282, ZONE_H = ZONE_BOT - ZONE_TOP;
 
-    /* Adaptive value size: pick the largest size whose whole fact stack
-       clears the footer zone, so a long artists line can never collide. */
-    var FOOTER_TOP = H - 240, START_Y = 290;
-    function linesFor(text, fs) {
-      ctx.font = "800 " + fs + "px Archivo, Helvetica, Arial, sans-serif";
-      var words = text.split(/\s+/), line = "", n = 1;
-      for (var i = 0; i < words.length; i++) {
-        var test = line ? line + " " + words[i] : words[i];
-        if (ctx.measureText(test).width > W - M * 2 && line) { n++; line = words[i]; } else { line = test; }
+    var hasImg = cardReady && cardImg;
+    var PANEL = null;
+    if (hasImg) {
+      /* panel hugs the card's own ratio so the whole card shows, words
+         uncut; only an extremely tall card gets cropped (top-biased) */
+      var pw = W - M - 656;
+      var ph = pw / (cardImg.naturalWidth / cardImg.naturalHeight);
+      if (ph > ZONE_H) ph = ZONE_H;
+      PANEL = { x: 656, y: ZONE_TOP + (ZONE_H - ph) / 2, w: pw, h: ph };
+    }
+    var factsW = hasImg ? PANEL.x - M - 44 : W - M * 2;
+
+    var blocks = factBlocks(d);
+    var scales = [1.45, 1.32, 1.2, 1.1, 1, .93, .86, .79, .72, .65, .58, .51, .44, .38];
+    var chosen = null;
+    for (var s = 0; s < scales.length; s++) {
+      var sc = scales[s], total = 0, ok = true, laid = [];
+      for (var b = 0; b < blocks.length; b++) {
+        var blk = blocks[b], px = Math.round(blk.base * sc);
+        var w = wrapLines(blk.text, px, factsW, blk.maxLines);
+        if (w.overflow && s < scales.length - 1) { ok = false; break; }
+        var bh = w.lines.length * px * blk.lh;
+        laid.push({ lines: w.lines, px: px, lh: blk.lh, h: bh });
+        total += bh + (b < blocks.length - 1 ? blk.gap * sc : 0);
       }
-      return Math.min(n, 2);
+      if (ok) { chosen = { laid: laid, total: total, gaps: blocks.map(function (x) { return x.gap * sc; }) }; break; }
+      if (s === scales.length - 1) chosen = { laid: laid, total: total, gaps: blocks.map(function (x) { return x.gap * sc; }) };
     }
-    function stackHeight(fs) {
-      var lh = Math.round(fs * 1.16), off = fs + 8, gap = 44, total = 0;
-      facts.forEach(function (f) { total += off + lh * linesFor(f[1], fs) + gap; });
-      return total;
-    }
-    var sizes = [64, 58, 52, 46, 40], fs = sizes[sizes.length - 1];
-    for (var s = 0; s < sizes.length; s++) {
-      if (START_Y + stackHeight(sizes[s]) <= FOOTER_TOP) { fs = sizes[s]; break; }
-    }
-    var lh = Math.round(fs * 1.16), off = fs + 8, gap = 44;
-    var y = START_Y;
-    facts.forEach(function (f) {
-      ctx.fillStyle = "rgba(242,237,228,.45)";
-      ctx.font = "500 24px Archivo, Helvetica, Arial, sans-serif";
-      ctx.fillText(f[0].toUpperCase(), M, y);
+
+    /* vertically centre the stack in its zone — no dead space */
+    var y = ZONE_TOP + Math.max(0, (ZONE_H - chosen.total) / 2);
+    chosen.laid.forEach(function (L, i) {
       ctx.fillStyle = "#f2ede4";
-      ctx.font = "800 " + fs + "px Archivo, Helvetica, Arial, sans-serif";
-      y = wrapText(f[1], M, y + off, W - M * 2, lh, 2);
-      y += gap;
+      ctx.font = "800 " + L.px + "px Archivo, Helvetica, Arial, sans-serif";
+      L.lines.forEach(function (ln) {
+        y += L.px; /* baseline of this line */
+        ctx.fillText(ln, M, y - L.px * (1 - 0.82));
+        y += L.px * (L.lh - 1);
+      });
+      y += chosen.gaps[i] || 0;
     });
+
+    if (PANEL) drawCover(cardImg, PANEL.x, PANEL.y, PANEL.w, PANEL.h);
 
     ctx.fillStyle = "rgba(242,237,228,.45)";
     ctx.font = "500 24px Archivo, Helvetica, Arial, sans-serif";
@@ -174,39 +240,75 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawPoster);
   drawPoster();
 
+  /* ---- share text ---- */
   function shareLine() {
     var d = posterData();
-    var bits = [];
-    if (d.city) bits.push(d.city);
-    if (d.sign) bits.push(d.sign);
-    if (d.hour) bits.push("presses play at " + d.hour);
-    if (d.artists) bits.push("shares " + d.artists + " with me");
-    var desc = bits.length ? bits.join(", ") : "out there";
-    return "Missing: my audio twin. Spotify says you exist — " + desc +
-           ". I joined the search that actually finds you: xmedium.co/findtwin";
+    var parts = [];
+    if (d.city) parts.push(d.city);
+    if (d.sign) parts.push(d.sign);
+    if (d.hour) parts.push("up at " + d.hour);
+    if (d.artists) parts.push(d.artists + " on repeat");
+    var head = "Spotify says my audio twin is out there";
+    if (parts.length) head += " — " + parts.join(", ");
+    return head + ". If this is you, I’m looking for you. Find your twin: xmedium.co/findtwin";
   }
   var shareText = document.getElementById("shareText");
-  function syncShare() { shareText.value = shareLine(); }
+  var shareEdited = false;
+  shareText.addEventListener("input", function () { shareEdited = true; });
+  function syncShare() { if (!shareEdited) shareText.value = shareLine(); }
   Object.keys(posterInputs).forEach(function (k) {
     posterInputs[k].addEventListener("input", syncShare);
   });
   syncShare();
 
+  function flashLabel(btn, text) {
+    var orig = btn.textContent;
+    btn.textContent = text;
+    setTimeout(function () { btn.textContent = orig; }, 2000);
+  }
+
   document.getElementById("copyShare").addEventListener("click", function () {
     shareText.select();
     if (navigator.clipboard) navigator.clipboard.writeText(shareText.value);
     else document.execCommand("copy");
-    this.textContent = "Copied";
-    var btn = this;
-    setTimeout(function () { btn.textContent = "Copy share text"; }, 1800);
+    flashLabel(this, "Copied");
   });
 
-  document.getElementById("downloadPoster").addEventListener("click", function () {
+  function downloadPNG() {
     var a = document.createElement("a");
     a.download = "my-audio-twin-poster.png";
     a.href = canvas.toDataURL("image/png");
     a.click();
-  });
+  }
+  document.getElementById("downloadPoster").addEventListener("click", downloadPNG);
+
+  /* ---- direct social sharing: image + text together via Web Share ---- */
+  var shareBtn = document.getElementById("sharePoster");
+  if (shareBtn) {
+    shareBtn.addEventListener("click", function () {
+      var text = shareText.value;
+      function fallback() {
+        downloadPNG();
+        if (navigator.clipboard) navigator.clipboard.writeText(text);
+        flashLabel(shareBtn, "Poster saved — share text copied");
+      }
+      if (navigator.share || navigator.canShare) {
+        canvas.toBlob(function (blob) {
+          if (!blob) { fallback(); return; }
+          var file = new File([blob], "my-audio-twin-poster.png", { type: "image/png" });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            navigator.share({ files: [file], text: text }).catch(function (err) {
+              if (err && err.name !== "AbortError") fallback();
+            });
+          } else if (navigator.share) {
+            navigator.share({ text: text, url: "https://xmedium.co/findtwin" }).catch(function (err) {
+              if (err && err.name !== "AbortError") fallback();
+            });
+          } else { fallback(); }
+        }, "image/png");
+      } else { fallback(); }
+    });
+  }
 
   /* ---- submit ---- */
   var thanks = document.getElementById("thanks");
@@ -221,6 +323,9 @@
       var src = document.getElementById(map[k]);
       if (src && src.value && !posterInputs[k].value) posterInputs[k].value = src.value;
     });
+    /* upload-mode users get the confirm line: their facts come from their card */
+    var confirmLine = document.getElementById("posterConfirm");
+    if (confirmLine) confirmLine.hidden = modeField.value !== "upload";
     drawPoster(); syncShare();
     thanks.classList.add("open");
     thanks.scrollIntoView({ behavior: "smooth", block: "start" });

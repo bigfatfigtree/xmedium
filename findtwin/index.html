@@ -134,11 +134,13 @@
     <div class="poster-zone">
       <div>
         <canvas id="poster" width="1080" height="1350"></canvas>
-        <button type="button" class="btn" id="downloadPoster">Download your poster</button>
+        <button type="button" class="btn" id="sharePoster">Share your poster</button>
+        <button type="button" class="btn ghost" id="downloadPoster">Download your poster</button>
       </div>
       <div class="poster-fields">
         <h3 style="margin-bottom:16px">Your missing poster</h3>
-        <p class="body" style="margin-bottom:22px">Post it where your twin might see it. Every fact on it comes from what Spotify told you about them &mdash; edit anything before you download.</p>
+        <p class="confirm-line" id="posterConfirm" hidden>Your twin&rsquo;s facts go on your poster &mdash; fill what your card shows.</p>
+        <p class="body" style="margin-bottom:22px">Share it where your twin might see it &mdash; the poster and the words below travel together. Every fact on it comes from what Spotify told you about them, and your twin card rides on it too. Edit anything before you share.</p>
         <div class="field"><label class="field-label" for="pCity">Twin&rsquo;s city</label><input type="text" id="pCity" data-poster="city"></div>
         <div class="grid2">
           <div class="field"><label class="field-label" for="pAge">Twin&rsquo;s age</label><input type="text" id="pAge" data-poster="age"></div>
@@ -146,8 +148,8 @@
         </div>
         <div class="field"><label class="field-label" for="pHour">Twin&rsquo;s play hour</label><input type="text" id="pHour" data-poster="hour" placeholder="7am"></div>
         <div class="field"><label class="field-label" for="pArtists">Artists you share</label><textarea id="pArtists" data-poster="artists" rows="2"></textarea></div>
-        <div class="field"><label class="field-label" for="shareText">Share text</label>
-        <textarea id="shareText" rows="3" readonly></textarea></div>
+        <div class="field"><label class="field-label" for="shareText">Share text &mdash; yours to edit</label>
+        <textarea id="shareText" rows="3"></textarea></div>
         <button type="button" class="btn ghost small-btn" id="copyShare">Copy share text</button>
       </div>
     </div>
