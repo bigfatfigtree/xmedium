@@ -331,8 +331,10 @@
     thanks.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
+  var submitting = false;
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+    if (submitting) return;
     var email = document.getElementById("email");
     if (!email.value || email.value.indexOf("@") < 0) {
       email.focus();
@@ -343,19 +345,35 @@
       openPanel("upload");
       return;
     }
-    var btn = form.querySelector('button[type="submit"]:not([hidden])');
+    /* The thank-you state appears ONLY after Netlify confirms the POST.
+       A failed send keeps the form open with a plain error and a retry —
+       never a false "you're in". (Root cause of the lost 2026-12-05 join:
+       the old catch handler revealed the thank-you state on any failure.) */
+    submitting = true;
+    formError.classList.remove("show");
+    var submitBtns = form.querySelectorAll('button[type="submit"]');
+    submitBtns.forEach(function (b) {
+      b.disabled = true;
+      if (!b.dataset.label) b.dataset.label = b.textContent;
+      b.textContent = "Sending\u2026";
+    });
     var data = new FormData(form);
     fetch("/", {
       method: "POST",
       headers: { "Accept": "application/json" },
       body: data
     }).then(function (res) {
-      if (!res.ok) throw new Error("submit failed");
+      if (!res.ok) throw new Error("submit failed: " + res.status);
       form.style.display = "none";
       revealThanks();
     }).catch(function () {
+      submitting = false;
+      submitBtns.forEach(function (b) {
+        b.disabled = false;
+        b.textContent = b.dataset.label || "Start searching";
+      });
       formError.classList.add("show");
-      revealThanks();
+      formError.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   });
 })();
