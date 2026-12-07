@@ -1528,6 +1528,41 @@ dict(slug="how-to-get-more-referrals-for-a-local-business", cat="Advertising", c
 <p>None of this needs a complicated program, points, or discounts for strangers. A local business earns referrals the plain way: work a customer can describe in one sentence, an ask at the moment they are happiest, an introduction that takes under a minute, and a thank-you that always arrives. Do those four things as a habit, and the best channel a local business has stops being an accident.</p>
 """),
 
+dict(slug="how-do-playlists-work-for-independent-artists", cat="Music", cover=False,
+     title="How Do Playlists Work for Independent Artists?",
+     dek="A playlist add is not one thing. Editors, algorithms, and independent curators each run a different door, and each door opens for a different reason.",
+     date="December 7, 2026", iso="2026-12-07", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="A playlist does not make a song good. It puts a song in front of listeners who can prove, by listening all the way through, that it belongs there.",
+     answer="Playlists work in three layers: editorial playlists are chosen by platform editors, algorithmic playlists are built by software from each listener\u2019s habits, and independent playlists are run by curators and fans. Artists reach the first two by pitching a song before release and earning saves, full listens, and shares after it.",
+     takeaways=[
+       "Editorial, algorithmic, and independent playlists are three different doors, and each one opens for a different reason.",
+       "Pitch an unreleased song early, with an accurate description of the sound, the mood, and the audience it is for.",
+       "Saves, full listens, and shares after release are the proof that decides whether a placement grows or ends."],
+     faq=[
+       ("How do playlists work for independent artists?",
+        "Editorial playlists are chosen by platform editors, algorithmic playlists are built by software from each listener\u2019s listening habits, and independent playlists are run by curators, labels, and fans. An independent artist reaches them by pitching before release and then earning saves, full listens, and shares."),
+       ("Can an independent artist pay to get on a playlist?",
+        "Not on a legitimate editorial playlist. Paying a third party that guarantees placement or streams is against platform rules and can get a song removed. Spending on your own promotion, live shows, and content that sends real listeners to the song is different, and it is allowed."),
+       ("What matters most after a song lands on a playlist?",
+        "What listeners do next. A save, a full listen, a share, and a second play tell the platform the placement fits. A quick skip tells it the opposite. The first days after a placement are when that proof is read most closely.")],
+     keys=["music playlists", "playlist pitching", "independent artists", "editorial playlists", "algorithmic playlists", "music streaming", "Spotify for Artists"],
+     body="""
+<p>Ask an independent artist what they want and a playlist is usually near the top of the list. It sounds like a single door: get the song added, and listeners arrive. In practice it is three different doors, run by three different kinds of decision maker, and each one opens for a different reason. Treating them as one thing is why so much playlist advice fails the artists who follow it.</p>
+<p>There are editorial playlists, chosen by people who work for the streaming platform. There are algorithmic playlists, built by software for each listener from what that listener already plays, saves, and skips. And there are independent playlists, run by curators, small labels, media outlets, and fans. A song can move through all three, but it earns each step differently. That movement is part of the larger pattern we describe in <a href="/magazine/how-does-a-song-break-now/">how a song breaks now</a>: small, real listening first, wider reach after the proof exists.</p>
+<h2>How do editorial playlists work?</h2>
+<p>Editorial playlists are the named ones on the platform&rsquo;s home screen, built around a genre, a mood, or a moment. Editors choose the songs. For an independent artist, the way in is a pitch: on major platforms, an unreleased song can be submitted through the artist dashboard before its release date, with a short description of the sound, the mood, the instruments, and the audience it is for. Editors read those pitches when they build and refresh their lists.</p>
+<p>Two details decide whether a pitch has a fair chance. First, timing: a song pitched well before release can be considered for release-week lists, while a song pitched the day before has almost no window. Second, accuracy: an editor who trusts a description uses the next one. A song pitched as quiet acoustic work that arrives as a loud rock track wastes the one read it was given. The pitch is not a place to oversell. It is a label, and labels work when they are true.</p>
+[[pull]]
+<h2>How do algorithmic playlists work?</h2>
+<p>Algorithmic playlists are personal. Release radar style lists carry new songs from artists a listener already follows. Discovery style lists are built from listening patterns: what people with similar taste saved, finished, and played again. No editor chooses these placements, and no pitch reaches them directly. The software is reading behavior, and the behavior it reads most closely is simple: did the listener stay, save, share, or skip?</p>
+<p>That is why a placement is a test, not a prize. A song added to a list whose listeners skip it in the first seconds sends a clear signal, and the software responds by showing it less. A song that gets saved and replayed sends the opposite signal, and it starts appearing in more personal lists. The artist&rsquo;s real job after any placement is the same as the job before it, which we laid out in <a href="/magazine/how-do-independent-artists-get-heard-without-a-label/">how independent artists get heard without a label</a>: send real listeners who actually want this song, and let their behavior make the case.</p>
+<h2>Are independent playlists worth it?</h2>
+<p>Independent playlists sit between the other two. Some are run carefully by people with a real audience in one genre or one city. Others exist mainly to charge artists for placement, which is the part of this world worth avoiding plainly: paying for guaranteed placement or guaranteed streams breaks platform rules, the streams are often not real listeners, and songs and accounts can be removed for it. A curator who will not say who listens, or who promises numbers before hearing the song, is selling the number, not the audience.</p>
+<p>A good independent playlist is worth a polite, specific pitch, the same way a local curator or a local creator is worth one. Say what the song is, why it fits that list, and where the artist is building an audience. Keep it short. Curators read the way editors read: a true label on the right song gets used, and a generic blast gets skipped. This is ordinary marketing discipline applied to music, the same discipline behind our <a href="/ai-marketing-consulting/">AI marketing consulting</a> work: know exactly who something is for before you ask anyone to carry it.</p>
+<p>None of the three doors replaces the song, the live room, or the listeners an artist already has. Playlists widen what is already moving. An artist who pitches early, describes the song honestly, refuses paid placement, and watches saves and full listens instead of raw stream counts is using the system the way it actually works, rather than the way it is usually sold.</p>
+"""),
+
 ]
 
 def hero_html(a):
