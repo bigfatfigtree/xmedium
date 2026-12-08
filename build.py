@@ -110,7 +110,7 @@ FOOTER = """<footer class="finale">
 <div class="fin-brand"><a class="brand" href="/"><img src="/assets/img/em-icon-shout.png" alt="Extra Medium logo"><span class="wm">extra medium.</span></a>
 <p>A marketing agency and product lab. We build businesses people can&rsquo;t ignore &mdash; for clients, and for ourselves.</p></div>
 <div><h4>Explore</h4><a href="/work/">Work</a><a href="/services/">Studio</a><a href="/labs/">Labs</a><a href="/about/">About</a><a href="/magazine/">Extra Extra</a><a href="/merch/">Merch</a><a href="/contact/">Contact</a></div>
-<div><h4>Labs</h4><a href="/labs/magpie/">Magpie &mdash; flagship</a><a href="https://magpielocal.com">magpielocal.com</a><a href="https://hapsta.co">hapsta.co</a><a href="/findtwin/">Find Your Twin <span style="color:var(--mag)">&middot; new</span></a><a href="/labs/">All ventures</a></div>
+<div><h4>Labs</h4><a href="/labs/magpie/">Magpie &mdash; flagship</a><a href="https://magpielocal.com">magpielocal.com</a><a href="https://hapsta.co">hapsta.co</a><a href="/labs/reviewripple/">ReviewRipple <span style="color:var(--mag)">&middot; new</span></a><a href="https://reviewripple.co">reviewripple.co</a><a href="/findtwin/">Find Your Twin <span style="color:var(--mag)">&middot; new</span></a><a href="/labs/">All ventures</a></div>
 <div><h4>Connect</h4><a href="mailto:hello@xmedium.co">hello@xmedium.co</a><a href="https://www.linkedin.com/in/jeffrimmer">LinkedIn</a><a href="/contact/">Start a project</a></div>
 </div>
 <div class="fin-word" aria-hidden="true">extra medium.</div>
@@ -345,7 +345,7 @@ labs = """
 <section class="phero"><div class="wrap">
 <p class="kick rv">Extra Medium Labs</p>
 <h1 class="rv">Things we build when <span class="it">nobody hired us to.</span></h1>
-<p class="lede rv">Labs is where the studio puts its own money where its advice is. Two live products of our own &mdash; one flagship, one core project &mdash; and a small bench behind them. Nothing else. Focus is a feature.</p>
+<p class="lede rv">Labs is where the studio puts its own money where its advice is. Three live products of our own &mdash; one flagship, two core projects &mdash; and a small bench behind them. Nothing else. Focus is a feature.</p>
 [[layers:collage-labs|Black and white collage of a bird perched on a marble statue head beside a vintage camera, over electric blue]]
 </div></section>
 <section><div class="wrap">
@@ -378,6 +378,18 @@ labs = """
 <p class="note rv" style="margin-top:22px">Status, honestly: live at hapsta.co, waitlist open, first sessions forming. Fans request the celebrities they want, and those requests decide who gets approached first. No payments are live yet &mdash; the waitlist hears first.</p>
 </div></section>
 <section><div class="wrap">
+<div class="flagship rv"><div class="flagship-grid">
+<div class="flagship-copy"><span class="badge">New &middot; Live</span>
+<img class="logo" src="/assets/img/reviewripple-logo.png" alt="ReviewRipple">
+<h3 style="font-size:1.8rem;line-height:1.08">Every client review, on every site that matters.</h3>
+<p>A realtor&rsquo;s clients mean to leave a review. They just never get around to posting it in nine places. ReviewRipple sends one link after closing, and the client taps through a guided review run &mdash; Zillow, Google, Realtor.com, Yelp, Facebook and the rest &mdash; approving their words once while the wording is adjusted for each site. Reminders pick up exactly where they stopped.</p>
+<div class="stats"><div><b><span data-count="9">9</span></b><span>Review profiles in one run</span></div><div><b><span data-count="1">1</span></b><span>Link to send</span></div><div><b>$29</b><span>Solo, per month</span></div></div>
+<div class="cta-row"><a class="btn p" href="/labs/reviewripple/">The full case study</a><a class="btn" href="https://reviewripple.co">reviewripple.co</a></div></div>
+<div class="flagship-media"><img src="/assets/img/reviewripple-og.jpg" alt="ReviewRipple — reviews everywhere, one link for realtors"></div>
+</div></div>
+<p class="note rv" style="margin-top:22px">Status, honestly: live at reviewripple.co since December 2026, built for realtors first, on an engine that fits any trade where one happy client should be findable everywhere. Your first client is free. Operated by Extra Medium LLC.</p>
+</div></section>
+<section><div class="wrap">
 <div class="sec-head block rv"><p class="kick">In development</p><h2 style="margin-top:14px">The next <span class="it">bench.</span></h2>
 <p class="lede">Two ventures in active development. Everything else we&rsquo;ve explored has been archived off this page &mdash; focus is a feature.</p></div>
 <div class="grid2" style="margin-top:26px">
@@ -397,7 +409,7 @@ labs = """
 """
 
 page("Extra Medium Labs | Magpie, Our Flagship Product",
-     "Extra Medium Labs builds the studio's own products. Flagship: Magpie, the live local creator marketing platform. Core project: Hapsta, live rooms where fans hang out with famous people. In development: Roon and JAWNRA.",
+     "Extra Medium Labs builds the studio's own products. Flagship: Magpie, the live local creator marketing platform. Core projects: Hapsta, live rooms where fans hang out with famous people, and ReviewRipple, one link that puts a realtor's client reviews on every profile. In development: Roon and JAWNRA.",
      "/labs/", "labs", labs, crumb_ld([("Home", "/"), ("Labs", "/labs/")]))
 print("labs done")
 
@@ -467,6 +479,75 @@ page("Magpie — Flagship Product of Extra Medium Labs",
 "about":{"@type":"SoftwareApplication","name":"Magpie","applicationCategory":"BusinessApplication","url":"https://magpielocal.com","creator":{"@id":"https://xmedium.co/#org"}}}
 </script>""" + crumb_ld([("Home", "/"), ("Labs", "/labs/"), ("Magpie", "/labs/magpie/")]))
 print("case study done")
+
+# ============ ReviewRipple CASE STUDY ============
+reviewripple = """
+<section class="phero"><div class="wrap">
+<p class="kick rv">Extra Medium Labs &middot; New &middot; Case study</p>
+<img class="rv" src="/assets/img/reviewripple-logo.png" alt="ReviewRipple" style="height:52px;width:auto;margin:24px 0 6px">
+<h1 class="rv" style="max-width:20ch">One link. Every review site. <span class="it">Done.</span></h1>
+<p class="lede rv">ReviewRipple is the review platform built, branded and operated by Extra Medium. After a closing, a realtor sends one link; their client taps through a guided review run that lands their review on every one of the agent&rsquo;s profiles &mdash; and the agent stops chasing.</p>
+<div class="cta-row rv"><a class="btn p" href="https://reviewripple.co">Visit reviewripple.co</a><a class="btn" href="https://app.reviewripple.co">Open the app</a></div>
+<p class="note rv" style="margin-top:20px">Case study by Jeff Rimmer, Founder &middot; Extra Medium Labs &middot; December 2026</p>
+<div class="hero-meta rv">
+<div><b>Live</b><span>Product &amp; app, since Dec 2026</span></div>
+<div><b><span data-count="9">9</span></b><span>Review profiles in one run</span></div>
+<div><b><span data-count="1">1</span></b><span>Link per client</span></div>
+<div><b>Free</b><span>Your first client</span></div>
+</div>
+<figure class="frame bleed rv" style="margin-top:30px"><img data-plx="0.06" src="/assets/img/reviewripple-og.jpg" alt="ReviewRipple — one link takes a client through a review run across the agent's profiles"></figure>
+</div></section>
+<section><div class="wrap"><div class="split">
+<div class="prose rv"><p class="kick">The problem</p><h2>Happy clients. <span class="it">Empty profiles.</span></h2>
+<p>A realtor&rsquo;s next listing is decided by what a stranger finds online &mdash; and what they find is spread across Zillow, Google, Realtor.com, Yelp, Facebook and half a dozen more profiles, most of them thin.</p>
+<p>It isn&rsquo;t that clients won&rsquo;t write the review. They say yes at the closing table, then life happens, and nobody posts the same review nine times. So agents chase by text and email, one site at a time, and mostly give up.</p>
+<p><b>So we built the run</b> &mdash; one link that walks the client through every profile in order, each step landing on the actual review form, with the review written once, approved once, and adjusted for each site along the way.</p></div>
+<div class="prose rv"><p class="kick">The standard</p><h2>Never posted <span class="it">for them.</span></h2>
+<p>ReviewRipple never posts as the client &mdash; platform rules and plain honesty both say no. The client reads and approves their words; the run just removes every other excuse: the right form, in the right order, their words reworded so no two sites read like copies.</p>
+<p>And if they stop halfway, the reminders don&rsquo;t start over. They resume at the exact step the client left, and stop for good the moment the run is done.</p></div>
+</div></div></section>
+<div class="band-media"><img class="bandimg" data-plx="0.1" src="/assets/img/street-night.jpg" alt="A neighborhood street at night — the streets an agent's reviews have to win">
+<div class="cap"><div class="wrap"><p class="kick light">Built by the studio</p><h2 style="max-width:24ch;margin-top:10px">Brand. Product. Pricing. <span class="it">Built end to end, here.</span></h2></div></div></div>
+<section><div class="wrap"><div class="split" style="align-items:start">
+<div class="prose rv"><p class="kick">What we built</p><h2>Everything a launch takes. <span class="it">Ours.</span></h2>
+<p><b>Brand &amp; naming</b> &mdash; ReviewRipple, named and designed here: black, teal ripple arcs, and the promise carried in the name itself.</p>
+<p><b>Product &amp; platform</b> &mdash; agent setup in minutes, one review run per client across 9 profiles (a 10th, Experience.com, if the agent connects it), one-button CRM sign-ins, and reminders that resume where the client stopped.</p></div>
+<div class="prose rv"><p><b>Business model</b> &mdash; published pricing, like everything we ship: Solo $29 a month, Pro $49 with AI review replies, brokerages $200 a month for the first 20 seats. Your first client is free.</p>
+<p><b>Findability layer</b> &mdash; every run feeds neighborhood review pages and search schema, so the reviews a client leaves also make the agent easier to find in search and AI answers. <b>Operations</b> &mdash; run daily by this studio, under Extra Medium LLC.</p>
+<div class="cta-row"><a class="btn p" href="/contact/">Want this for your product? &rarr;</a></div></div>
+</div></div></section>
+<section><div class="wrap">
+<div class="sec-head rv"><h2>Four steps, <span class="it">no chasing.</span></h2><span class="mono">How a review run works</span></div>
+<div class="steps" style="margin-top:26px">
+<div class="step rv"><b>01 &middot; The closing</b><h3>The agent adds the client</h3><p>Name and email, done. ReviewRipple hands back one link, shared by text, WhatsApp or the agent&rsquo;s own email.</p></div>
+<div class="step rv" style="transition-delay:.07s"><b>02 &middot; The run</b><h3>The client taps through</h3><p>Each step lands on the actual review form for that site &mdash; Zillow, Google, Realtor.com, Yelp, Facebook and the rest. Nothing to hunt for.</p></div>
+<div class="step rv" style="transition-delay:.14s"><b>03 &middot; One approval</b><h3>Approved once, worded per site</h3><p>The client approves their words a single time. The run carries them to every profile, reworded for each, never posted as the client.</p></div>
+<div class="step rv" style="transition-delay:.21s"><b>04 &middot; The ripple</b><h3>Reviews land everywhere</h3><p>Every profile a buyer checks now carries the story. Reminders stop, and the agent watches it land from one dashboard.</p></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<div class="sec-head block rv"><p class="kick">Why it&rsquo;s in Labs</p><h2 style="margin-top:14px">ReviewRipple is the studio&rsquo;s <span class="it">second proof.</span></h2>
+<p class="lede">Magpie proved we can build a two-sided marketplace. ReviewRipple proves the same team can take a narrow, everyday pain &mdash; reviews scattered across nine profiles &mdash; and ship the simple product that ends it.</p></div>
+<div class="grid3" style="margin-top:26px">
+<a class="card rv" href="https://reviewripple.co"><span class="num">For realtors</span><h3>Your first client is free</h3><p>One link after closing, reviews on every profile. Solo is $29 a month when you&rsquo;re ready.</p><span class="arrow">reviewripple.co &rarr;</span></a>
+<a class="card rv" style="transition-delay:.08s" href="https://reviewripple.co"><span class="num">For brokerages</span><h3>Every agent, one dashboard</h3><p>$200 a month for the first 20 seats, and the brokerage&rsquo;s own review profiles locked into every agent&rsquo;s run.</p><span class="arrow">reviewripple.co &rarr;</span></a>
+<a class="card rv" style="transition-delay:.16s" href="/contact/"><span class="num">For your launch</span><h3>Want this done for your product?</h3><p>That&rsquo;s the studio side. Same team, same standards, your budget this time.</p><span class="arrow">Start a conversation &rarr;</span></a>
+</div>
+<p class="note rv" style="margin-top:26px">ReviewRipple is a product of Extra Medium Labs, operated by Extra Medium LLC. Status: live since December 2026 at reviewripple.co. Realtors are the face at launch; the engine underneath is built to fit other trades.</p>
+</div></section>
+"""
+
+page("ReviewRipple — New Product of Extra Medium Labs",
+     "ReviewRipple is the live review platform built and operated by Extra Medium Labs: one link after closing takes a realtor's client through a guided review run across all 9 of their profiles, reminders included.",
+     "/labs/reviewripple/", "labs", reviewripple, """<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"ReviewRipple — New Product of Extra Medium Labs",
+"description":"ReviewRipple is the live review platform built and operated by Extra Medium Labs: one link after closing takes a realtor's client through a guided review run across all 9 of their profiles, reminders included.",
+"author":{"@id":"https://xmedium.co/#jeff"},"publisher":{"@id":"https://xmedium.co/#org"},
+"datePublished":"2026-12-08","dateModified":"2026-12-08","mainEntityOfPage":"https://xmedium.co/labs/reviewripple/",
+"image":"https://xmedium.co/assets/img/reviewripple-og.jpg",
+"about":{"@type":"SoftwareApplication","name":"ReviewRipple","applicationCategory":"BusinessApplication","url":"https://reviewripple.co","creator":{"@id":"https://xmedium.co/#org"}}}
+</script>""" + crumb_ld([("Home", "/"), ("Labs", "/labs/"), ("ReviewRipple", "/labs/reviewripple/")]))
+print("reviewripple case study done")
 
 # ============ ABOUT ============
 about = """
