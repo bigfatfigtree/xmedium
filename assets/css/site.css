@@ -227,13 +227,14 @@ footer.finale{margin-top:64px}
 .fin-cta-band{background:var(--mag);color:#fff;padding:40px 0 44px}
 .fin-cta-band h2{color:#fff;font-size:clamp(2rem,6vw,3rem)}
 .fin-cta-band p{line-height:1.58;font-weight:500;margin:12px 0 4px;max-width:52ch}
-.fin-idea{display:grid;gap:18px;margin-top:28px;border-top:1px solid rgba(255,255,255,.4);padding-top:24px}
+.fin-idea{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-bottom:30px;border-bottom:1px solid rgba(23,19,14,.18);padding-bottom:26px}
+.fin-idea>*{min-width:0}
 @media(min-width:900px){.fin-idea{grid-template-columns:1fr 1fr;gap:44px;align-items:start}}
 .fin-idea-h{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:1.7rem}
 .fin-idea-txt p{font-weight:500;line-height:1.55;margin-top:8px;opacity:.92}
 .idea-label{font-size:.64rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;display:block;margin-bottom:10px}
 .idea-row{display:flex;gap:10px}
-.idea-row input{flex:1;min-width:0;border:none;border-radius:99px;padding:15px 19px;font:inherit;background:#fff;color:var(--ink)}
+.idea-row input{flex:1;min-width:0;border:1px solid rgba(23,19,14,.28);border-radius:99px;padding:15px 19px;font:inherit;background:#fff;color:var(--ink)}
 .idea-row .btn{border:none;white-space:nowrap}
 .idea-micro{font-size:.8rem;margin-top:10px;opacity:.85;font-weight:500}
 .idea-done{font-weight:700;font-size:1.05rem;padding:16px 0}

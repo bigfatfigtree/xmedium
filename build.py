@@ -56,7 +56,7 @@ def head(title, desc, path, extra_ld=""):
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-66VWYP4TE3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-66VWYP4TE3');</script>
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/assets/img/em-icon-square.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/css/site.css?v=27">
+<link rel="stylesheet" href="/assets/css/site.css?v=28">
 {FONTS}
 {ORG_LD}
 {extra_ld}
@@ -95,6 +95,8 @@ FOOTER = """<footer class="finale">
 <h2 class="rv">Start a <span class="it">conversation.</span></h2>
 <p class="rv">A project, a bigger problem, or a marketing seat you need filled by someone senior. The first conversation is free and specific.</p>
 <div class="cta-row rv"><a class="btn white" href="/contact/">Start a project</a><a class="btn ghost" href="mailto:hello@xmedium.co">hello@xmedium.co</a></div>
+</div></div>
+<div class="fin-main"><div class="wrap">
 <div class="fin-idea" id="ideaCap">
 <div class="fin-idea-txt"><h3 class="fin-idea-h">The Extra Idea.</h3><p>One stolen-worthy business idea in your inbox, every week. Steal it, use it, watch it work.</p></div>
 <form class="idea-form" name="extra-idea" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?idea=1">
@@ -104,8 +106,6 @@ FOOTER = """<footer class="finale">
 <p class="idea-micro">One email a week. Unsubscribe anytime. No pitch decks, promise.</p>
 </form>
 </div>
-</div></div>
-<div class="fin-main"><div class="wrap">
 <div class="fin-grid">
 <div class="fin-brand"><a class="brand" href="/"><img src="/assets/img/em-icon-shout.png" alt="Extra Medium logo"><span class="wm">extra medium.</span></a>
 <p>A marketing agency and product lab. We build businesses people can&rsquo;t ignore &mdash; for clients, and for ourselves.</p></div>
@@ -119,12 +119,14 @@ FOOTER = """<footer class="finale">
 </footer>
 <script src="/assets/js/site.js?v=15"></script></body></html>"""
 
-# Pages that already end with their own CTA band use this footer (band headline
-# removed, Extra Idea form kept) so the CTA never doubles up.
-FOOTER_PLAIN = FOOTER.replace("""<h2 class="rv">Start a <span class="it">conversation.</span></h2>
+# Pages that already end with their own CTA band use this footer (the whole
+# conversation band removed, Extra Idea form kept) so the CTA never doubles up.
+FOOTER_PLAIN = FOOTER.replace("""<div class="fin-cta-band"><div class="wrap">
+<h2 class="rv">Start a <span class="it">conversation.</span></h2>
 <p class="rv">A project, a bigger problem, or a marketing seat you need filled by someone senior. The first conversation is free and specific.</p>
 <div class="cta-row rv"><a class="btn white" href="/contact/">Start a project</a><a class="btn ghost" href="mailto:hello@xmedium.co">hello@xmedium.co</a></div>
-""", "").replace('<footer class="finale">', '<footer class="finale plain">').replace('<div class="fin-cta-band">', '<div class="fin-cta-band plain">')
+</div></div>
+""", "").replace('<footer class="finale">', '<footer class="finale plain">')
 
 
 import json as _json, os as _os
@@ -3309,7 +3311,7 @@ print("merch done")
 # 404 in the new system
 pathlib.Path(ROOT / "404.html").write_text("""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Not found | Extra Medium</title><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/assets/img/em-icon-square.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/css/site.css?v=27">
+<title>Not found | Extra Medium</title><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/assets/img/em-icon-square.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/css/site.css?v=28">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"></head>
 <body><section class="phero"><div class="wrap"><p class="kick">404</p><h1>This page is a Small. <span class="it">We don&rsquo;t stock those.</span></h1>
 <p class="lede">It doesn&rsquo;t exist anymore &mdash; the site was rebuilt around the work and our flagship product. Try one of these:</p>
