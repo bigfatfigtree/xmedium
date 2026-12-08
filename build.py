@@ -1563,6 +1563,41 @@ dict(slug="how-do-playlists-work-for-independent-artists", cat="Music", cover=Fa
 <p>None of the three doors replaces the song, the live room, or the listeners an artist already has. Playlists widen what is already moving. An artist who pitches early, describes the song honestly, refuses paid placement, and watches saves and full listens instead of raw stream counts is using the system the way it actually works, rather than the way it is usually sold.</p>
 """),
 
+dict(slug="how-much-does-local-tv-advertising-cost", cat="Media", cover=False,
+     title="How Much Does Local TV Advertising Cost for a Small Business?",
+     dek="There is no single price for a local TV spot. The market, the hour, the length, and how often it runs set the number, and production is a separate bill.",
+     date="December 8, 2026", iso="2026-12-08", mins=6,
+     hero=("layers", "collage-work"),
+     pull="A TV spot is not expensive or cheap on its own. It is expensive or cheap for the hour it runs in, the market it runs in, and the job it was bought to do.",
+     answer="Local TV advertising cost depends on the size of the market, the time of day, the length of the spot, and how often it runs. Prime time in a large market costs the most. Off-peak time in a smaller market costs far less. Production is a separate cost.",
+     takeaways=[
+       "Local TV has no single price: market size, time of day, spot length, and frequency set the cost of the airtime.",
+       "Production is a separate cost from airtime, and a simple, well-made spot usually beats an expensive one with a weak offer.",
+       "Judge local TV the way you judge any channel: on calls, visits, and sales, not on how the spot felt to watch."],
+     faq=[
+       ("How much does local TV advertising cost for a small business?",
+        "It depends on the market, the time of day, the length of the spot, and how often it runs. Prime time in a large market costs the most, while off-peak time in a smaller market costs far less. Ask the station for a written rate for the exact schedule before you commit."),
+       ("Is production included in the cost of a TV spot?",
+        "Usually not. Airtime and production are separate costs. Some stations offer basic production as part of a package, but the business should ask what is included, who owns the finished spot, and whether it can run elsewhere."),
+       ("Is local TV advertising worth it for a small business?",
+        "It can be, when the business needs broad local recognition and the spot runs often enough, in the right hours, to be remembered. It is a poor fit when the budget only stretches to a few scattered spots. Judge it on calls, visits, and sales.")],
+     keys=["local TV advertising cost", "TV advertising for small business", "local television", "media buying", "broadcast advertising", "media plan", "local marketing"],
+     body="""
+<p>Ask a station how much a TV spot costs and the honest answer is a question back: which market, which hour, how long, and how often? Local television is not sold at one price. It is sold as time, and time is worth different amounts in different places and at different hours. A business that understands what sets the price can buy TV with its eyes open. A business that only asks for the cheapest rate usually buys the hours nobody else wanted.</p>
+<p>That does not make TV a mystery, and it does not make it off limits to a small business. It makes it a purchase like any other in a <a href="/magazine/what-is-a-media-plan-for-a-small-business/">media plan for a small business</a>: the audience, the timing, and the job come first, and the price is read against those, not on its own.</p>
+<h2>What actually sets the price of a local TV spot?</h2>
+<p>Four things set the price of the airtime. The first is the market. A spot that reaches a large metro audience costs more than the same spot in a smaller market, because the buyer is paying for the number of households the station can deliver. The second is the time of day. Morning and evening news and prime time carry the largest audiences, so they carry the highest rates. Midday, late night, and weekend hours cost less because fewer people are watching.</p>
+<p>The third is length. A 30-second spot is the standard unit; a 15-second spot costs less and says less, and longer formats cost more. The fourth is frequency: how many times the spot runs, and over how many weeks. One spot, once, is not a campaign. Television works through repetition, the same way we described in <a href="/magazine/is-local-radio-advertising-still-worth-it/">whether local radio advertising is still worth it</a>, so the real cost is the cost of the whole schedule, not the cost of a single airing.</p>
+[[pull]]
+<h2>Is production included, or is it a separate cost?</h2>
+<p>Production is usually a separate cost, and it is the one first-time buyers most often forget to ask about. Airtime buys the slot. It does not write, film, or edit the spot that fills it. Some stations offer basic production as part of a package, which can be a sensible starting point. A business should still ask three plain questions before signing: what exactly is included, who owns the finished spot, and can it run on the business&rsquo;s own channels and website as well?</p>
+<p>Production does not have to be expensive to work. A clear offer, a real person from the business, and one idea stated plainly will usually beat a costly production built around a vague message. That is the same standard as any local ad: as we put it in <a href="/magazine/what-makes-a-good-ad-for-a-local-business/">what makes a good ad for a local business</a>, one customer, one problem, and one clear next step. Television does not reward a long list of services read quickly over pictures of the building.</p>
+<h2>How do you know if local TV is worth the cost?</h2>
+<p>Start with the job. Local TV is a recognition medium. It puts a name and a face in front of a whole market, repeatedly, in a setting people already trust. For a business that most of its market has never heard of, that is real work, and it is work social posts alone do slowly. For a business that needs a specific customer to act this week, search and direct channels usually answer faster and cheaper.</p>
+<p>Then read the schedule, not the rate card. Ask which programs and hours the spots will run in, how many people in your actual service area that reaches, and how often a viewer is likely to see it. A low rate for hours your customers are asleep is not a saving. A higher rate inside the local news your customers watch every night may be the better buy. Get the full schedule and the full price, production included, in writing before anything is agreed.</p>
+<p>Finally, judge it the way every channel should be judged: on what happened. Calls, visits, searches for the business by name, and sales in the weeks the schedule ran. Television is harder to trace than a click, but it is not untraceable, and a business that watches those numbers will know within one schedule whether TV earned its place. Bought that way, with the job clear and the whole cost in writing, local TV is neither a gamble nor a luxury. It is one channel, priced by time, doing the one job it is good at.</p>
+"""),
+
 ]
 
 def hero_html(a):
