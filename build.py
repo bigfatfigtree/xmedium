@@ -385,7 +385,7 @@ labs = """
 <p>A realtor&rsquo;s clients mean to leave a review. They just never get around to posting it in nine places. ReviewRipple sends one link after closing, and the client taps through a guided review run &mdash; Zillow, Google, Realtor.com, Yelp, Facebook and the rest &mdash; approving their words once while the wording is adjusted for each site. Reminders pick up exactly where they stopped.</p>
 <div class="stats"><div><b><span data-count="9">9</span></b><span>Review profiles in one run</span></div><div><b><span data-count="1">1</span></b><span>Link to send</span></div><div><b>$29</b><span>Solo, per month</span></div></div>
 <div class="cta-row"><a class="btn p" href="/labs/reviewripple/">The full case study</a><a class="btn" href="https://reviewripple.co">reviewripple.co</a></div></div>
-<div class="flagship-media"><img src="/assets/img/reviewripple-og.jpg" alt="ReviewRipple — reviews everywhere, one link for realtors"></div>
+<div class="flagship-media"><img src="/assets/img/reviewripple-og.jpg" alt="ReviewRipple — reviews everywhere, one link for realtors" style="object-fit:contain;background:#050505;filter:none"></div>
 </div></div>
 <p class="note rv" style="margin-top:22px">Status, honestly: live at reviewripple.co since December 2026, built for realtors first, on an engine that fits any trade where one happy client should be findable everywhere. Your first client is free. Operated by Extra Medium LLC.</p>
 </div></section>
@@ -495,7 +495,7 @@ reviewripple = """
 <div><b><span data-count="1">1</span></b><span>Link per client</span></div>
 <div><b>Free</b><span>Your first client</span></div>
 </div>
-<figure class="frame bleed rv" style="margin-top:30px"><img data-plx="0.06" src="/assets/img/reviewripple-og.jpg" alt="ReviewRipple — one link takes a client through a review run across the agent's profiles"></figure>
+<figure class="frame flat bleed rv" style="margin-top:30px"><img src="/assets/img/reviewripple-og.jpg" alt="ReviewRipple — one link takes a client through a review run across the agent's profiles"></figure>
 </div></section>
 <section><div class="wrap"><div class="split">
 <div class="prose rv"><p class="kick">The problem</p><h2>Happy clients. <span class="it">Empty profiles.</span></h2>
