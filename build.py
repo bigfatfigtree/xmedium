@@ -1681,6 +1681,41 @@ dict(slug="how-much-does-local-tv-advertising-cost", cat="Media", cover=False,
 <p>Finally, judge it the way every channel should be judged: on what happened. Calls, visits, searches for the business by name, and sales in the weeks the schedule ran. Television is harder to trace than a click, but it is not untraceable, and a business that watches those numbers will know within one schedule whether TV earned its place. Bought that way, with the job clear and the whole cost in writing, local TV is neither a gamble nor a luxury. It is one channel, priced by time, doing the one job it is good at.</p>
 """),
 
+
+dict(slug="how-can-a-realtor-get-reviews-on-every-site", cat="The Lab", cover=False,
+     title="How Can a Realtor Get Reviews on Every Site Without Asking Clients Nine Times?",
+     dek="Clients mean to leave the review. They do not mean to repeat it on nine profiles. One link, one approval, and a guided run fixes the part that was actually broken.",
+     date="December 9, 2026", iso="2026-12-09", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="A client will do a kind thing once, gladly. Ask them to do it nine times and you have turned gratitude into homework.",
+     answer="A realtor gets reviews on every site by sending one link after closing instead of nine separate asks. The client answers once, approves the wording once, and follows a guided run that lands the review on each profile, with reminders that resume where they stopped.",
+     takeaways=[
+       "The problem is not willingness. It is repetition: nine profiles means nine separate asks, and most clients stop after the first.",
+       "One link after closing, one approval from the client, and a guided run can carry the same review to every profile.",
+       "A review tool should never post as the client. The client reads and approves their own words on every site."],
+     faq=[
+       ("How many review profiles does a realtor usually have?",
+        "A working realtor can have profiles on Zillow, Google, Realtor.com, Yelp, Homes.com, Facebook, Nextdoor, and RateMyAgent, plus a brokerage Google profile. That is nine places a happy client would have to visit if the agent asked for each one separately."),
+       ("Does ReviewRipple post reviews for the client?",
+        "No. ReviewRipple never posts as the client. The client answers once, approves the wording, and taps through the run themselves, with the wording adjusted for each site so no two profiles read like copies."),
+       ("What happens if a client stops halfway through?",
+        "The reminders resume where the client stopped, rather than starting over. The unfinished steps are the ones that come back, on day three and day seven, and the reminders stop when the review run is finished.")],
+     keys=["realtor reviews", "ReviewRipple", "review run", "Google reviews for realtors", "Zillow reviews", "client reviews", "realtor marketing"],
+     body="""
+<p>Every realtor knows the moment. The closing went well, the client is happy, and the client says the words agents love to hear: of course I will leave you a review. Then almost nothing happens. Not because the client changed their mind, and not because the work was forgettable. Because the review the agent needs is not one review. It is the same review, repeated by hand, on profile after profile.</p>
+<p>A working agent can have nine profiles that matter: Zillow, their own Google profile, the brokerage Google profile, Realtor.com, Yelp, Homes.com, Facebook, Nextdoor, and RateMyAgent. A buyer choosing an agent reads those profiles the way a diner reads restaurant reviews, and a profile with two reviews loses to a profile with forty, even when the two-review agent did the better work. So the ask is real. The problem is the shape of the ask.</p>
+<h2>Why do clients agree to leave a review and then not do it?</h2>
+<p>Because agreement and completion are different things. At the closing table, leaving a review sounds like one small task. At home that night, it is nine logins, nine forms, and nine chances to get distracted by dinner, boxes, and a new house. Most clients finish the first one, usually Google, and mean to do the rest later. Later rarely comes, and the agent is left choosing between chasing a happy client and letting the other eight profiles stay thin.</p>
+<p>Chasing has its own cost. Every reminder an agent sends by hand spends a little of the goodwill the closing built. That is why so many agents simply stop asking, and why the pattern we described in <a href="/magazine/how-to-get-more-google-reviews/">how to get more Google reviews</a> holds here too: reviews grow when asking is part of the process and takes under a minute, not when it depends on the agent remembering to follow up.</p>
+[[pull]]
+<h2>What does one link change?</h2>
+<p><a href="https://reviewripple.co">ReviewRipple</a>, the newest product from Extra Medium Labs, replaces the nine asks with one link sent after closing. The client taps through a guided review run: they answer once, approve their words once, and the run takes them to the right review form on each profile in turn, starting with Google. The wording is adjusted for each site, so the profiles do not read like copies of each other. The client still posts every review themselves. Nothing is posted as the client, and nothing goes up that the client has not read and approved.</p>
+<p>The order matters, too. Each step lands the client on the actual write-a-review form for that profile, not a general profile page they have to search. Yelp sits last in the run and can be switched off, because its rules and its readers are different. If the client stops halfway, the reminders on day three and day seven resume at the unfinished step instead of starting the whole run again, and they stop once the run is finished. The full build, and the reasoning behind it, is in <a href="/labs/reviewripple/">the ReviewRipple case study in our Labs</a>.</p>
+<h2>What should a realtor check before using any review tool?</h2>
+<p>Three things. First, who posts. If a tool posts reviews on the client&rsquo;s behalf, walk away: platform rules and plain honesty both say the review has to come from the client. Second, where each step lands. A link that drops a client on a profile page and wishes them luck will lose most of them; the step has to open the review form itself. Third, what it costs and what is free to test. ReviewRipple is $29 a month for a solo agent, $49 for Pro, and $200 a month for a brokerage&rsquo;s first 20 seats, and the first client run is free, so an agent can watch a real client finish before paying anything.</p>
+<p>None of this changes what makes a review worth reading. A specific sentence about how an agent handled a hard negotiation or a first viewing will always beat a row of stars with no words. What one link changes is the arithmetic around that sentence. One happy client, asked once, in a way that takes minutes, can now leave the review on every profile a future client will check. The gratitude was always there. It just needed a shorter path.</p>
+<p>ReviewRipple is one of the products built in <a href="/labs/">Extra Medium Labs</a>, where the studio builds the tools it could not find. Realtors are the first trade it serves, because the closing gives the ask a natural moment. Any business whose customers have to repeat themselves to help it will recognize the problem.</p>
+"""),
 ]
 
 def hero_html(a):
