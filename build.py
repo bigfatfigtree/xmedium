@@ -1754,6 +1754,42 @@ dict(slug="how-do-you-know-if-your-marketing-is-working", cat="Marketing", cover
 <p>If sorting the piles feels impossible because nobody owns the numbers, that is a leadership gap, not a reporting gap. It is the work described in our guide to <a href="/fractional-cmo/">what a fractional CMO does</a>: one person owns the strategy, the calendar and the result, and answers for the number in plain language. Whether that person is you, a senior hire or a fractional seat, someone has to be able to say, this brought in this many customers, at this cost, and here is what we do next.</p>
 <p>So the test stays simple. Count customers first. Track where they came from. Compare what each one cost with what each one is worth. Do that every month, in writing, and you will know whether your marketing is working, not because a report told you so, but because you can point to the people it brought through the door.</p>
 """),
+dict(slug="how-do-you-build-an-email-list-for-a-local-business", cat="Marketing", cover=False,
+     title="How Do You Build an Email List for a Local Business?",
+     dek="You do not buy a list. You earn one, one customer at a time, at the counter, on the receipt, and on the pages people already visit.",
+     date="December 11, 2026", iso="2026-12-11", mins=6,
+     hero=("layers", "collage-home"),
+     pull="A list is not a database you buy. It is a room full of people who already know your name and said yes.",
+     answer="Build an email list by asking people who already buy from you, at the moment they are happiest, and giving them a clear reason to say yes. Put a simple signup at the counter, on receipts, and on your website, offer something useful in return, and never buy addresses.",
+     takeaways=[
+       "Start with the customers you already have. They are the most likely to say yes, and the most likely to buy again.",
+       "Every signup needs one clear reason: first word on new stock, a useful guide, or a small thank-you offer.",
+       "Never buy addresses. A bought list brings spam complaints and strangers, not customers."],
+     faq=[
+       ("How do you get customers to join your email list?",
+        "Ask in person at the moment they are happiest, right after a good purchase, a good meal, or a finished job, and make it take under a minute. A short form, a QR code at the counter, or a link on the receipt all work, as long as the ask names what they will get."),
+       ("What should you offer in exchange for an email address?",
+        "Offer something useful and specific: first word on new stock or openings, a short guide that solves a real problem, or a small thank-you offer on a future visit. The offer should fit what you already sell, so the people who join are people who actually want to hear from you."),
+       ("Is it legal to buy an email list for a local business?",
+        "Rules vary by place, but the practical answer is simpler: a bought list is a bad list. The people on it never asked to hear from you, most will ignore or report the message, and the damage to your sender reputation can hurt the mail you send to real customers too.")],
+     keys=["email list building", "email marketing", "local business marketing", "customer retention", "small business marketing", "owned audience", "lead capture"],
+     body="""
+<p>Every local business already has the start of an email list. It is standing at the counter. It paid, it liked what it got, and it walked out with no way for the business to reach it again except hoping it comes back or a social platform shows it the next post. Building a list is mostly fixing that one moment: asking, clearly and at the right time, before the customer leaves.</p>
+<p>This is the follow-through to the question we answered earlier this month, <a href="/magazine/is-email-marketing-still-worth-it/">whether email marketing is still worth it for a small business</a>. It is worth it when the list is real. A real list is not a file of addresses. It is a group of people who bought from you, liked it, and said yes to hearing from you again. That yes is the whole asset, and it cannot be bought.</p>
+<h2>Where do you ask for an email address?</h2>
+<p>Ask where the customer already is. At the counter or the table, with a short form or a QR code that opens one. On the receipt, printed or emailed, with one line about what joining gets them. On the website, on the pages people already visit, not hidden in a footer. At booking, at checkout, and at the end of a job well done. None of these need new software to start. They need the ask to exist, in the same places, every day, worked by everyone on the team.</p>
+<p>Timing matters more than placement. The best moment is right after the customer has felt the value: the meal they enjoyed, the repair that fixed the problem, the appointment that went well. That is the same happiest moment that makes review asks work, and the habit is the same one behind <a href="/magazine/how-to-get-more-google-reviews/">how you get more Google reviews for a local business</a>: ask at the peak, make it take under a minute, and ask every customer, not just the ones you expect to say yes.</p>
+[[pull]]
+<h2>What do you offer in return?</h2>
+<p>People trade an email address for a reason, so name one, in plain words, at the moment you ask. First word on new stock, new openings, or seasonal bookings. A short, useful guide that answers a question your customers actually ask. A small thank-you offer they can use on a future visit. The reason should fit what you sell, because the offer decides who joins. A discount offered to everyone pulls in bargain hunters. A useful guide pulls in people who care about the work itself.</p>
+<p>Keep the form short. A name and an email address are enough to start. Every extra field costs signups, and you can learn more about a customer later, from what they open, click, and buy. One clear promise beats a long explanation of everything the list might ever send. Say what they will get, how often it comes, and then send exactly that.</p>
+<h2>Why should you never buy a list?</h2>
+<p>Because a bought list fails on every count that matters. The people on it never chose you, so they ignore the message or mark it as spam. Enough spam marks and your mail starts landing in junk folders for your real customers too. The addresses are often old, mistyped, or scraped, so a share of them bounce and hurt your standing further. You pay for names and end up with a weaker channel than the one you started with.</p>
+<p>A small earned list beats a large bought one for a simple reason: the people on it already know your name. An email from a business a customer has visited gets opened. An email from a business they have never heard of gets deleted, and the sender gets remembered for the wrong reason. Growth that comes one real customer at a time looks slow in the first month and compounds after that, because every new customer is also a new chance to ask.</p>
+<h2>What do you send once people join?</h2>
+<p>Send what you promised, on the pace you promised, and make each message earn the next one. News they can use, first word on what is coming, a useful answer to a common question, and an offer now and then, in that order. If a list only ever hears from you when you need a sale, it learns to ignore you. If it hears useful things regularly, the sale message lands when it comes.</p>
+<p>Start this week with the simplest version: one signup at the counter, one link on the receipt, one form on your busiest page, and one clear reason to join written above all three. That is a list you own, built from people who already trust you, and it grows every day your doors are open. Getting the basics in place, and keeping them consistent, is the kind of unglamorous work we build into <a href="/services/">our marketing services for local businesses</a>, because it is the part that keeps working long after a single campaign ends.</p>
+"""),
 ]
 
 def hero_html(a):
