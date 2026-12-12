@@ -1790,6 +1790,41 @@ dict(slug="how-do-you-build-an-email-list-for-a-local-business", cat="Marketing"
 <p>Send what you promised, on the pace you promised, and make each message earn the next one. News they can use, first word on what is coming, a useful answer to a common question, and an offer now and then, in that order. If a list only ever hears from you when you need a sale, it learns to ignore you. If it hears useful things regularly, the sale message lands when it comes.</p>
 <p>Start this week with the simplest version: one signup at the counter, one link on the receipt, one form on your busiest page, and one clear reason to join written above all three. That is a list you own, built from people who already trust you, and it grows every day your doors are open. Getting the basics in place, and keeping them consistent, is the kind of unglamorous work we build into <a href="/services/">our marketing services for local businesses</a>, because it is the part that keeps working long after a single campaign ends.</p>
 """),
+dict(slug="how-to-get-your-business-to-show-up-in-ai-search-results", cat="Marketing", cover=False,
+     title="How Do You Get Your Business to Show Up in AI Search Results?",
+     dek="AI answers cite pages they can check. Clear pages, consistent listings, and proof other sites can confirm are what get a business named.",
+     date="December 12, 2026", iso="2026-12-12", mins=7,
+     hero=("layers", "collage-labs"),
+     pull="AI search does not reward the loudest site. It cites the clearest one it can check.",
+     answer="A business shows up in AI search results when its own pages answer real questions clearly, its name, address, and services match everywhere they are listed, and other trusted sites describe it the same way. AI tools cite sources they can check, so clear pages and consistent proof matter more than tricks.",
+     takeaways=[
+       "AI tools cite sources they can check: clear pages that answer one real question at a time.",
+       "Your name, address, services, and hours have to match everywhere, or the answer leaves you out.",
+       "Reviews, mentions, and listings on other trusted sites are the proof an AI answer leans on."],
+     faq=[
+       ("How does AI search decide which businesses to name?",
+        "It pulls from pages, listings, reviews, and mentions it can read and cross-check. A business whose facts agree across those sources is easier to name with confidence than one whose details conflict or cannot be found."),
+       ("Do you need special AI software to show up in AI search results?",
+        "No. You need clear pages, accurate listings, and a habit of answering the questions customers actually ask. Tools can help you check visibility, but the work that gets cited is plain, checkable information on your own site."),
+       ("How long does it take to show up in AI answers?",
+        "There is no fixed timeline. A corrected listing or a new page that answers a common question can be picked up in weeks, while building the wider set of mentions and reviews that support an answer takes longer and compounds over time.")],
+     keys=["AI search visibility", "AI search results", "answer engine optimization", "local SEO", "AI marketing", "search visibility", "Extra Medium"],
+     body="""
+<p>A customer asks a phone a question now and often gets an answer before they get a list of links. The answer names a few businesses, sums up what they do, and moves on. If your business is not in that answer, you were not in the conversation at all, even if your website ranks well in the older list below it.</p>
+<p>That is not a reason to chase a new trick. It is a reason to understand what the answer is built from. We set out the shift in <a href="/magazine/is-seo-dead/">whether SEO is dead and what AI search actually changed</a>: people still search, but an AI answer now comes first, and it is assembled from sources the tool can read and check. The businesses it names are the ones that make that checking easy.</p>
+<h2>What does an AI answer actually read?</h2>
+<p>It reads your own pages first. A page that says, in plain words, what you do, who it is for, and where you work gives the tool something it can quote. A page full of slogans, stock phrases, and services listed without explanation gives it almost nothing. The fix is ordinary writing, done carefully: one page for each main service, a short direct answer near the top, then the detail, the proof, and the questions customers ask, answered in full sentences.</p>
+<p>It also reads the rest of the web about you. Your map listing, your review profiles, directories, local coverage, and mentions on other sites all feed the same answer. That is why the picture has to agree. If your site says one set of hours, a listing says another, and a directory still shows an old address, the tool has a conflict it cannot resolve, and a business with cleaner facts is safer to name. We covered the same ground from the customer side in <a href="/magazine/how-do-customers-find-local-businesses-now/">how customers find local businesses now</a>: search, maps, and AI answers all pull from the same base of clear, consistent information.</p>
+[[pull]]
+<h2>What should you fix first?</h2>
+<p>Start with the pages you control. Write the short answer to the question each page exists for, in the words a customer would use to ask it. Name the service, the place, and the customer plainly. Add the proof you already have: finished work, real photos, reviews you can point to, and prices or ranges where you publish them. Cut pages that say nothing specific, or fold them into a page that does.</p>
+<p>Next, fix the listings. Claim the main profiles if you have not, then check that your name, address, phone, hours, and services match your site exactly, down to the same wording for what you offer. Do this on the map listing, the review sites your customers use, and the directories for your trade. It is slow, unglamorous work, and it is the part most businesses skip, which is why doing it counts.</p>
+<p>Then earn the mentions that confirm you. A review that names the service and the neighborhood says more than a star rating alone. A local article, a partner page, or a community listing that describes what you do, in its own words, gives an AI answer a second source to check against your site. You do not need a flood of them. You need a steady set that agree with each other and with your own pages.</p>
+<h2>What does not work?</h2>
+<p>Stuffing a page with keywords does not work, and neither does publishing a pile of thin pages that each answer nothing. Hiding text, buying mentions that read like ads, or copying the same paragraph onto every page gives a tool more words and less confidence. AI answers are built to summarize and cite, so they favor a source a person would trust if they landed on it directly. If a page would not convince a customer, it will not convince the answer that sends the customer there.</p>
+<p>This is the work we take on in our <a href="/ai-marketing-consulting/">AI marketing consulting for businesses that want to be found in AI answers</a>: audit what the answers currently say, fix the pages and listings they pull from, and build the clear, checkable record that gets a business named. No special software is sold as the answer, because the record itself is the answer.</p>
+<p>Try it this week. Ask the tools your customers use the question you most want to be named for, and read what comes back. Note who is named, what is said about them, and what source it came from. Then open your own site and ask whether it could have supplied that answer. If it could not, you have your first page to fix, and fixing pages in that order, one real question at a time, is how a business starts showing up.</p>
+"""),
 ]
 
 def hero_html(a):
