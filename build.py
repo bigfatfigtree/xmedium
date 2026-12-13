@@ -1825,6 +1825,44 @@ dict(slug="how-to-get-your-business-to-show-up-in-ai-search-results", cat="Marke
 <p>This is the work we take on in our <a href="/ai-marketing-consulting/">AI marketing consulting for businesses that want to be found in AI answers</a>: audit what the answers currently say, fix the pages and listings they pull from, and build the clear, checkable record that gets a business named. No special software is sold as the answer, because the record itself is the answer.</p>
 <p>Try it this week. Ask the tools your customers use the question you most want to be named for, and read what comes back. Note who is named, what is said about them, and what source it came from. Then open your own site and ask whether it could have supplied that answer. If it could not, you have your first page to fix, and fixing pages in that order, one real question at a time, is how a business starts showing up.</p>
 """),
+dict(slug="how-does-music-licensing-work-for-a-business", cat="Music & Media", cover=False,
+     title="How Does Music Licensing Work for a Business?",
+     dek="Playing a song in a shop, a video, or an ad are three different rights. Here is how each license works, in plain words.",
+     date="December 13, 2026", iso="2026-12-13", mins=6,
+     hero=("layers", "collage-work"),
+     pull="A song you can stream at home is not a song you can play for customers. The right follows the use, not the file.",
+     answer="Music licensing gives a business written permission to use a song in a specific way. Playing music for customers usually needs a public performance license from a performing rights organization. Using a song in a video or an ad needs separate permission from the recording owner and the songwriter, agreed before the work runs.",
+     takeaways=[
+       "Playing music for customers and using music in an ad are different rights, licensed separately.",
+       "A personal streaming account covers personal listening, not music played in a business.",
+       "Get the license in writing before the video or ad runs, and keep the terms with the project."],
+     faq=[
+       ("Can a business play music from a personal streaming account?",
+        "No. Personal streaming terms cover personal listening. Music played for customers in a shop, cafe, gym, or waiting room is a public performance, and it needs a business license that covers that use."),
+       ("What is the difference between a sync license and a master license?",
+        "A sync license covers the song itself, the words and melody, and comes from the songwriter or publisher. A master license covers a specific recording of that song and comes from the label or artist who owns the recording. A video usually needs both."),
+       ("What happens if a business uses a song without a license?",
+        "The owner can require the work to be taken down, and can pursue payment for the unlicensed use. The practical cost is usually the rework: pulling the video, replacing the track, and losing the campaign while it is fixed.")],
+     keys=["music licensing", "sync license", "master license", "public performance license", "music for business", "advertising music", "Extra Medium"],
+     body="""
+<p>Music feels free now. It sits in every phone, plays in every shop, and sits under almost every video a business posts. That ease hides a simple fact: every song carries rights, and using the song in a business setting means getting permission for that specific use. The good news is that the system is not hard to understand once you separate the uses.</p>
+<p>A song is really two things at once. There is the composition, the words and melody written by a songwriter and usually managed by a publisher. Then there is the recording, one specific performance of that song, usually owned by a label or by the artist. Most business uses touch one or both of those, and each owner can say yes or no separately.</p>
+<h2>What license do you need just to play music in your shop?</h2>
+<p>Playing music where customers can hear it, in a store, cafe, salon, gym, or waiting room, is a public performance. In the United States that right is usually licensed through performing rights organizations, which collect fees from businesses and pay songwriters and publishers. A business license from one of those organizations covers the songs in its catalog for background use in the space. Many businesses need coverage from more than one organization, because different songwriters belong to different ones.</p>
+<p>A personal streaming account does not cover this. Its terms are for personal listening, and pressing play for a room full of customers is a different use, even if the song itself is the same file. Business streaming services exist for exactly this reason: they bundle the performance licensing into the service, so the shop gets music and the paperwork in one step. Whichever route you choose, the question to ask is plain: does this cover public performance in a commercial space, in writing?</p>
+[[pull]]
+<h2>What changes when a song goes into a video or an ad?</h2>
+<p>Putting a song into a video is a bigger step, because the music is now fixed inside a piece of work that gets copied and shared. That use generally needs two permissions. A sync license covers the composition and comes from the songwriter or publisher. A master license covers the specific recording and comes from whoever owns it. If you re-record the song yourself, you may only need the sync side. If you use the famous recording, you need both.</p>
+<p>The price and the terms follow the use. A local social video, a regional radio spot, and a national campaign are different deals, and the license should say so: where it runs, how long it runs, and in what media. This is the same discipline we argue for in <a href="/magazine/what-is-a-media-plan-for-a-small-business/">what a media plan does for a small business</a>: the use is written down before the money moves, not argued about after the work is live. It is also why a track that works in a shop cannot simply be lifted into the shop&rsquo;s ad, a point that comes up often when we talk through <a href="/magazine/is-local-radio-advertising-still-worth-it/">whether local radio advertising is still worth it</a> and what a spot can actually contain.</p>
+<h2>Where do businesses get tripped up?</h2>
+<p>The most common mistake is assuming a library track or a platform&rsquo;s built-in music covers every use. Stock and library music is licensed, and often the simplest route for videos and ads, but the license still has a scope: some tracks cover online video but not broadcast, some cover one campaign and not the next. Read the scope before you build the edit around the song. Replacing a track after the video is finished costs more than the license would have.</p>
+<p>The second mistake is treating a creator&rsquo;s post as cleared because the platform allowed the upload. A platform&rsquo;s deals for personal posts usually do not extend to a business ad or a repost on the business&rsquo;s own channels. That use needs business terms, agreed in writing as part of the booking.</p>
+<p>The third mistake is losing the paperwork. Keep the license with the project file: track, owners, term, media, and territory. Campaigns get revived a year later, and that question should be answerable from the file in one minute.</p>
+<h2>What is the simple way to stay clear?</h2>
+<p>Match the license to the use before the use happens. Background music in the space: a performance license or a business streaming service that includes one. Music in a video or ad: sync and master permission, or a library track whose scope covers your media and term. A live performer playing covers in your venue: the venue&rsquo;s performance licensing is still the venue&rsquo;s job in most cases, so check it rather than assuming the performer carries it.</p>
+<p>This is part of the unglamorous work behind any campaign we run through <a href="/services/">the studio&rsquo;s services</a>: the idea gets the attention, but the rights are what let it stay up, travel, and be reused without a takedown in the middle of the run. None of this needs a lawyer for the routine cases. It needs the question asked early, while changing the track is still cheap.</p>
+<p>Start with the songs you already use. List where each one plays: the floor, the feed, the ads. For each one, find the piece of paper, or the service term, that covers that exact use. Where there is no paper, that is your list, and it is a short, fixable list for almost every business that bothers to make it.</p>
+"""),
 ]
 
 def hero_html(a):
