@@ -1863,6 +1863,45 @@ dict(slug="how-does-music-licensing-work-for-a-business", cat="Music & Media", c
 <p>This is part of the unglamorous work behind any campaign we run through <a href="/services/">the studio&rsquo;s services</a>: the idea gets the attention, but the rights are what let it stay up, travel, and be reused without a takedown in the middle of the run. None of this needs a lawyer for the routine cases. It needs the question asked early, while changing the track is still cheap.</p>
 <p>Start with the songs you already use. List where each one plays: the floor, the feed, the ads. For each one, find the piece of paper, or the service term, that covers that exact use. Where there is no paper, that is your list, and it is a short, fixable list for almost every business that bothers to make it.</p>
 """),
+dict(slug="how-should-a-small-business-respond-to-a-bad-review", cat="Marketing", cover=False,
+     title="How Should a Small Business Respond to a Bad Review?",
+     dek="A bad review is read by every customer who comes after it. Here is how to answer it in a way that helps the next sale, not hurts it.",
+     date="December 14, 2026", iso="2026-12-14", mins=6,
+     hero=("layers", "collage-extra"),
+     pull="Your reply to a bad review is not really for the reviewer. It is for every customer who reads it next.",
+     answer="Respond to a bad review promptly, calmly, and in public. Thank the reviewer, name the specific problem without arguing about it, say what you are doing to fix it, and invite them to continue the conversation privately. Then fix the cause, so the next review tells a different story.",
+     takeaways=[
+       "Reply promptly and calmly, in public, and move the details to a private conversation.",
+       "Name the specific problem and the fix. Do not argue, blame, or copy and paste the same reply.",
+       "Fix the cause behind the review, then earn newer reviews that show the change."],
+     faq=[
+       ("Should a business reply to every bad review?",
+        "Yes, where the platform allows a reply. A short, calm reply shows future customers that the business reads feedback and deals with problems. Silence leaves the complaint as the only version of the story."),
+       ("What if the review is unfair or describes the wrong business?",
+        "Reply once, briefly and factually, and use the platform&rsquo;s reporting process if the review breaks its rules. Do not accuse the reviewer of lying in public. State what your records show and offer a private way to sort it out."),
+       ("Can a bad review be removed?",
+        "Usually only if it breaks the platform&rsquo;s policies, for example if it is fake, abusive, or about the wrong business. A genuine unhappy review normally stays, which is why the reply and the fix matter more than removal.")],
+     keys=["bad review response", "online reviews", "reputation management", "Google reviews", "customer feedback", "local business marketing", "ReviewRipple", "Extra Medium"],
+     body="""
+<p>Every business gets a bad review sooner or later. A job ran late, a meal missed, a booking went wrong, or a customer simply had a worse day than the one you thought you gave them. The review itself is not the whole problem. The bigger audience is everyone who finds that review later, while deciding whether to call you, book you, or walk in.</p>
+<p>That is why the reply matters as much as the rating. Future customers are not only judging what went wrong. They are judging how you act when something goes wrong. A calm, specific reply can leave a reader more confident than no complaint at all, because it shows the business is awake, honest, and willing to fix things.</p>
+<h2>What should you say first?</h2>
+<p>Start by thanking the reviewer for saying it, and name the problem in their words. &ldquo;Thank you for telling us. You waited forty minutes past your appointment time, and that is on us&rdquo; does more work than a general apology, because it proves you actually read the review. People can tell the difference between being heard and being handled.</p>
+<p>Then say, in one plain sentence, what happens next. That might be a change to how bookings are confirmed, a second check before a job leaves, or a direct conversation with the person who handled the visit. Keep the promise small and real. A vague promise to &ldquo;do better&rdquo; reads as filler, and filler is what most replies are.</p>
+<p>Close by moving the details off the public page. Give a name, an email address, or a phone number, and invite the reviewer to use it. The public reply is for the record. The fix for that customer happens in private, where you can ask what would put it right without performing for an audience.</p>
+[[pull]]
+<h2>What should you never do in a reply?</h2>
+<p>Do not argue about the facts in public. Even when your records say the reviewer has it wrong, a public argument makes the business look defensive to every reader who was not there. State your version once, briefly, if it truly matters, and leave it there.</p>
+<p>Do not blame a named employee, a supplier, or the customer&rsquo;s own choices. Readers forgive a mistake faster than they forgive finger pointing. And do not paste the same reply under every review, good or bad. Identical replies tell future customers that nobody is really reading, which undercuts the whole point of replying. That discipline is part of the wider habit we describe in <a href="/magazine/how-to-get-more-google-reviews/">how to get more Google reviews</a>: reviews grow, and read better, when responding is part of the job rather than an afterthought.</p>
+<h2>What if the review is unfair, or not even about you?</h2>
+<p>It happens. A review names the wrong business, describes a visit that never took place, or leaves out the part where the customer refused the fix that was offered. Reply once anyway, in the same calm tone: say briefly what your records show, and offer a private route to clear it up. If the review breaks the platform&rsquo;s rules, for example if it is abusive, fake, or clearly about another business, report it through the platform&rsquo;s own process and keep a copy of what you submitted.</p>
+<p>What you should not do is accuse the reviewer of lying, offer anything in exchange for changing the review, or ask friends and staff to bury it under sudden praise. Platforms watch for exactly that, and readers can smell it. One unfair review inside a steady run of honest ones does far less damage than a pattern that looks managed.</p>
+<h2>What happens after you reply?</h2>
+<p>The reply is the visible half. The other half is fixing the cause. If two reviews mention the same wait, the same missed call, or the same confusing bill, that is no longer bad luck. It is a process telling you where it breaks. Fix that first, before you spend anything on asking for more reviews, because more reviews of the same problem only make the pattern louder.</p>
+<p>Once the fix is real, earn the newer reviews that prove it. Ask recent customers, at the moment they are happiest, with a direct link that takes under a minute. This is the job <a href="https://reviewripple.co">ReviewRipple</a> was built for in our lab: one link that walks a client through leaving a review on each of the sites that matter, instead of nine separate asks. The steady flow of fresh, honest reviews is what pushes an old complaint down the page and replaces it as the first thing a new customer reads.</p>
+<p>None of this works if reviews sit in a pile nobody owns. Give the job to one person: check the main sites on a set day each week, reply within a day or two, and keep a short note of what each complaint pointed at. That note, over a few months, is one of the cheapest pieces of research a business can get, and it belongs in the same conversation as <a href="/magazine/how-do-you-know-if-your-marketing-is-working/">how you know if your marketing is working</a>, because reputation is part of the result, not a side note to it.</p>
+<p>Read your latest bad review again today, as a stranger would. If there is no reply, write one now, using the order above: thanks, the specific problem, the fix, and a private next step. Then go and fix the thing it pointed at. That is the whole system, and it starts with the review you already have.</p>
+"""),
 ]
 
 def hero_html(a):
