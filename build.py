@@ -1902,7 +1902,48 @@ dict(slug="how-should-a-small-business-respond-to-a-bad-review", cat="Marketing"
 <p>None of this works if reviews sit in a pile nobody owns. Give the job to one person: check the main sites on a set day each week, reply within a day or two, and keep a short note of what each complaint pointed at. That note, over a few months, is one of the cheapest pieces of research a business can get, and it belongs in the same conversation as <a href="/magazine/how-do-you-know-if-your-marketing-is-working/">how you know if your marketing is working</a>, because reputation is part of the result, not a side note to it.</p>
 <p>Read your latest bad review again today, as a stranger would. If there is no reply, write one now, using the order above: thanks, the specific problem, the fix, and a private next step. Then go and fix the thing it pointed at. That is the whole system, and it starts with the review you already have.</p>
 """),
+dict(slug="how-can-a-small-business-market-itself-on-a-small-budget", cat="Marketing", cover=False,
+     title="How Can a Small Business Market Itself on a Small Budget?",
+     dek="A small budget does not buy reach everywhere. It buys focus: free basics done well, one clear offer, and spending judged by customers, not clicks.",
+     date="December 15, 2026", iso="2026-12-15", mins=6,
+     hero=("layers", "collage-cmo"),
+     pull="A small budget is not the problem. Spreading it across everything at once is.",
+     answer="A small business can market itself on a small budget by fixing its free listings and pages first, asking happy customers for reviews and referrals, posting useful content on one or two channels, and spending paid money on one clear offer at a time, judged by inquiries and sales.",
+     takeaways=[
+       "Fix the free basics first: accurate listings, a clear homepage, and an easy way to contact you.",
+       "Put paid money behind one clear offer, on one channel, and judge it by inquiries and sales.",
+       "Reviews, referrals, and useful posts cost time, not media money, and they keep working."],
+     faq=[
+       ("What is the cheapest way to market a small business?",
+        "Start with what is already free: an accurate search and map listing, a homepage that says what you do and where, reviews from real customers, and regular useful posts on one channel you can keep up."),
+       ("Should a small business run ads on a small budget?",
+        "Yes, if the basics are in place first. Run one ad for one clear offer, send it to one page that matches it, and set a limit you can afford to test. Stop or change it if it brings no inquiries."),
+       ("How much should a small business spend on marketing?",
+        "There is no single right number. Spend what the business can sustain for several months in a row, start with the free basics, and move money toward whatever brings in customers you can count.")],
+     keys=["small business marketing budget", "low cost marketing", "marketing on a small budget", "local business marketing", "small business advertising", "Extra Medium"],
+     body="""
+<p>A small budget changes the order of work, not the quality of it. A business with little to spend cannot be on every channel, boost every post, and try every new tool in the same month. It does not need to. Most small businesses lose customers at simpler points: a listing with the wrong hours, a homepage that never says where they work, a happy customer who was never asked for a review. Fixing those costs time, not media money, and it comes first.</p>
+<p>The rule is focus. One audience, one clear offer, one or two channels done well, and a simple way to tell whether any of it brought in a customer. Everything else waits its turn.</p>
+<h2>What should you fix before you spend anything?</h2>
+<p>Start with the places a customer checks before they call. Your search and map listing should carry the right name, address, phone number, hours, and services, and they should match everywhere the business is listed. A customer who finds old hours or a dead phone number does not write to tell you. They call the next business.</p>
+<p>Next, look at your homepage the way a stranger does. In the first screen it should say what you do, who it is for, and where you work, with one clear next step: call, book, visit, or ask for a quote. That is the same discipline we set out in <a href="/magazine/how-much-should-a-small-business-spend-on-marketing/">how much a small business should spend on marketing</a>: the amount matters less than whether the page a customer lands on can turn interest into an inquiry.</p>
+<p>Then ask for reviews, properly. Ask recent customers at the moment they are happiest, send a direct link that takes under a minute, and reply to what comes in. Reviews are free, they sit where new customers are deciding, and they keep working long after a post has scrolled away.</p>
+[[pull]]
+<h2>Where should the first paid money go?</h2>
+<p>Put it behind one offer, not behind the business in general. &ldquo;Book a spring cleanup this month&rdquo; or &ldquo;First visit, plain price, book here&rdquo; gives a customer something to act on. &ldquo;We are a full service company&rdquo; gives them nothing to do. One offer, one channel, one page that matches the ad word for word: that is a test a small budget can actually read.</p>
+<p>Choose the channel by how the purchase happens. If people search for what you sell when they need it, search is usually the first paid test, because the intent is already there. If the offer is bought on sight, a local social post or a local creator visit may do more. Either way, the standard for the ad itself does not change, and it is the one we describe in <a href="/magazine/what-makes-a-good-ad-for-a-local-business/">what makes a good ad for a local business</a>: one customer, one problem, one clear next step.</p>
+<p>Set the limit before you start, and set the test period with it. A small test run for a few weeks tells you more than a larger burst over a weekend, because it meets normal days, not just your best ones.</p>
+<h2>What marketing costs time instead of money?</h2>
+<p>Useful posts. Answer the questions customers actually ask, in plain words, on one or two channels you can keep up every week. A short post that shows a finished job, explains a price honestly, or clears up a common mistake is worth more than daily filler. Consistency is the cost, and it is a cost a small business can pay.</p>
+<p>Referrals are the other low cost channel. Do work a customer can describe in one sentence, ask at the happiest moment, and make the introduction easy with a link or a card they can pass on. Thank the sender every time. None of that needs a media budget. It needs the ask built into the job, the same way asking for a review is.</p>
+<p>Email belongs here too, once you have a list of people who asked to hear from you. A short, useful message to past customers costs little to send and reaches people who already trust you, which is why it often outperforms a cold ad aimed at strangers.</p>
+<h2>How do you know if a small budget is working?</h2>
+<p>Count inquiries and sales, not views. Ask each new customer how they found you, write it down, and look at the list once a month. The channel that sends customers you can name is the channel that earns the next dollar. The channel that only sends likes does not, however good the report looks.</p>
+<p>When money is tight, that monthly look is the whole strategy meeting. Keep what brought customers, fix what nearly did, and stop what brought nothing after a fair test. If you want a second set of eyes on that order of work, that is part of what we do through <a href="/services/">our services</a>: the plan first, in writing, before the spending starts.</p>
+<p>Start this week with the free list: check the listing, read the homepage as a stranger, and ask three happy customers for a review. Then pick one offer and one channel for the first paid test. A small budget, spent in that order, is enough to learn what works for your business, and learning that is what the bigger budget is for.</p>
+"""),
 ]
+
 
 def hero_html(a):
     kind = a["hero"][0]
