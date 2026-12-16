@@ -1942,6 +1942,45 @@ dict(slug="how-can-a-small-business-market-itself-on-a-small-budget", cat="Marke
 <p>When money is tight, that monthly look is the whole strategy meeting. Keep what brought customers, fix what nearly did, and stop what brought nothing after a fair test. If you want a second set of eyes on that order of work, that is part of what we do through <a href="/services/">our services</a>: the plan first, in writing, before the spending starts.</p>
 <p>Start this week with the free list: check the listing, read the homepage as a stranger, and ask three happy customers for a review. Then pick one offer and one channel for the first paid test. A small budget, spent in that order, is enough to learn what works for your business, and learning that is what the bigger budget is for.</p>
 """),
+dict(slug="how-does-podcast-advertising-work-for-a-small-business", cat="Media", cover=False,
+     title="How Does Podcast Advertising Work for a Small Business?",
+     dek="A host reads your name to people who already trust that voice. How podcast ads are bought, what the read should say, and how a small business judges whether it worked.",
+     date="December 16, 2026", iso="2026-12-16", mins=6,
+     hero=("layers", "collage-work"),
+     pull="A podcast ad is a trusted voice saying your name to people who chose to listen.",
+     answer="Podcast advertising works by paying for a short message inside a show your customers already listen to, usually read by the host. A small business picks a show by audience fit, agrees the length, placement, and run in writing, gives listeners one clear next step, and judges it by inquiries and sales.",
+     takeaways=[
+       "Pick the show by audience fit, not by download numbers alone.",
+       "A host read works because the listener already trusts the voice saying your name.",
+       "Give listeners one clear next step, and judge the run by inquiries and sales."],
+     faq=[
+       ("How much does podcast advertising cost for a small business?",
+        "Cost depends on the size of the show, the length of the read, and where it sits in the episode. Small and local shows often sell direct at a flat price for a run, while larger shows price by audience size. Get the full price in writing before the run starts."),
+       ("Is a host read better than a recorded ad?",
+        "Usually, for a small business. The host is the reason people listen, so a message in that voice, in that person&rsquo;s own words, carries trust a produced spot does not. Give the host clear points to cover, not a script to recite word for word."),
+       ("How long should a small business run a podcast ad?",
+        "Long enough to be heard more than once by the same listeners. A single mention is easy to miss. A run across several episodes gives repetition, and repetition is what turns a new name into a familiar one worth calling.")],
+     keys=["podcast advertising", "small business advertising", "host read ads", "local media buying", "podcast marketing", "media planning", "Extra Medium"],
+     body="""
+<p>Podcast advertising is simpler than it sounds. A business pays for a short message inside a show, and the message is usually read by the host, in the middle of a conversation the listener chose to hear. That last part is the whole value. The listener trusts the voice, shows up on purpose, and hears your name from the person they came for.</p>
+<p>For a small business, the work is not finding the biggest show. It is finding the right room: a local show, a trade show for your industry, or a niche show whose listeners match the customers you already serve. A small audience that fits is worth more than a large one that does not.</p>
+<h2>How do you buy a podcast ad?</h2>
+<p>Start by listening. Play two or three full episodes of any show you are considering, and note who the show is plainly for, what it talks about, and whether your customers would stay to the end. Then write to the show directly. Many small and local shows handle their own advertising, and the first conversation is usually with the host or a producer.</p>
+<p>Agree the basics in writing before any money moves: the length of the read, where it sits in the episode, how many episodes it runs in, what it costs in total, and when it starts. Ask what the show needs from you and when. This is the same discipline as any other channel in <a href="/magazine/what-is-a-media-plan-for-a-small-business/">a media plan for a small business</a>: audience, message, timing, and budget decided before the spending starts, not after.</p>
+<p>Placement matters. A read near the start is heard by everyone who pressed play. A read in the middle reaches the listeners who stayed, which is often the more attentive group. Either can work. What does not work is a read buried where even regular listeners skip ahead.</p>
+[[pull]]
+<h2>What should the ad actually say?</h2>
+<p>Give the host points, not a script. A host who reads stiff copy word for word sounds like an interruption. A host who covers your points in their own words sounds like a recommendation, and a recommendation is what you are paying for. The points themselves stay simple: who you are, the one problem you solve, one clear reason to trust you, and one next step.</p>
+<p>One next step means one. A short web address the listener can remember, or a simple phrase to search for, beats a phone number, two addresses, and a list of services read at speed. The listener may be driving, walking, or working with their hands. Make the action easy enough to do later, from memory.</p>
+<p>Keep the offer plain. A first visit at a stated price, a free estimate, or a seasonal opening gives the listener something specific to act on. A general claim about quality gives them nothing to remember you by.</p>
+<h2>How is podcast advertising different from radio?</h2>
+<p>The two are close cousins, and the comparison helps. Local radio reaches a whole market at once, in cars and at work, and builds a name through repetition across a week. A podcast reaches a narrower group, on demand, often through headphones, and the listening is closer and more personal. We set out the radio side in <a href="/magazine/is-local-radio-advertising-still-worth-it/">whether local radio advertising is still worth it</a>, and the honest answer for both is the same: each works when the audience fits and the run is long enough to judge.</p>
+<p>Podcasts add one thing radio cannot. The episode stays up. A listener who finds the show next month hears the same read, and back episodes keep working after the run that paid for them has ended. That does not make a bad fit good, but it does mean a good fit keeps paying back slowly.</p>
+<h2>How do you know if it worked?</h2>
+<p>Ask, and write it down. Put &ldquo;How did you hear about us?&rdquo; into the normal conversation with every new customer during the run, and keep a simple count. Downloads tell you how many people could have heard the read. Inquiries and sales tell you whether it worked. Judge it the second way.</p>
+<p>Give the run a fair length before you judge it. One episode is a mention. Several episodes, heard by the same listeners, is a presence, and presence is what you are buying. If the count shows inquiries, renew and test a second show. If it shows nothing after a fair run, the fit was wrong, and that is useful information too.</p>
+<p>If you want help choosing where a podcast fits beside search, social, and local media, that planning is part of <a href="/services/">our services</a>: the plan in writing first, with the price attached, before any channel gets a dollar. Start smaller than you think, pick one show your customers already love, and let a trusted voice say your name until it sounds familiar.</p>
+"""),
 ]
 
 
