@@ -1981,6 +1981,45 @@ dict(slug="how-does-podcast-advertising-work-for-a-small-business", cat="Media",
 <p>Give the run a fair length before you judge it. One episode is a mention. Several episodes, heard by the same listeners, is a presence, and presence is what you are buying. If the count shows inquiries, renew and test a second show. If it shows nothing after a fair run, the fit was wrong, and that is useful information too.</p>
 <p>If you want help choosing where a podcast fits beside search, social, and local media, that planning is part of <a href="/services/">our services</a>: the plan in writing first, with the price attached, before any channel gets a dollar. Start smaller than you think, pick one show your customers already love, and let a trusted voice say your name until it sounds familiar.</p>
 """),
+dict(slug="how-should-a-small-business-use-short-form-video", cat="Marketing", cover=False,
+     title="How Should a Small Business Use Short-Form Video?",
+     dek="Short video works when it shows the real work, answers one real question, and gives the viewer one clear next step. What to film, how long to make it, and how to judge it.",
+     date="December 17, 2026", iso="2026-12-17", mins=6,
+     hero=("layers", "collage-cmo"),
+     pull="People do not need a commercial. They need a clear look at the work and a reason to trust the hands doing it.",
+     answer="A small business should use short-form video to show the real work, answer one customer question at a time, and give viewers one clear next step. Film with a phone, keep most clips under a minute, post on a steady schedule, and judge the work by inquiries, visits, and sales, not views alone.",
+     takeaways=[
+       "Show the real work. A clear look at the job builds more trust than a polished commercial.",
+       "One video, one question. Answer the thing customers actually ask, in plain words.",
+       "Judge video by inquiries and sales, not by views alone."],
+     faq=[
+       ("How long should a short-form video be for a small business?",
+        "As long as the point takes, and no longer. Most useful clips land under a minute: long enough to show the work or answer the question, short enough that a busy viewer stays to the end. If a topic needs more time, split it into two videos."),
+       ("Does a small business need professional equipment to make video?",
+        "No. A current phone, decent light, and clear sound cover most of what a small business needs. Viewers forgive a simple picture. They do not forgive audio they cannot understand, so film somewhere quiet and speak close to the phone."),
+       ("How often should a small business post short-form video?",
+        "On a schedule the business can keep. Two or three useful videos a week, kept up for months, will teach you more and reach more people than a burst of daily posts followed by silence. Consistency is what lets you see what actually works.")],
+     keys=["short-form video", "small business video marketing", "social media video", "video marketing", "local business marketing", "content marketing", "Extra Medium"],
+     body="""
+<p>Short-form video is the vertical, under-a-minute video that fills social feeds now. For a small business, its value is not entertainment. Its value is proof. A short clip can show a finished job, a busy room, a product in real hands, or the owner answering a question in plain words. That is the kind of evidence a customer can judge in seconds.</p>
+<p>The mistake is treating video like a small television commercial. A commercial asks for production, a script, and a performance. Most small businesses do not need any of that, and the result often looks less trustworthy than the real thing would. What works is simpler: show the work, answer one question, and make the next step obvious.</p>
+<h2>What should a small business film first?</h2>
+<p>Start with the questions customers already ask. Every business hears the same handful each week: what does this cost, how long does it take, what happens first, what should I watch out for. Each one is a video. Answer it the way you would answer it across the counter, in under a minute, with the work or the product visible while you talk.</p>
+<p>Then film the work itself. A repair before and after, a dish coming out of the kitchen, a room mid-job and finished, a shelf being restocked with something customers ask for by name. Process is interesting to the people considering buying it, because it shows care they cannot see in a photo or a claim.</p>
+<p>Keep a simple running list on your phone. When a customer asks a good question or a job turns out well, that is the next clip. A list removes the hardest part of video, which is deciding what to make on the day you are supposed to post. This steady, useful pace is the same one we recommend for posting in general in <a href="/magazine/how-often-should-a-small-business-post-on-social-media/">how often a small business should post on social media</a>.</p>
+[[pull]]
+<h2>How do you make a short video people finish?</h2>
+<p>Say the point first. Open with the question or the result, not with your name and a long introduction. A viewer decides in the first few seconds whether to stay, and &ldquo;Here is why this roof leaked&rdquo; earns those seconds in a way a logo and a greeting do not.</p>
+<p>Keep one point per video. A clip that tries to cover your history, your services, and your offer covers none of them clearly. One question, answered well, is also easier to film, because you only have to say one thing. A series of short, clear answers builds a library a customer can work through, and each one can be found on its own.</p>
+<p>End with one next step. Call, book, visit, or read more on a specific page. Send viewers to a page that continues the same point, which is why your <a href="/magazine/what-should-be-on-a-small-business-homepage/">small business homepage</a> should say what you do and where you work in its first screen. A video that raises interest and then sends people to a vague page wastes the interest it earned.</p>
+<h2>Does the video need captions and a hook?</h2>
+<p>Captions help, because many people watch with the sound off, at work or in a waiting room. Most platforms can generate them automatically. Check them once before posting, especially for names and prices, because an automatic caption that gets a price wrong creates the wrong kind of attention.</p>
+<p>A hook is just a clear opening line. It does not need tricks, loud claims, or promises you cannot keep. The honest version of the point, said plainly, is enough: the problem, the result, or the question itself. If the opening would embarrass you read aloud to a regular customer, rewrite it until it would not.</p>
+<h2>How do you know if short-form video is working?</h2>
+<p>Views are the weakest measure. They tell you a clip was shown, not that it mattered. Watch instead for the actions a customer takes: profile visits, calls, messages that mention the video, bookings, and people walking in already knowing what you do. Ask new customers how they found you, and write the answers down, the same way you would judge any other channel.</p>
+<p>Give it a fair run. A month of steady posting teaches you which questions your customers care about. Three months shows whether those answers are turning into inquiries. If inquiries rise, make more of what prompted them. If nothing moves, change the topics before you blame the format, because the format is rarely the problem. The topic usually is.</p>
+<p>If you want video planned as part of the whole effort, rather than as one more task on a busy week, that planning is part of <a href="/services/">our services</a>: the audience, the message, and the next step decided in writing first. Start with the questions your customers already ask, film the answers on your phone this week, and let the real work make the case.</p>
+"""),
 ]
 
 
