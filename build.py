@@ -2020,6 +2020,48 @@ dict(slug="how-should-a-small-business-use-short-form-video", cat="Marketing", c
 <p>Give it a fair run. A month of steady posting teaches you which questions your customers care about. Three months shows whether those answers are turning into inquiries. If inquiries rise, make more of what prompted them. If nothing moves, change the topics before you blame the format, because the format is rarely the problem. The topic usually is.</p>
 <p>If you want video planned as part of the whole effort, rather than as one more task on a busy week, that planning is part of <a href="/services/">our services</a>: the audience, the message, and the next step decided in writing first. Start with the questions your customers already ask, film the answers on your phone this week, and let the real work make the case.</p>
 """),
+dict(slug="how-do-you-get-customers-to-come-back", cat="Marketing", cover=False,
+     title="How Do You Get Customers to Come Back to a Local Business?",
+     dek="A second visit is not luck. It is the first visit done well, a clear next step before the customer leaves, and a useful reason to return, sent at the right time.",
+     date="December 18, 2026", iso="2026-12-18", mins=6,
+     hero=("layers", "collage-work"),
+     pull="The cheapest new customer is the one who already trusts you. They just need a clear reason and an easy way back.",
+     answer="Customers come back when the first visit was easy to repeat: the work was good, the next step was clear, and the business stayed in touch with a useful reason to return. Remember what they bought, make rebooking simple, ask for the next visit before they leave, and follow up only when you have something worth saying.",
+     takeaways=[
+       "The second visit starts on the first one. Good work with a clear next step is what brings people back.",
+       "Ask for the next visit before the customer leaves, while the good experience is still fresh.",
+       "Stay in touch with a useful reason to return, not a constant stream of discounts."],
+     faq=[
+       ("Why do customers not come back to a local business?",
+        "Usually not because they were unhappy. Most customers drift away because nothing reminded them, nothing invited them back, and booking again took effort. A good first visit with no clear next step often ends as a one-time visit."),
+       ("Should a small business use discounts to bring customers back?",
+        "Only with care. A discount can prompt a return, but if every message is a sale, customers learn to wait for one. A useful reminder, a new service that fits what they bought, or an honest seasonal reason to return protects your price and still gives a reason to act."),
+       ("How often should a local business follow up with past customers?",
+        "When you have something worth saying for that customer. A reminder tied to what they bought, a refill or service coming due, a new opening, or a genuine seasonal need is welcome. A weekly message with nothing new in it trains people to ignore you.")],
+     keys=["repeat customers", "customer retention", "local business marketing", "customer loyalty", "rebooking", "follow-up marketing", "Extra Medium"],
+     body="""
+<p>Most local businesses spend their marketing energy on the first visit. The ad, the search listing, the offer, the first impression. Then a customer comes in, has a good experience, pays, leaves happy, and never comes back. Not because anything went wrong. Because nothing happened next.</p>
+<p>That gap is where a lot of local growth sits. A returning customer already knows where you are, what you charge, and whether the work is good. You do not have to earn their trust again. You have to give them a clear reason to return, and make returning easy.</p>
+<h2>Why do happy customers still not come back?</h2>
+<p>Because happy is not the same as reminded. People are busy. They forget the name of the place they liked, they lose the card, they mean to book again and then a month passes. A competitor who shows up at the right moment gets the visit that should have been yours.</p>
+<p>There is also a quieter reason. Many businesses never say what the next visit should be. A haircut grows out, a car needs the next service, a restaurant has a new menu, a shop gets the thing a customer asked about in stock. If the customer has to work all of that out alone, many will not. The businesses that keep customers say the next step out loud, in plain words, while the first experience is still fresh.</p>
+[[pull]]
+<h2>What should you do before a customer leaves?</h2>
+<p>Ask for the next visit before they leave. Not as pressure. As a service. &ldquo;You will want this checked again in about six weeks. Do you want me to hold a time?&rdquo; is helpful, specific, and easy to say yes to. The same works for a refill, a follow-up appointment, a next class, or a table for the night a new menu starts.</p>
+<p>Write down what they bought and what they cared about. The note can be simple: what they ordered, what they asked for, what they said they would need next. That note is what makes a later message feel personal instead of generic, because it is based on a real visit, not a list you bought.</p>
+<p>Make rebooking take one step. A direct link, a number that gets answered, a reply to the message you sent. Every extra form, login, or phone call you add between &ldquo;I should go back&rdquo; and a booked visit loses people who were already willing.</p>
+<h2>How do you stay in touch without annoying people?</h2>
+<p>Use the contact you earned honestly. If a customer gave you an email or agreed to messages, send something useful: the reminder they asked for, the item back in stock, the seasonal service they will actually need, the change in hours that affects them. That is the same discipline behind building a list properly in the first place, which we set out in <a href="/magazine/how-do-you-build-an-email-list-for-a-local-business/">how to build an email list for a local business</a>.</p>
+<p>Send less often than you want to, and make each message earn its place. One message with a real reason beats four with a vague sale. If you would not want to receive it as a customer, do not send it as a business. And when someone says stop, stop. A list that respects people stays useful for years. A list that burns people is gone in a season.</p>
+<p>Do not make discounts the only reason. A steady stream of offers trains customers to wait, and tells them the regular price was not real. A better reason is fit: this follows what you bought last time, this is the next step we talked about. The reason should be true, and about the customer, not your slow week.</p>
+<h2>What turns a returning customer into a regular?</h2>
+<p>Recognition. Use their name when you have it. Remember the usual order, the last service, the thing they mentioned. People return to places where they feel known, and that feeling is built from small, accurate details, not from a points program alone.</p>
+<p>Consistency does the rest. The second visit has to be as good as the first, and the third as good as the second. One careless visit can undo the trust the first one built, which is why handling a problem well matters so much. We wrote about that in <a href="/magazine/how-should-a-small-business-respond-to-a-bad-review/">how a small business should respond to a bad review</a>: fix the cause in the open, and the next visit tells a different story.</p>
+<p>Regulars also send other people. A returning customer is the one most likely to bring a friend and describe your business in one clear sentence to a neighbor. That is the same engine behind <a href="/magazine/how-to-get-more-referrals-for-a-local-business/">how a local business gets more referrals</a>. Retention and referrals are not two programs. They are one good experience, repeated.</p>
+<h2>How do you know if it is working?</h2>
+<p>Count returns, not just new names. Look at how many customers came back within the time a second visit should happen, how many booked the next step before leaving, and how many returned after a reminder. If those numbers rise, your follow-up is working. If new customers rise and returns stay flat, you do not have an advertising problem. You have a next-step problem, and it is usually cheaper to fix.</p>
+<p>Start this week with the customers you already have. Pick the ones whose next visit should be coming due, send one useful, specific message, and make the booking one step. Then build the habit into every first visit: good work, a clear next step, and a reason to return that is worth opening.</p>
+"""),
 ]
 
 
