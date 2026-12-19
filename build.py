@@ -2062,6 +2062,46 @@ dict(slug="how-do-you-get-customers-to-come-back", cat="Marketing", cover=False,
 <p>Count returns, not just new names. Look at how many customers came back within the time a second visit should happen, how many booked the next step before leaving, and how many returned after a reminder. If those numbers rise, your follow-up is working. If new customers rise and returns stay flat, you do not have an advertising problem. You have a next-step problem, and it is usually cheaper to fix.</p>
 <p>Start this week with the customers you already have. Pick the ones whose next visit should be coming due, send one useful, specific message, and make the booking one step. Then build the habit into every first visit: good work, a clear next step, and a reason to return that is worth opening.</p>
 """),
+dict(slug="how-to-plan-marketing-for-the-new-year", cat="Marketing", cover=False,
+     title="How Should a Small Business Plan Its Marketing for the New Year?",
+     dek="A useful new year plan is short: one main goal, the channels that actually brought customers this year, the basics fixed, a budget you can hold, and the first quarter written week by week.",
+     date="December 19, 2026", iso="2026-12-19", mins=6,
+     hero=("layers", "collage-home"),
+     pull="A plan is not a list of everything you could do. It is a short list of what you will do, in order, and what you will leave out.",
+     answer="Start with what actually brought customers this year, not what you meant to try. Pick one main goal, keep the channels that earned inquiries, fix the basics that leak them, set a monthly budget you can hold, and write the first quarter week by week before you add anything new.",
+     takeaways=[
+       "Start with what brought customers this year. The evidence you already have beats a fresh guess.",
+       "Pick one main goal for the year. Every channel in the plan should serve that goal or leave.",
+       "Write the first quarter week by week. A plan you can see is a plan you can keep."],
+     faq=[
+       ("When should a small business start planning next year&rsquo;s marketing?",
+        "In December, while this year is still fresh enough to judge honestly. You do not need a finished plan before the holidays. You need the review done: what brought customers, what cost money without returning it, and what you kept meaning to fix."),
+       ("How long should a small business marketing plan be?",
+        "Short enough to use. One page can hold the goal, the audience, the channels, the monthly budget, and the first quarter&rsquo;s work. If the plan is too long to check in a weekly meeting, it will sit in a folder while the year happens without it."),
+       ("Should a small business try a new marketing channel in the new year?",
+        "Only after the channels that already work are steady and the basics are fixed. Add one new channel at a time, give it a clear job and a fair test of a few months, and judge it by inquiries and sales, not by early attention.")],
+     keys=["new year marketing plan", "small business marketing planning", "annual marketing plan", "marketing budget", "marketing strategy", "local business marketing", "Extra Medium"],
+     body="""
+<p>The end of the year invites a familiar ritual: a fresh list of everything the business will finally do. A new platform, a new campaign, a new look, more posts, more ads. By February the list is buried under the work it was meant to organize, and the marketing that actually happens is whatever someone remembers on a busy Monday.</p>
+<p>A plan that survives the year looks different. It is shorter, it starts from evidence instead of ambition, and it says what the business will not do. Here is how to build one in an afternoon, in the order that makes each step easier than the last.</p>
+<h2>What actually brought customers this year?</h2>
+<p>Start with the review, not the wish list. Go through this year and name, as honestly as you can, where customers actually came from: search, referrals, repeat visits, a social channel, an ad, a partnership, walking past. If you track inquiries, use the record. If you do not, use invoices, booking notes, and your own memory of the names you kept seeing.</p>
+<p>Then name what cost money or time and returned little. Every business has one: the channel kept alive out of habit, the ad nobody checked, the posts that took hours and brought silence. The review is not about blame. It is about freeing the time and money the new plan will need. We set out the measures that matter in <a href="/magazine/how-do-you-know-if-your-marketing-is-working/">how you know if your marketing is working</a>: counted inquiries and customers first, views last.</p>
+[[pull]]
+<h2>What is the one goal the plan has to serve?</h2>
+<p>Pick one main goal for the year and say it in a sentence a customer would understand: more bookings in a slow season, a second location filled, a new service sold, a waiting list for the work you most want to do. One goal does not mean one result. It means every channel in the plan can be asked the same question: does this serve the goal, or is it just something we do?</p>
+<p>That question is what turns a list into a plan. A channel that serves the goal stays and gets a clear job. A channel that does not leaves, without an argument each month. Most small businesses do not need more channels. They need fewer channels, each with a job, an owner, and a result to answer for.</p>
+<h2>What should you fix before you spend?</h2>
+<p>Before any new spend, fix the basics that leak the customers your current marketing already earns. Check that your listings say the same name, hours, and services everywhere. Read your homepage the way a stranger would: does the first screen say what you do, where you work, and what to do next? Follow your own booking or contact path on your phone and count the steps.</p>
+<p>These fixes are unglamorous and they compound. A plan built on a leaky foundation spends the year paying to fill a bucket with a hole in it. A week of repairs in January can be worth more than a quarter of extra advertising, because it raises the return on everything that follows.</p>
+<h2>How much should the plan spend, and on what?</h2>
+<p>Set a monthly figure you can hold in a slow month, not just a good one. A budget that collapses in February teaches you nothing and breaks the steady pace most channels need. Put the first money behind what the review proved: the channels that brought customers get funded first, the basics get fixed second, and one test at a time gets what is left. For a fuller way to think about the number itself, see <a href="/magazine/how-much-should-a-small-business-spend-on-marketing/">how much a small business should spend on marketing</a>.</p>
+<p>Write down, for each channel, what success looks like in counted terms: inquiries, bookings, sales, repeat visits. Decide the check-in now, too. A short review each month, against those numbers, is what keeps a plan alive. Without it, the plan is a document. With it, the plan is a habit.</p>
+<h2>Why write only the first quarter in detail?</h2>
+<p>Because a full year written week by week is fiction by March. Write the first quarter in real detail: the posts, the offers, the seasonal moments, the one test, each with a week and an owner. Hold the rest of the year as a simple outline of themes and dates you already know matter: your busy season, your slow season, the local events your customers care about.</p>
+<p>At the end of each quarter, write the next one the same way, using what the last three months taught you. That rhythm keeps the plan honest. It also keeps it small enough to finish, which is the difference between a business that plans and a business that only intends to.</p>
+<p>If you want the plan built with senior help, that is the shape of <a href="/services/">our services</a> and of the fractional CMO seat: one goal, a short list of channels with jobs, and numbers reviewed in plain words. Start this week with the review. An honest hour with this year&rsquo;s evidence will tell you most of what next year&rsquo;s plan needs to say.</p>
+"""),
 ]
 
 

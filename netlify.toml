@@ -1,3 +1,7 @@
 [build]
   publish = "."
   command = ""
+
+[functions]
+  directory = "netlify/functions"
+  included_files = ["merch-printful-map.json"]
