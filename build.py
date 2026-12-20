@@ -2102,6 +2102,45 @@ dict(slug="how-to-plan-marketing-for-the-new-year", cat="Marketing", cover=False
 <p>At the end of each quarter, write the next one the same way, using what the last three months taught you. That rhythm keeps the plan honest. It also keeps it small enough to finish, which is the difference between a business that plans and a business that only intends to.</p>
 <p>If you want the plan built with senior help, that is the shape of <a href="/services/">our services</a> and of the fractional CMO seat: one goal, a short list of channels with jobs, and numbers reviewed in plain words. Start this week with the review. An honest hour with this year&rsquo;s evidence will tell you most of what next year&rsquo;s plan needs to say.</p>
 """),
+dict(slug="how-do-you-market-a-local-business-in-january", cat="Marketing", cover=False,
+     title="How Do You Market a Local Business in January When Spending Slows Down?",
+     dek="January is quieter, not empty. Thank the customers December brought you, ask while the visit is fresh, give people a clear reason to book now, and use the slow weeks to fix what busy months exposed.",
+     date="December 20, 2026", iso="2026-12-20", mins=6,
+     hero=("layers", "collage-extra"),
+     pull="A slow month is not a silent month. The businesses that stay in touch in January are the ones customers remember in February.",
+     answer="Use January to keep regulars close and make the slow weeks useful. Thank December customers, ask for reviews and referrals while the visit is fresh, offer a clear reason to book now, and fix the listings, pages, and follow-up that busy months exposed. Steady contact beats a big discount.",
+     takeaways=[
+       "January rewards contact, not panic. Thank people, ask while the visit is fresh, and give them one clear reason to return.",
+       "Do not lead with a deep discount. A specific offer for a specific need protects price and still gives people a reason to act.",
+       "Use slow weeks to fix what busy weeks exposed: listings, pages, booking steps, and follow-up you never had time for."],
+     faq=[
+       ("Why is January slow for so many local businesses?",
+        "Customers spent heavily in December, the holidays are over, and in many places the weather keeps people home. Demand does not disappear. It gets more careful, which is why clear value and easy booking matter more in January than broad advertising."),
+       ("Should a local business run a big January sale?",
+        "Only if the numbers still work after the discount. A smaller, specific offer tied to a real need, a slow day, or a first visit usually protects your price better than cutting everything. If you discount, say exactly what is included and when it ends."),
+       ("What is the best marketing to do in a slow month?",
+        "Start with people who already know you: past customers, your email list, and recent visitors who did not book. Then fix the basics that lose inquiries year-round, such as listings, your homepage, and your follow-up, so the next busy season converts better.")],
+     keys=["January marketing", "slow season marketing", "local business marketing", "small business marketing", "customer retention", "reviews and referrals", "Extra Medium"],
+     body="""
+<p>December makes almost every local business look busier than it is. Gift buying, gatherings, travel, and year-end deadlines pull spending forward. Then January arrives, customers look at what they spent, and the phone goes quieter. That quiet is normal. What a business does with it decides whether February starts from zero or from momentum.</p>
+<p>The mistake is to treat January as a month to either panic or disappear. Panic leads to deep discounts that train customers to wait for a sale. Disappearing leaves the field to whoever kept showing up. The middle path is simpler: stay in close contact with the people December brought you, give them a specific reason to come back, and use the slower weeks to repair the parts of your marketing you had no time for when you were busy.</p>
+<h2>Who should you talk to first in January?</h2>
+<p>Start with recent customers, not strangers. Someone who bought, booked, or visited in the last two months already knows the work and needs the least convincing. A short thank-you message in the first week of January, with no pitch buried in it, stands out precisely because most businesses only write when they want a sale.</p>
+<p>Then ask, while the experience is still fresh. Ask for a review in the customer&rsquo;s own words, and ask who else might need the same help. Reviews and referrals earned in January carry weight all year, because they are the proof the next stranger reads before calling. We covered the habit in <a href="/magazine/how-do-you-get-customers-to-come-back/">how you get customers to come back to a local business</a>: remember what they bought, make the next step clear, and follow up only when you have something worth saying.</p>
+[[pull]]
+<h2>What offer works without cutting your price in half?</h2>
+<p>A good January offer is specific. It names a service, a slow day or time, or a first step that is easy to say yes to. A check, a tune-up, a consultation, a weekday appointment, a package that bundles the thing customers usually buy second. Specific beats broad because the customer can picture using it, and because it protects the price of everything else you sell.</p>
+<p>Put an end date on it and say the date plainly. January offers work because the month itself is the reason: a new year, a quieter calendar, a problem put off during the holidays. If the offer could run in any month, it will feel like a permanent discount, and customers will learn to wait for it.</p>
+<h2>What should you fix while it is quiet?</h2>
+<p>Slow weeks are repair weeks. Walk your own customer path the way a stranger would. Search for your business and check that the name, hours, phone number, and services say the same thing everywhere. Read your homepage on your phone and ask whether the first screen says what you do, where you work, and what to do next. Try to book, order, or contact yourself and count the steps and the waiting.</p>
+<p>Then look at follow-up. How many inquiries from the busy season never got a second message? How many quotes went out and were never chased once, politely? A simple, steady follow-up habit is worth more than most new channels, and January is when you have the hours to build it. If you are setting the year&rsquo;s priorities at the same time, <a href="/magazine/how-to-plan-marketing-for-the-new-year/">how a small business should plan its marketing for the new year</a> walks through picking one goal and funding what already works first.</p>
+<h2>Should you stop advertising in January?</h2>
+<p>Not automatically. Cut the spend that was only chasing December demand, because that demand is gone. Keep the spend that reaches people with a January need: repairs, health, home projects, planning, and anything customers postponed. The question is not whether the month is slow. It is whether the person seeing the ad has a reason to act this month.</p>
+<p>Judge January by inquiries, bookings, and repeat visits, not by reach. A smaller audience of people who already trust you will often out-buy a larger audience of strangers in a careful month. That is also why your own list matters: an email or a post to past customers costs little and lands with context no ad can buy.</p>
+<h2>How do you use the month well?</h2>
+<p>Make a short list and finish it. Thank recent customers. Ask for reviews and referrals. Run one specific offer with a real end date. Fix the listing, page, or booking step that annoyed you most in December. Send one useful message to your list, about a real question customers ask this time of year.</p>
+<p>That is a January plan a small team can actually complete, and each piece keeps paying after the month ends. The reviews stay up, the fixes keep converting, and the customers you stayed close to are the first ones who return. If you want senior help building that kind of steady plan, that is the work of <a href="/services/">our services</a> at Extra Medium: fewer channels, each with a clear job, judged by customers rather than noise.</p>
+"""),
 ]
 
 
