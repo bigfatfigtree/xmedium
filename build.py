@@ -2141,6 +2141,45 @@ dict(slug="how-do-you-market-a-local-business-in-january", cat="Marketing", cove
 <p>Make a short list and finish it. Thank recent customers. Ask for reviews and referrals. Run one specific offer with a real end date. Fix the listing, page, or booking step that annoyed you most in December. Send one useful message to your list, about a real question customers ask this time of year.</p>
 <p>That is a January plan a small team can actually complete, and each piece keeps paying after the month ends. The reviews stay up, the fixes keep converting, and the customers you stayed close to are the first ones who return. If you want senior help building that kind of steady plan, that is the work of <a href="/services/">our services</a> at Extra Medium: fewer channels, each with a clear job, judged by customers rather than noise.</p>
 """),
+dict(slug="how-does-word-of-mouth-marketing-work", cat="Marketing", cover=False,
+     title="How Does Word-of-Mouth Marketing Actually Work?",
+     dek="Someone has a good experience, tells a person they trust, and that person arrives already believing it. Word of mouth is not luck. It is a clear promise, an experience worth describing, and an easy way to pass it on.",
+     date="December 21, 2026", iso="2026-12-21", mins=6,
+     hero=("layers", "collage-home"),
+     pull="People do not repeat your pitch. They repeat the one sentence your experience taught them to say.",
+     answer="Word-of-mouth marketing works when a happy customer can describe your business in one clear sentence and has an easy way to pass it to someone who trusts them. Make the promise specific, deliver an experience worth repeating, ask at the right moment, and make sharing simple.",
+     takeaways=[
+       "Word of mouth starts with a sentence. If customers cannot describe what you do in one line, they cannot pass it on.",
+       "Trust does the selling. A recommendation from a friend arrives with belief a paid ad has to earn from zero.",
+       "Sharing has to be easy. A link, a card, or an introduction that takes under a minute turns goodwill into new customers."],
+     faq=[
+       ("Is word-of-mouth marketing free?",
+        "The recommendation itself costs nothing, but the work behind it is not free. It takes a clear offer, a good experience, and a simple way to share. Paid help can start the conversation, but only the real experience keeps people recommending you."),
+       ("How is word of mouth different from a referral?",
+        "Word of mouth is the broader conversation people have about your business. A referral is one specific act inside it: a customer names you to a person with a need and makes the introduction. Good word of mouth makes referrals more likely."),
+       ("Can a business create word of mouth on purpose?",
+        "Yes, within honest limits. You can make the experience easier to describe, ask at the moment customers are happiest, and give them a simple way to share. You cannot script what they say, and paying for praise that pretends to be spontaneous breaks the trust that makes it work.")],
+     keys=["word of mouth marketing", "word of mouth", "referrals", "local business marketing", "customer trust", "local creators", "Magpie", "Extra Medium"],
+     body="""
+<p>Every local business knows its best customers often arrive the same way: somebody told them. A friend, a neighbor, a coworker, a creator they follow in their own city. No ad convinced them. A person they trust did, in one sentence, and they arrived already half sold.</p>
+<p>That looks like luck from the outside. It is not. Word of mouth has a structure, and a business can build for it on purpose, without faking a word of it. It starts with what people are actually able to say about you, and whether passing it on is easy.</p>
+<h2>What do people actually repeat about a business?</h2>
+<p>People do not repeat a list of services. They repeat one clear sentence: the place that fixed it the same day, the shop that remembered their name, the studio that made a hard thing simple. If your promise takes a paragraph to explain, it will not travel, because the person carrying it has to remember it and say it in passing.</p>
+<p>So the first job is a sentence a customer can steal. Name who it is for, what changes, and what makes it different, in plain words. Then deliver the experience that proves the sentence true. Word of mouth is just that loop, repeated: a clear promise, an experience worth describing, and a customer who can describe it. We made the same point about referrals in <a href=\"/magazine/how-to-get-more-referrals-for-a-local-business/\">how a local business gets more referrals</a>: work people can describe in one sentence is the work that gets passed on.</p>
+[[pull]]
+<h2>Why does a recommendation beat an ad?</h2>
+<p>An ad arrives with a warning label attached. Everyone knows the business paid to say it. A recommendation arrives with trust attached, because the person saying it is spending their own credibility. If the experience is bad, it reflects on them, and everyone understands that cost instinctively.</p>
+<p>That is why local proof matters more than reach. A post from someone who actually lives in the city, visited the business, and can be checked by neighbors carries a different weight than a polished message from far away. It is the idea behind <a href=\"https://magpielocal.com\">Magpie</a>, the local creator platform from Extra Medium Labs: local businesses work with creators who live in their city, visit in person, and post honestly about what they found.</p>
+<h2>What makes people share, instead of just being satisfied?</h2>
+<p>Satisfaction is quiet. People share when something is easy to describe, useful to the person hearing it, or surprising enough to be worth the interruption. A specific detail travels better than a general compliment. &ldquo;They texted me a photo before they started the work&rdquo; gets repeated. &ldquo;They were great&rdquo; usually does not.</p>
+<p>Timing matters too. The best moment to ask is right after the good experience, while the customer can still picture it. Ask plainly, thank them either way, and never make the customer do unpaid homework. The ask should take under a minute: a direct review link, a card to hand over, or an introduction you make simple for them.</p>
+<h2>How do you make sharing easy?</h2>
+<p>Remove every step you can. Give customers one link that works on a phone. Put it on the receipt, the follow-up message, and the counter, not buried on a page nobody visits. If you work with local creators, agree the visit, the honest post, and the timing in writing before anyone shows up, so the story that travels is a real one. Our guide to <a href=\"/magazine/why-local-reach-matters-more-than-follower-count/\">why local reach matters more than follower count</a> explains why a smaller audience in the right city passes a business on better than a large audience somewhere else.</p>
+<p>Then close the loop. Thank the person who sent you a customer, every time, and tell them what happened. People repeat a behavior that gets noticed. A sender who hears back sends again, and a business that tracks where customers heard about it can finally see which of its experiences are doing the travelling.</p>
+<h2>Can you pay for word of mouth?</h2>
+<p>You can pay for the visit, the work, and the reach. You cannot honestly pay for the opinion. The moment praise is scripted, the trust that makes word of mouth valuable is gone, and customers can usually tell. The durable version is slower and simpler: make a promise people can repeat, keep it in a way they can describe, ask at the right moment, and make passing it on effortless.</p>
+<p>That is the work we help businesses organize through <a href=\"/services/\">our services</a> at Extra Medium, and the reason Labs built Magpie the way it did. Word of mouth is not a channel you switch on. It is what a clear, well-kept business sounds like when other people do the talking.</p>
+"""),
 ]
 
 
