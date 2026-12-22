@@ -2180,6 +2180,46 @@ dict(slug="how-does-word-of-mouth-marketing-work", cat="Marketing", cover=False,
 <p>You can pay for the visit, the work, and the reach. You cannot honestly pay for the opinion. The moment praise is scripted, the trust that makes word of mouth valuable is gone, and customers can usually tell. The durable version is slower and simpler: make a promise people can repeat, keep it in a way they can describe, ask at the right moment, and make passing it on effortless.</p>
 <p>That is the work we help businesses organize through <a href=\"/services/\">our services</a> at Extra Medium, and the reason Labs built Magpie the way it did. Word of mouth is not a channel you switch on. It is what a clear, well-kept business sounds like when other people do the talking.</p>
 """),
+dict(slug="how-do-you-get-your-business-to-show-up-on-google-maps", cat="Marketing", cover=False,
+     title="How Do You Get Your Business to Show Up on Google Maps?",
+     dek="A customer searching nearby sees a short list on a map before they see any website. Claim your Google Business Profile, make every detail match, add real photos and services, and keep reviews and hours current.",
+     date="December 22, 2026", iso="2026-12-22", mins=6,
+     hero=("layers", "collage-work"),
+     pull="Maps does not reward the loudest business. It rewards the one whose details agree everywhere a customer checks.",
+     answer="Claim and verify your Google Business Profile, then make it complete and consistent. Use your real name, address, phone, hours, and main category, list your services, add clear photos, keep hours current, and ask happy customers for reviews. Maps rewards accurate, active profiles.",
+     takeaways=[
+       "Your Google Business Profile is the listing Maps shows. Claim it, verify it, and keep every detail accurate.",
+       "Consistency is the signal. Name, address, phone, hours, and category should match everywhere a customer can check.",
+       "Reviews and fresh photos keep the profile alive. Ask after good work and reply to what customers write."],
+     faq=[
+       ("Why is my business not showing up on Google Maps?",
+        "The usual causes are an unclaimed or unverified profile, a wrong or duplicate address, a category that does not match what customers search for, or details that disagree across sites. Claim the profile, fix the basics, and remove duplicates before trying anything else."),
+       ("Is a Google Business Profile free?",
+        "Yes. Claiming and maintaining a Google Business Profile costs nothing. The work is time: completing the profile, keeping hours and photos current, and asking customers for reviews. Paid ads are a separate product and are not required to appear on Maps."),
+       ("How long does it take to show up or move up on Maps?",
+        "A new or corrected profile can take days to be reviewed and longer to settle in results. There is no honest instant fix. Steady accuracy, reviews in customers\u2019 own words, and current information are what improve a listing over time.")],
+     keys=["Google Maps", "Google Business Profile", "local SEO", "local business marketing", "Google reviews", "near me search", "Extra Medium"],
+     body="""
+<p>When someone nearby needs what you sell, the phone usually decides before any website gets a chance. A search for a service &ldquo;near me&rdquo; shows a map and a short list of businesses first: names, ratings, hours, and a button to call or get directions. If your business is not in that list, or the details there are wrong, the customer calls someone else without ever meeting you.</p>
+<p>The good news is that the listing is largely yours to control, and it costs nothing to claim. Google Maps pulls from your Google Business Profile, the free profile that holds your name, address, phone, hours, category, photos, services, and reviews. Showing up well is mostly a matter of claiming that profile and keeping it accurate, complete, and active.</p>
+<h2>What controls whether you show up on Google Maps?</h2>
+<p>Three things matter most. First, relevance: does your profile clearly match what the person searched for? That comes from your main category and the services you list, in the words customers actually use. A repair shop listed under a vague category is harder to match than one that names its real trade and its real services.</p>
+<p>Second, distance: Maps favors businesses near the searcher, and you cannot move your address to game that. Third, prominence: how well known and how well reviewed the business is, on Google and across the web. That is the part steady work improves. We laid out the wider picture in <a href="/magazine/how-do-customers-find-local-businesses-now/">how customers find local businesses now</a>: search, maps, and AI answers all pull from the same pool of clear, checkable facts about your business.</p>
+[[pull]]
+<h2>What should you fix first on your profile?</h2>
+<p>Start with the basics, exactly as a customer would write them. Use your real business name, not a name stuffed with keywords. Check the street address and the map pin itself; a pin dropped in the wrong place sends customers to the wrong door. Make the phone number one that a person answers during open hours, and set your regular hours plus holiday hours, so nobody arrives at a locked door the profile said was open.</p>
+<p>Then match those same details everywhere else they appear: your website, your social profiles, and other directories. When the name, address, and phone number disagree from site to site, every version looks less trustworthy, and customers notice the disagreement before Google does. Pick one correct version and make it the version everywhere.</p>
+<h2>What should you add once the basics are right?</h2>
+<p>List your services one by one, in plain customer words, not internal names. Add photos that show the real place: the storefront from the street so people recognize it, the inside as it actually looks, the team at work, and the finished result customers are buying. Clear, current photos answer the question every map searcher is really asking: is this a real place I can picture walking into?</p>
+<p>Write the short business description the same way you would describe the business to a neighbor. Who you serve, what you do, and where you work. No slogans a stranger cannot check, and no list of every town you would like to rank in. A profile that describes one real business clearly beats one that tries to describe five.</p>
+<h2>Do reviews change where you appear?</h2>
+<p>Reviews are the public proof on the profile, and they influence both whether people see you as a safe choice and whether they tap your listing over the next one. The habit that works is simple: ask every happy customer, at the moment the work is done well, and make it take under a minute with a direct link. Our guide to <a href="/magazine/how-to-get-more-google-reviews/">how to get more Google reviews</a> covers that ask in detail.</p>
+<p>Reply to reviews as they come in, briefly and like a person. Thank people for the specific thing they named. If a review is critical, respond calmly, address the problem, and take the conversation private. A profile with recent reviews and recent replies looks looked after, because it is.</p>
+<h2>How do you keep the listing working?</h2>
+<p>Treat the profile as a living page, not a form you filled in once. Update hours before holidays, not after a customer complains. Replace old photos when the place changes. Add a new service when you start offering it, and remove one when you stop. Post the occasional update when there is something real to say: a new offering, an event, a seasonal change in hours.</p>
+<p>Once a month, search for your own business the way a stranger would, on a phone, from nearby. Read what the map shows with fresh eyes. If anything is wrong, out of date, or missing, fix it that day. That short check catches most of the problems that quietly cost local businesses calls.</p>
+<p>If you want help getting the basics right and keeping them right, that is part of <a href="/services/">our services</a> at Extra Medium: clear pages, accurate listings, and a steady review habit, judged by calls, visits, and bookings rather than by screenshots of a ranking. Maps is not a mystery to solve once. It is a sign to keep accurate, in the place customers look first.</p>
+"""),
 ]
 
 
