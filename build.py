@@ -2220,6 +2220,46 @@ dict(slug="how-do-you-get-your-business-to-show-up-on-google-maps", cat="Marketi
 <p>Once a month, search for your own business the way a stranger would, on a phone, from nearby. Read what the map shows with fresh eyes. If anything is wrong, out of date, or missing, fix it that day. That short check catches most of the problems that quietly cost local businesses calls.</p>
 <p>If you want help getting the basics right and keeping them right, that is part of <a href="/services/">our services</a> at Extra Medium: clear pages, accurate listings, and a steady review habit, judged by calls, visits, and bookings rather than by screenshots of a ranking. Maps is not a mystery to solve once. It is a sign to keep accurate, in the place customers look first.</p>
 """),
+dict(slug="how-do-musicians-get-music-into-film-and-tv", cat="Music", cover=False,
+     title="How Do Musicians Get Their Music Into Films and TV Shows?",
+     dek="A song lands on screen through a sync license, not a lucky break alone. Clear the rights, make the song easy to place, and get it in front of the supervisors and libraries who choose music for scenes.",
+     date="December 24, 2026", iso="2026-12-24", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="A supervisor is not looking for the best song in the world. They are looking for the right song for one scene, cleared, today.",
+     answer="A musician gets a song into a film or TV show through a sync license: the production pays to use the recording and the song itself in a scene. Clear both sets of rights, prepare clean and instrumental versions, register the song properly, and pitch it to music supervisors and sync libraries.",
+     takeaways=[
+       "Two rights get licensed for every placement: the song itself and the recording of it. Both have to be clearable fast.",
+       "Supervisors work to a scene and a deadline. The song that fits the moment and clears easily beats the bigger song that does not.",
+       "Preparation is the pitch. Clean edits, instrumentals, correct metadata, and one contact who can say yes make a song placeable."],
+     faq=[
+       ("What is a sync license?",
+        "A sync license is permission to synchronize a song with moving pictures: a film, a TV episode, an ad, a trailer, or a game. The production licenses the composition from whoever controls the writing and the master recording from whoever controls that recording, and pays a fee for each."),
+       ("How much does a sync placement pay?",
+        "It varies widely with the production, the prominence of the scene, and how long and where the work runs. There is no standard rate a musician can count on, so treat any fixed number someone promises you with suspicion. The license terms, in writing, are what the placement is worth."),
+       ("Do independent artists need a label to get a placement?",
+        "No. An independent artist who controls their own writing and recordings can license directly, and that control can make clearance faster. What productions need is not a label. It is a song that fits, rights that are clear, and someone who answers quickly.")],
+     keys=["sync licensing", "music supervision", "film and TV music", "independent artists", "music licensing", "master recording", "Extra Medium"],
+     body="""
+<p>Every artist knows the scene. A song comes up under a moment in a show, the moment lands harder because of it, and by the credits people are searching for the track. What looks like a lucky break is, from the inside, a licensing process with paperwork, deadlines, and a person whose job is choosing music for pictures.</p>
+<p>That process has a name, sync, and an independent artist can enter it without a gatekeeper&rsquo;s permission. You do not need a chart position to be licensed. You need a song that fits a scene, rights that clear quickly, and a way for the people choosing to hear it.</p>
+<h2>What does a production actually license?</h2>
+<p>Two separate things, and confusing them is where placements die. The first is the song itself: the melody and lyrics, owned by the writers and whoever publishes them. The second is the master: the specific recording of that song, owned by whoever paid for and controls the recording, often a label or the artist.</p>
+<p>A production needs permission for both before a song can sit under a scene. If the writers disagree, if a co-writer cannot be found, or if nobody can say who owns the master, the supervisor moves on to a song that can be cleared. We explained the same two-sided structure from the buyer&rsquo;s side in <a href="/magazine/how-does-music-licensing-work-for-a-business/">how music licensing works for a business</a>: the license is the product, and a song that cannot be licensed cleanly cannot be sold at any price.</p>
+[[pull]]
+<h2>Who chooses the music in a film or TV show?</h2>
+<p>Usually a music supervisor. The supervisor reads the script and the cut, works out what each scene needs, and finds songs that fit the moment, the period, the budget, and the tone. Directors and editors have opinions, sometimes strong ones, but the supervisor is the person who turns &ldquo;something hopeful here&rdquo; into a short list of real, clearable tracks.</p>
+<p>That changes how a pitch should sound. A supervisor is rarely shopping for the best song in the abstract. They are solving one scene, often this week, and the song has to arrive in a form they can use: the recording, an instrumental version, a clean edit if the lyric needs one, and accurate information about who controls the rights. A great song sent as an unlabeled file with no ownership information is not a pitch. It is homework, and supervisors already have enough of that.</p>
+<h2>How do songs actually reach supervisors?</h2>
+<p>Through a few plain routes. Some artists pitch supervisors and their teams directly, politely and specifically, when a song genuinely fits a show. Many work through sync libraries and licensing companies, which keep catalogs productions can search and clear quickly, in exchange for a share or a fee structure set out in the agreement. Publishers pitch the songs they represent. And some placements start with a brief: a description of the scene and the sound needed, sent out to people the supervisor trusts to answer it.</p>
+<p>Each route rewards the same preparation. Register the song correctly so ownership is on record. Keep the metadata accurate: writers, splits, contact, and who can approve a license. Have the instrumental and clean versions ready before anyone asks, not after. Artists building an audience at the same time can read how the streaming side feeds discovery in <a href="/magazine/how-do-playlists-work-for-independent-artists/">how playlists work for independent artists</a>, but sync is a separate door, and it opens on readiness more than on numbers.</p>
+<h2>What makes one song easier to place than another?</h2>
+<p>Control, clarity, and fit. A song written and recorded by one artist who controls both sides can often be cleared in a single conversation; the industry calls that one-stop, and supervisors value it because their deadlines are real. A song with samples, disputed splits, or several unreachable owners carries risk a production will not take for a background scene.</p>
+<p>Fit is the creative half. Lyrics that say what the scene is already saying can help or hurt: sometimes a supervisor wants the words to underline the moment, and sometimes the words fight the dialogue and an instrumental carries it better. Songs with a clear mood in the first seconds, a section that can sit under speech, and a version without vocals give an editor options. Options are what get a song used instead of admired.</p>
+<h2>What should an independent artist do first?</h2>
+<p>Start with the songs you already have. Confirm your splits with every co-writer, in writing. Make sure the recordings you control are actually yours to license. Prepare a simple package for your strongest few songs: the master, the instrumental, a clean edit where the lyric needs one, a short line on what scene each song suits, and one contact who can approve a license quickly.</p>
+<p>Then choose your route. Pitch directly, sparingly and specifically, or place the catalog with a reputable sync library. Either way, read the license: note the term, the territory, and where the work can be used, and get advice before signing away rights broadly for a single scene.</p>
+<p>Sync will not replace an audience, and it should not be the whole plan. But it pays for real use, puts a song in front of people who would never have searched for it, and rewards the unglamorous work most artists skip. The artists who get placed are usually the ones whose songs were ready the day a scene needed them. That readiness is the groundwork we build on in <a href="/services/">our services</a> at Extra Medium.</p>
+"""),
 ]
 
 
