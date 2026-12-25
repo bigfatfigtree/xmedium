@@ -2259,6 +2259,42 @@ dict(slug="how-do-musicians-get-music-into-film-and-tv", cat="Music", cover=Fals
 <p>Start with the songs you already have. Confirm your splits with every co-writer, in writing. Make sure the recordings you control are actually yours to license. Prepare a simple package for your strongest few songs: the master, the instrumental, a clean edit where the lyric needs one, a short line on what scene each song suits, and one contact who can approve a license quickly.</p>
 <p>Then choose your route. Pitch directly, sparingly and specifically, or place the catalog with a reputable sync library. Either way, read the license: note the term, the territory, and where the work can be used, and get advice before signing away rights broadly for a single scene.</p>
 <p>Sync will not replace an audience, and it should not be the whole plan. But it pays for real use, puts a song in front of people who would never have searched for it, and rewards the unglamorous work most artists skip. The artists who get placed are usually the ones whose songs were ready the day a scene needed them. That readiness is the groundwork we build on in <a href="/services/">our services</a> at Extra Medium.</p>
+"""),dict(slug="what-should-a-small-business-do-between-christmas-and-new-year", cat="Marketing", cover=False,
+     title="What Should a Small Business Do With Its Marketing Between Christmas and New Year?",
+     dek="The week between Christmas and New Year is quiet for customers and busy in their heads. Use it to thank people, fix the basics, and be ready for January instead of going dark.",
+     date="December 25, 2026", iso="2026-12-25", mins=6,
+     hero=("layers", "collage-home"),
+     pull="Quiet does not mean closed. The businesses people remember in January are the ones that stayed useful in December.",
+     answer="Use the week between Christmas and New Year to thank customers, update hours and listings, ask for reviews while December visits are fresh, and set up one clear January offer. Keep a light, useful presence instead of going silent or launching a loud sale.",
+     takeaways=[
+       "Thank December customers first, while the visit is still fresh enough to name.",
+       "Fix hours, listings, and pages this week, before a January customer finds the error.",
+       "Post lightly and usefully, then set up one clear January offer instead of a loud sale."],
+     faq=[
+       ("Should a small business post on social media between Christmas and New Year?",
+        "Yes, lightly. One or two useful posts are enough: holiday hours, a thank-you, or a helpful note about January. People are scrolling, but they are not shopping in the same way, so useful beats loud."),
+       ("Should you run a sale in the week after Christmas?",
+        "Only if the offer is real and clear. A simple, honest reason to book or buy in January works better than a deep discount announced out of habit. Protect the margin you will need next month."),
+       ("What marketing task matters most that week?",
+        "Accuracy. Check holiday hours, your map listing, your homepage, and any booking or contact page. A wrong hour or a broken link costs a ready customer, and this is the week you have time to catch it.")],
+     keys=["small business marketing", "Christmas week marketing", "January marketing", "local business marketing", "Google Business Profile", "customer reviews", "Extra Medium"],
+     body="""
+<p>The week between Christmas and New Year sits in a strange place. The rush is over, many customers are off work, and a lot of businesses either go silent or shout about a sale. Neither is quite right. People are still on their phones, still making plans for January, and still remembering who treated them well in December. That makes this week useful, if you use it for the right jobs.</p>
+<p>Think of it as a reset week, not a launch week. The work that pays off now is mostly quiet work: thanks, accuracy, and preparation. It is the same thinking behind <a href="/magazine/how-to-plan-marketing-for-the-new-year/">how a small business should plan its marketing for the new year</a>: start with what actually happened, fix what leaks, and write the next step down before the busy days return.</p>
+<h2>What should you say to customers this week?</h2>
+<p>Start with a thank-you, and make it specific. A short note to December customers, by email or on social media, that names what the month was: the visit, the order, the appointment, the meal. People can tell the difference between a real thank-you and a template with their name pasted in. Keep it short, send it once, and do not bury a sales pitch inside it.</p>
+<p>While the visit is fresh, ask for the review and the referral. A customer who had a good experience in December can still describe it clearly this week. In January, that memory is thinner. Make the ask take under a minute, with a direct link, the way we covered in <a href="/magazine/how-to-get-more-google-reviews/">how to get more Google reviews</a>. A review written now is proof a January searcher will read.</p>
+[[pull]]
+<h2>What should you fix before January?</h2>
+<p>Check the facts a customer will act on. Are your holiday hours right on your map listing, your website, and your social profiles, and do they agree with each other? Does the phone number reach a person or a clear message? Does the booking, order, or contact page still work on a phone? These are small checks, and they catch the errors that quietly cost calls.</p>
+<p>Then look at the pages December exposed. If customers kept asking the same question, put the answer on the page where they asked it. If a service sold out or a product kept getting requested, note it for January while you still remember. Write it down this week. Memory is a poor filing system, and January gets busy fast.</p>
+<h2>Should you keep posting, or go quiet?</h2>
+<p>Post lightly, and make each post useful. Holiday hours. A genuine thank-you. One helpful note about what changes in January, or one clear reason to book ahead. That is enough. People are resting and scrolling in short bursts; a loud daily push reads as noise, and silence for two weeks reads as closed.</p>
+<p>Skip the content you have to invent. A photo of the real place, the real team, or the real work says more than a stock image with a slogan on it. If you have nothing useful to say on a given day, say nothing that day. A steady, human presence beats a full calendar of filler.</p>
+<h2>How do you set up January without discounting everything?</h2>
+<p>Give people one clear reason to come back, and name it plainly. A January appointment held at a simple price, a first visit that is easy to book, a service customers asked for in December now on the calendar. One offer, one next step, stated in words a stranger can repeat. That is different from cutting every price because the month feels slow.</p>
+<p>We laid out the January side of this in <a href="/magazine/how-do-you-market-a-local-business-in-january/">how to market a local business in January when spending slows down</a>: keep regulars close, make booking easy, and judge the month by inquiries and visits, not by how busy the posts looked. The setup for that month happens this week, while you have an hour to think.</p>
+<p>If you want a hand turning that list into a January plan, that is part of <a href="/services/">our services</a> at Extra Medium: clear pages, accurate listings, and one offer at a time, judged by customers you can count. Use this week well and January does not start from zero. It starts from a thank-you, a fixed listing, and a plan already written down.</p>
 """),
 ]
 
