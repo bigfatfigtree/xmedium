@@ -2295,8 +2295,44 @@ dict(slug="how-do-musicians-get-music-into-film-and-tv", cat="Music", cover=Fals
 <p>Give people one clear reason to come back, and name it plainly. A January appointment held at a simple price, a first visit that is easy to book, a service customers asked for in December now on the calendar. One offer, one next step, stated in words a stranger can repeat. That is different from cutting every price because the month feels slow.</p>
 <p>We laid out the January side of this in <a href="/magazine/how-do-you-market-a-local-business-in-january/">how to market a local business in January when spending slows down</a>: keep regulars close, make booking easy, and judge the month by inquiries and visits, not by how busy the posts looked. The setup for that month happens this week, while you have an hour to think.</p>
 <p>If you want a hand turning that list into a January plan, that is part of <a href="/services/">our services</a> at Extra Medium: clear pages, accurate listings, and one offer at a time, judged by customers you can count. Use this week well and January does not start from zero. It starts from a thank-you, a fixed listing, and a plan already written down.</p>
+"""),dict(slug="how-does-a-local-business-get-customers-from-instagram", cat="Marketing", cover=False,
+     title="How Does a Local Business Get Customers From Instagram, Not Just Followers?",
+     dek="Followers who live somewhere else cannot visit, book, or buy. Here is how a local business turns Instagram from a follower count into visits, bookings, and sales.",
+     date="December 26, 2026", iso="2026-12-26", mins=6,
+     hero=("layers", "collage-extra"),
+     pull="A follower in another state is applause. A follower on your street is a customer waiting for a clear next step.",
+     answer="A local business gets customers from Instagram when its profile makes booking or visiting take under a minute, its posts show real local work and real local people, and every post ends with one clear next step. Followers are reach. A clear offer, local proof, and an easy action turn that reach into visits and sales.",
+     takeaways=[
+       "Make the next step take under a minute: book, call, get directions, or order, from the profile.",
+       "Show real local work and real local people, not stock photos and follower counts.",
+       "Judge Instagram by visits, bookings, and sales, not by likes or total followers."],
+     faq=[
+       ("How many followers does a local business need on Instagram?",
+        "Fewer than most owners think. What matters is how many followers live close enough to visit. A small, mostly local audience that books and buys beats a large audience spread across the country."),
+       ("What should a local business post on Instagram?",
+        "The real work: a finished job, a dish leaving the kitchen, a customer question answered on camera, the team doing the thing customers pay for. One useful idea per post, with one clear next step at the end."),
+       ("How do you know if Instagram is bringing in customers?",
+        "Ask and track. Put the booking, call, or directions action in the profile, ask new customers how they found you, and count the visits and sales that start on Instagram each week.")],
+     keys=["Instagram marketing", "local business marketing", "local creators", "social media marketing", "Magpie", "customer bookings", "Extra Medium"],
+     body="""
+<p>Most local businesses judge Instagram by the wrong number. The follower count goes up, the likes look healthy, and the register does not move. That is not an Instagram problem. It is a local problem: followers who live somewhere else cannot walk in, book an appointment, or order lunch. The fix is not posting more. It is making the account do a customer&rsquo;s job, not a popularity contest.</p>
+<p>Start from the visit backwards. A person finds a post, taps the profile, decides in seconds, and either acts or leaves. Every step in that short path either helps them act or gives them a reason to drift off. The businesses that get customers from Instagram have simply removed the drift.</p>
+<h2>What should your Instagram profile do in the first ten seconds?</h2>
+<p>It should answer three questions without any tapping around: what you do, where you are, and what to do next. Name the work and the city in the bio in plain words. Then give one action that takes under a minute: book, call, get directions, or order. If a ready customer has to hunt for the address, guess at the hours, or send a message and hope, most will not. They will book the business that made it easy.</p>
+<p>Keep that path honest and current. Hours on the profile should match the hours on your map listing and your website. The link should land on the page that completes the action, not a homepage that starts the hunt over. This is the same accuracy work that decides whether search and maps send you customers at all.</p>
+[[pull]]
+<h2>What should a local business actually post?</h2>
+<p>Post the real work, in the real place, with real people. A finished repair, a table being set, a before and after, a regular customer saying in one sentence why they come back. One post, one idea, and one clear next step at the end: book the open slot, order the special, reserve the table. A steady pace you can keep beats a burst of polished filler, which is the point we made in <a href="/magazine/how-often-should-a-small-business-post-on-social-media/">how often a small business should post on social media</a>.</p>
+<p>Local proof does work a stock photo never can. When people who live nearby appear in the posts, comment, and share them, the account starts reaching the only audience that can become customers. That is also why local creators matter more than big accounts for a local offer: as we covered in <a href="/magazine/why-local-reach-matters-more-than-follower-count/">why local reach matters more than follower count</a>, a creator whose audience is mostly in your city can fill seats that a national account cannot. It is the idea behind <a href="https://magpielocal.com">Magpie</a>, where local businesses book creators who actually live in their city and every visit is tracked.</p>
+<h2>How do you turn a follower into a customer?</h2>
+<p>Give them a reason and a moment. A reason is a specific offer stated plainly: the open appointments this week, the new menu item, the service customers keep asking about. A moment is when they are already thinking about the problem you solve. Vague posts about being open for business give a follower nothing to act on. A specific post, with a specific next step, turns a scroll into a booking.</p>
+<p>Then close the loop in person. Ask new customers how they found you, and write it down. Thank the people who tag and share you, and repost real customer photos with permission. Word from a neighbor carries further on Instagram than any ad a local business can buy, because the neighbor&rsquo;s followers are local too.</p>
+<h2>How should you judge whether it is working?</h2>
+<p>Count customers, not applause. Track profile taps that become calls, bookings, direction requests, and orders. Note which posts produced them. If a post gets likes and no actions, it was entertainment. If a plainer post gets three bookings, it was marketing. Do more of the second kind, even if it looks less impressive in the app.</p>
+<p>If you want that system built and run with an owner, it sits inside <a href="/services/">our services</a> at Extra Medium: clear profiles and pages, local creator bookings, and social work judged by inquiries and sales. Instagram can bring a local business real customers. It just has to be run like a local business, not a follower count.</p>
 """),
 ]
+
 
 
 def hero_html(a):
