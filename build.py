@@ -2331,6 +2331,43 @@ dict(slug="how-do-musicians-get-music-into-film-and-tv", cat="Music", cover=Fals
 <p>Count customers, not applause. Track profile taps that become calls, bookings, direction requests, and orders. Note which posts produced them. If a post gets likes and no actions, it was entertainment. If a plainer post gets three bookings, it was marketing. Do more of the second kind, even if it looks less impressive in the app.</p>
 <p>If you want that system built and run with an owner, it sits inside <a href="/services/">our services</a> at Extra Medium: clear profiles and pages, local creator bookings, and social work judged by inquiries and sales. Instagram can bring a local business real customers. It just has to be run like a local business, not a follower count.</p>
 """),
+dict(slug="how-do-musicians-get-booked-to-play-live-shows", cat="Music & Media", cover=False,
+     title="How Do Musicians Get Booked to Play Live Shows?",
+     dek="Venues book acts that can fill a room and run on time. Here is what a booker actually looks for, what to send, and how a first opening slot turns into a headline night.",
+     date="December 27, 2026", iso="2026-12-27", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="A booker is not buying your songs. They are buying a room that fills, a set that starts on time, and a night that ends without trouble.",
+     answer="Musicians get booked to play live shows by making a venue&rsquo;s decision easy: a short live video that proves the act works on stage, a clear draw in that town, one contact who answers fast, and a simple pitch naming the date, the set, and the audience they bring.",
+     takeaways=[
+       "Bookers book a room that fills, not a follower count. Local draw is the proof that matters.",
+       "Send one short live video, one link, and one clear ask. Make the decision take a minute.",
+       "An opening slot played well, on time, is the audition for the headline night."],
+     faq=[
+       ("What do venues look for when booking a band?",
+        "Proof the act works live, a realistic draw in that town, and reliability: one contact, a fast reply, a set that starts and ends on time. A short live video answers most of it in under a minute."),
+       ("How do musicians get their first gig?",
+        "Start where the room is small and the ask is easy: an opening slot, a support bill, or a weeknight at a local venue. Bring people, play tight, and leave the room wanting the act back."),
+       ("Do musicians need a booking agent to get shows?",
+        "Not at the start. Most early shows are booked by the act itself, a promoter, or another band. An agent helps once there is steady demand in several towns to route into a tour.")],
+     keys=["live music booking", "music venues", "independent artists", "concert promotion", "live shows", "booking pitch", "Extra Medium"],
+     body="""
+<p>Every musician knows the songs are ready long before the calendar is. The gap between a good act and a booked act is rarely talent. It is proof. A venue booker is running a room, a staff, and a bar on a Friday night, and every slot they give away is a bet. The acts that get booked are the ones that make that bet feel small.</p>
+<p>That changes what you send, what you say, and how you play the first night you are given. Booking is not a mystery vote on your music. It is a business decision made by a busy person, and it can be made easy.</p>
+<h2>What does a venue booker actually look for?</h2>
+<p>Three things, in this order. First, can this act play live? Not a polished studio video, but a real room recording that shows the set holding together in front of people. Second, can this act bring people in this town? A modest number the booker believes beats a large number they do not. Third, will this act be easy to work with? One contact, clear terms, a set that starts on time and ends on time.</p>
+<p>Notice what is not on that list: total followers. A national follower count tells a local booker almost nothing, the same way it tells a local business almost nothing. What matters is the audience that can actually show up on that street, on that night. It is the live version of the point we made about recorded music in <a href="/magazine/how-does-a-song-break-now/">how a song breaks now</a>: attention only counts where it can act.</p>
+[[pull]]
+<h2>What should a booking pitch include?</h2>
+<p>Keep it short enough to read on a phone. Name the act and the town. Name the date or the range you are asking for, and the slot you want: opening, support, or headline. Link one live video, not a folder of files. State your realistic draw in that town in plain words, and say what you will do to promote the show: your list, your pages, your local posts.</p>
+<p>Then make replying effortless. One name, one email, one phone number, and a fast answer when the booker writes back. Bookers fill calendars under time pressure. The act that answers in an hour with a clear yes often gets the slot over a better act that answers in a week.</p>
+<h2>How do bookers find new acts?</h2>
+<p>Mostly through other acts and other rooms. A band that drew well in a similar venue nearby is the easiest yes a booker has. Promoters, support bills, and local openers all feed the same circuit: play a smaller room well, get recommended to a bigger one. That is why the first shows matter out of proportion to their size. They are not just gigs. They are references.</p>
+<p>This is also where being easy compounds. Sound engineers, door staff, and other bands all talk. An act that arrives early, keeps its set to time, and treats the room well gets named when a slot opens. An act that runs long and argues gets named too, for the opposite reason. For independent artists building this from zero, we covered the wider groundwork in <a href="/magazine/how-do-independent-artists-get-heard-without-a-label/">how independent artists get heard without a label</a>.</p>
+<h2>How do you turn an opening slot into a headline night?</h2>
+<p>Play the opening slot like it is the job, because it is. Promote it as hard as the headliner promotes theirs, bring the people you promised, and finish clean and on time. After the show, send one short thank-you with the honest count of who came because of you. That number, written down, is the whole case for the next booking.</p>
+<p>Then ask for the next step while the night is still fresh: a support slot on a bigger bill, a weeknight headline, a return date in a few months. Each room you play well makes the next room easier to book, because the pitch stops being a promise and becomes a record.</p>
+<p>At Extra Medium we work on both sides of this: the music and media side is part of <a href="/services/">our services</a>, and the rule is the same one we use in marketing. Make the decision easy, prove it locally, and do exactly what you said you would do. Songs get you heard. Reliability gets you booked again.</p>
+"""),
 ]
 
 
