@@ -2368,6 +2368,43 @@ dict(slug="how-do-musicians-get-booked-to-play-live-shows", cat="Music & Media",
 <p>Then ask for the next step while the night is still fresh: a support slot on a bigger bill, a weeknight headline, a return date in a few months. Each room you play well makes the next room easier to book, because the pitch stops being a promise and becomes a record.</p>
 <p>At Extra Medium we work on both sides of this: the music and media side is part of <a href="/services/">our services</a>, and the rule is the same one we use in marketing. Make the decision easy, prove it locally, and do exactly what you said you would do. Songs get you heard. Reliability gets you booked again.</p>
 """),
+dict(slug="how-do-you-market-a-new-business-from-scratch", cat="Marketing", cover=False,
+     title="How Do You Market a New Business From Scratch?",
+     dek="A new business does not need to be everywhere. It needs one clear offer, a page and a listing a stranger can trust, and a steady way for early customers to bring the next ones.",
+     date="December 28, 2026", iso="2026-12-28", mins=6,
+     hero=("layers", "collage-home"),
+     pull="A new business does not need to be everywhere. It needs to be clear in the few places its first customers actually look.",
+     answer="Start with one clear offer for one clear customer, a simple page that says what you do and how to start, and a map listing that matches it. Then tell the people closest to the work, ask early customers for reviews and referrals, and spend paid money only after the free basics work.",
+     takeaways=[
+       "Start with one offer for one customer. A clear first offer beats a long list of everything you could do.",
+       "Fix the free basics before buying ads: a clear page, a matching map listing, and one easy way to start.",
+       "Early customers are the channel. Ask for reviews and referrals while the first good experience is fresh."],
+     faq=[
+       ("How do you market a new business from scratch?",
+        "Start with one clear offer for one clear customer. Put up a simple page that says what you do, who it is for, and how to start, claim your map listing so it matches that page, then tell people directly and ask early customers for reviews and referrals."),
+       ("What should a new business do first, before advertising?",
+        "Make the free basics work: a homepage that answers the first questions, an accurate map profile, and a way for customers to contact or book you without hunting. Paid ads send people to those basics, so the basics have to hold first."),
+       ("How much should a new business spend on marketing at the start?",
+        "Spend time before money. Cover the free listings and pages first, then test one paid channel with a small amount you can sustain, judged by inquiries and sales. Raise the spend only when you can see what a new customer costs.")],
+     keys=["marketing a new business", "new business marketing", "small business launch", "first customers", "local marketing", "Google Business Profile", "referrals", "Extra Medium"],
+     body="""
+<p>Opening a business and marketing one are different jobs, and the second one usually starts with no audience, no reviews, and no record anyone can check. That is not a reason to wait. It is a reason to start in the right order. A new business does not need a campaign. It needs to become easy to understand, easy to find, and easy to trust, in that order.</p>
+<p>The mistake most new owners make is starting at the loud end: an ad, a logo reveal, a run of posts to people who do not know the business yet. Volume cannot fix a message a stranger cannot repeat. If a first customer cannot say, in one sentence, what you do and who it is for, more reach only spreads the confusion faster.</p>
+<h2>What is the first marketing job for a new business?</h2>
+<p>Write the offer in one plain sentence: what you do, for whom, and where. Not a slogan and not a list of everything you might do one day. One offer, aimed at one kind of customer, stated in the words that customer would use to search for it. Every page, post, and conversation after that is just that sentence, repeated clearly until the market can say it back to you.</p>
+<p>Then give that sentence a home. A simple page that says what you do, who it is for, what it costs or how pricing works, and how to start. We laid out the full checklist in <a href="/magazine/what-should-be-on-a-small-business-homepage/">what should be on a small business homepage</a>: the first screen carries the offer and the next step, and the proof and the detail sit below it. A new business has less proof to show, which makes clarity matter more, not less.</p>
+[[pull]]
+<h2>Where should a new business show up first?</h2>
+<p>Start where customers already look when they are ready to act. Claim and complete your map listing, with the same name, hours, services, and phone number your page carries, so a search, a map result, and your own site all tell one story. Then pick one social channel, the one your first customers actually use, and post the real work there: the space, the process, the first jobs, the people doing them.</p>
+<p>Resist the full spread. Five thin profiles read as a business that started everything and finished nothing. One channel kept current, with real work on it, reads as a business that is open and busy. You can add the second channel when the first one runs without effort. The wider point is the one we make in our <a href="/services/">services work</a>: channels are chosen on purpose, in an order, not collected.</p>
+<h2>How do you get the first customers?</h2>
+<p>Directly. Tell the people closest to the work first: past colleagues, neighbors, suppliers, the customers of the businesses next door, the community groups you already belong to. A personal note that says what opened, who it is for, and how to start will outperform a boosted post to strangers, because it arrives with trust already attached. Ask those first customers for one specific thing while the experience is fresh: a review, an introduction, or a photo you may share.</p>
+<p>Reviews matter out of proportion for a new business, because they are the proof you do not have yet. A handful of honest reviews in customers&rsquo; own words does more for a stranger deciding between you and an established competitor than any claim you can write about yourself. Start the list at the same time: an email signup at the counter and on your page, so the people who found you once can hear from you again. Our guide to <a href="/magazine/how-do-you-build-an-email-list-for-a-local-business/">how to build an email list for a local business</a> covers that from the first address onward: ask at the happiest moment, give one clear reason to join, and never buy names.</p>
+<h2>When should a new business start paying for ads?</h2>
+<p>After the free basics hold. An ad sends a stranger to your page and your listing. If those are thin, inconsistent, or hard to act on, the ad buys visits that leak. When the offer is clear, the page answers the first questions, and early customers are saying good things in public, one paid channel becomes a fair test: one offer, a small spend you can sustain for weeks, judged by inquiries and sales rather than views.</p>
+<p>That patience is not caution for its own sake. Paid reach on top of a clear offer compounds, because every new customer can leave a review, join the list, and send a referral. Paid reach on top of confusion just bills you for the lesson. Most new businesses are better served by a month of basics done properly than by a month of ads pointed at a business that is not ready to be found.</p>
+<p>So, how do you market a new business from scratch? One clear offer, a page and a listing that agree, one channel kept honestly current, and early customers asked, at the right moment, to help the next ones find you. Do those in order and the business stops being new in the only way that matters: strangers can understand it, find it, and check it. Everything after that is scale.</p>
+"""),
 ]
 
 
