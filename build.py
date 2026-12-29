@@ -2441,6 +2441,43 @@ dict(slug="how-do-you-market-a-new-business-from-scratch", cat="Marketing", cove
 <p>That patience is not caution for its own sake. Paid reach on top of a clear offer compounds, because every new customer can leave a review, join the list, and send a referral. Paid reach on top of confusion just bills you for the lesson. Most new businesses are better served by a month of basics done properly than by a month of ads pointed at a business that is not ready to be found.</p>
 <p>So, how do you market a new business from scratch? One clear offer, a page and a listing that agree, one channel kept honestly current, and early customers asked, at the right moment, to help the next ones find you. Do those in order and the business stops being new in the only way that matters: strangers can understand it, find it, and check it. Everything after that is scale.</p>
 """),
+dict(slug="how-do-musicians-make-money-from-live-streaming", cat="Music & Media", cover=False,
+     title="How Do Musicians Make Money From Live Streaming?",
+     dek="Live streaming pays a musician the way a street corner does, only wider: tips while they play, paid requests, and bookings that start with being seen. The stream is the room. The money is in what the room can do.",
+     date="December 29, 2026", iso="2026-12-29", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="A live stream is not a smaller concert. It is a room that never closes, where a tip, a request, and a booking can all happen inside the same song.",
+     answer="Musicians make money from live streaming in three main ways: tips from viewers while they play, paid song requests, and bookings for private or in-person shows that start with a stream. The stream itself is rarely the paycheck. It is the room where the paycheck starts.",
+     takeaways=[
+       "Tips, paid requests, and bookings are the three ways a live stream pays. Views alone pay almost nothing.",
+       "A request menu turns watching into buying: name the songs, name the price, and let the room ask.",
+       "The biggest money is usually the booking after the stream, so every stream should end with one clear way to book."],
+     faq=[
+       ("How do musicians make money from live streaming?",
+        "Mainly three ways: tips from viewers during the set, paid song requests, and bookings for private, virtual, or in-person shows from people who found them on a stream. The stream works like an open guitar case with a much bigger street in front of it."),
+       ("Do musicians get paid just for streaming views?",
+        "Views by themselves pay very little for most musicians. A stream earns when viewers can act while they watch: tip, request a song for a set price, or book the performer. Set those up before the stream starts, not after it ends."),
+       ("What is a paid song request?",
+        "A viewer pays a set amount to hear a specific song, often with a dedication. It is the oldest transaction in live music, the request slipped to the band, moved online. A short public menu of songs and prices makes it easy to say yes.")],
+     keys=["live streaming for musicians", "music live streaming income", "paid song requests", "musician tips", "Brimmer", "live music bookings", "Extra Medium Labs"],
+     body="""
+<p>A street musician has always understood live streaming. Play in public, keep the case open, take requests, and let a good set turn passersby into people who stop, pay, and remember your name. A live stream is that corner with a bigger street in front of it. The playing is free to watch. The money moves through three doors, and none of them is the view count.</p>
+<p>That distinction matters, because musicians are often told the stream itself is the product: go live, gather views, and wait for the platform to pay. For most working musicians that wait is long and the amount is small. The musicians who earn from streaming treat the stream as a room, a place where a listener can do something while the song is still playing.</p>
+<h2>How do tips work when a musician plays live online?</h2>
+<p>The same way they work on a sidewalk, only faster. Someone hears a song they love, in the moment they love it, and a tip is how they say so with money. The feeling has a short life. If tipping takes a search, a signup, and four screens, the moment passes and the tip stays in the viewer&rsquo;s pocket. One visible button, available during the set, is the whole design.</p>
+<p>Tips are also information. A room that tips for the slow original and goes quiet for the covers is telling the musician what the set list should be next week. Street performers have read crowds this way for centuries. A stream just writes the reading down.</p>
+[[pull]]
+<h2>What is a paid song request, and why does it pay better than views?</h2>
+<p>A request is the oldest paid transaction in live music: a listener names a song, sometimes with a dedication attached, and pays to hear it next. Online, it works when the menu is public and short. List the songs you play well, set one clear price, and let the room choose. A request pays better than a view because it is personal. The viewer is not paying for content in general. They are paying for their song, for their person, right now.</p>
+<p>It is also the model we built into <a href="https://brimmer.app">Brimmer</a>, the live music platform from Extra Medium Labs. On Brimmer, musicians play live from the street or from home, listed by city, and the crowd can tip, pay for a song request, or book the performer, in person or on a screen. Performers keep 80% of what comes in. The shape is deliberate: the three ways a live room has always paid, put in one place. You can see how it sits alongside our other products on the <a href="/labs/">Extra Medium Labs page</a>.</p>
+<h2>Why is the booking worth more than the stream?</h2>
+<p>Because a booking is a full fee, not a handful of coins. A stream is where a restaurant owner hears the act that could fill a Friday, where a couple finds the singer for a wedding, where an office manager books a holiday party. None of those people were shopping for a stream. They were passing the corner, and the playing stopped them.</p>
+<p>That is why every stream should end the way a good set on a real corner ends: with the name said clearly and one easy next step. Say who you are, where you play, and how to book you, while the last song is still in the room&rsquo;s ears. We made the same point about in-person shows in <a href="/magazine/how-do-musicians-get-booked-to-play-live-shows/">how musicians get booked to play live shows</a>: the act that gets hired is the one that makes the decision easy. A stream is a standing audition for exactly that decision, running in public, for free.</p>
+<h2>What should a musician set up before going live?</h2>
+<p>Three things, all before the first song. A tip route that works in one tap during the set. A short request menu with prices, posted where viewers can see it without asking. And a booking path, one link or one sentence, that a viewer can act on the same night. Then play on a schedule the room can learn. A corner works because the musician is there at the same time each week, and a stream is no different: regular times turn occasional viewers into regulars, and regulars are the people who tip, request, and book.</p>
+<p>So, how do musicians make money from live streaming? Not from being watched. From being easy to pay in the moment, easy to request a song from, and easy to book when the set is over. Set up those three doors and the stream stops being a hope and becomes what a good corner has always been: a small business with music coming out of it.</p>
+"""),
+
 ]
 
 
