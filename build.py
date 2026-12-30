@@ -2477,6 +2477,49 @@ dict(slug="how-do-musicians-make-money-from-live-streaming", cat="Music & Media"
 <p>Three things, all before the first song. A tip route that works in one tap during the set. A short request menu with prices, posted where viewers can see it without asking. And a booking path, one link or one sentence, that a viewer can act on the same night. Then play on a schedule the room can learn. A corner works because the musician is there at the same time each week, and a stream is no different: regular times turn occasional viewers into regulars, and regulars are the people who tip, request, and book.</p>
 <p>So, how do musicians make money from live streaming? Not from being watched. From being easy to pay in the moment, easy to request a song from, and easy to book when the set is over. Set up those three doors and the stream stops being a hope and becomes what a good corner has always been: a small business with music coming out of it.</p>
 """),
+dict(slug="the-future-of-marketing-2027", cat="Marketing", cover=False,
+     title="The Future of Marketing, Part 1: 2027",
+     dek="Part 1 of a short series on where marketing is actually going: 2027, the year the follower count died — when brands stop asking how many followers and start asking how many of them can walk in.",
+     date="December 29, 2026", iso="2026-12-29", mins=4,
+     hero=("layers", "collage-home"),
+     pull="When content is free to make and free to copy, the only thing left that can&rsquo;t be faked is a real person, with a real audience, in a real place, saying &ldquo;I go here.&rdquo;",
+     answer="In 2027, marketing's center of gravity moves from big rented audiences to real local ones. Brands stop asking how many followers a creator has and start asking how many of them can walk in, because AI makes content infinite and cheap, while proof that a real human in a real place likes the thing becomes the premium asset.",
+     takeaways=[
+       "The question changes in 2027: not how many followers, but how many of them can walk in.",
+       "AI makes content infinite and therefore cheap. Proof that a real human in a real place likes the thing becomes the premium asset.",
+       "Local businesses start treating their regulars as the media: booked, briefed, and paid, because a trusted local audience is the one thing that can't be faked."],
+     faq=[
+       ("What will marketing look like in 2027?",
+        "The center of gravity moves from big rented audiences to real local ones. Brands stop leading with follower counts and impressions and start asking how many people can actually walk in, and budgets slide from a handful of big names to hundreds of local voices."),
+       ("Does AI make marketing content worthless?",
+        "It makes content infinite, and infinite supply makes any single piece cheap. Polish becomes free, so it stops signaling quality. What keeps its value is proof that a real person, in a real place, with a real audience, actually likes the thing."),
+       ("Are big influencer posts going away?",
+        "Not with a press release. Quietly, in spreadsheets, as marketing managers compare what a huge influencer post actually sold against what it cost. A million followers means little to a local business if almost none of them can visit.")],
+     keys=["future of marketing", "marketing in 2027", "local marketing", "creator economy", "influencer marketing", "local creators", "AI marketing", "Extra Medium"],
+     body="""
+<p>I&rsquo;m going to write a short series on where marketing is actually going. Not the conference version. The version you can already see happening if you run a business and watch where the money quietly moves.</p>
+<p>This is Part 1. The year right in front of us. 2027.</p>
+<p>Here&rsquo;s my big prediction, and I&rsquo;ll put it up top so you can hold me to it: 2027 is the year brands stop asking &ldquo;how many followers?&rdquo; and start asking &ldquo;how many of them can walk in?&rdquo;</p>
+<h2>The million-follower post gets cancelled.</h2>
+<p>Not with a press release. Quietly, in a spreadsheet. Some marketing manager will look at what a huge influencer post actually sold, compare it to what it cost, and have a very long stare out the window. A million followers sounds like a lot of people until you ask how many of them live anywhere near the store, want the thing, or were awake when it posted.</p>
+<p>Big reach was always a rented crowd. In 2027 the rent comes due.</p>
+<h2>AI makes content worthless. Real becomes the luxury brand.</h2>
+<p>Every business on earth is about to have infinite content. Infinite ads, infinite videos, infinite smiling people holding infinite products. And the second everyone has it, it&rsquo;s worth nothing. It&rsquo;s wallpaper.</p>
+<p>So the premium flips. The most valuable marketing asset of 2027 is proof that a real human, in a real place, actually likes the thing. A shaky phone video from an actual regular will outsell a polished production, because polish is now free and trust is not. The worse the lighting, the more they believe it. Agencies are going to have meetings about this and nobody will enjoy them.</p>
+<h2>Every local business gets a roster.</h2>
+<p>Here&rsquo;s the part nobody&rsquo;s priced in yet. The best marketing department a local business has is already sitting in its chairs. The regulars. The people in the neighborhood with a few thousand followers who actually show up.</p>
+<p>In 2027, smart businesses stop treating those people as customers who might post, and start treating them as what they are: the media. Booked, briefed, paid, like professionals. Because they are. Your agency&rsquo;s biggest competition next year is a woman named Denise who lives three streets from your restaurant and really likes your tacos.</p>
+[[pull]]
+<h2>Content becomes a commodity. Audience becomes the asset.</h2>
+<p>There are already companies selling brands product videos made by people with no followers at all. The brand pays for the content, not the audience. That&rsquo;s a real business and it will make money, the same way stock photography made money.</p>
+<p>But stock photography is not marketing&rsquo;s future. It&rsquo;s the floor. When content is free to make and free to copy, the only thing left that can&rsquo;t be faked is a real person, with a real audience, in a real place, saying &ldquo;I go here.&rdquo; That sentence is the most valuable sentence in marketing, and in 2027 businesses finally start paying for it properly instead of hoping it happens.</p>
+<h2>So what does 2027 actually look like?</h2>
+<p>Budgets slide down and out. Down from a handful of big names to hundreds of local ones. Out from platforms renting you strangers to people who can drive to the location. The report at the end of the month stops leading with impressions and starts leading with the only question that ever mattered: did anybody come in?</p>
+<p>I run a company built entirely on this bet, so discount everything I just said by exactly that much. But watch the spreadsheets in 2027. The money is already moving.</p>
+<p>Part 2 is 2028, where this stops being a local story and gets strange.</p>
+<p>This series runs on <a href="https://bigfatfigtree.substack.com/">Jeff&rsquo;s Substack</a> &mdash; subscribe there if you want to watch it happen. Or don&rsquo;t. Denise is available either way.</p>
+<p>&mdash; Jeff Rimmer, Founder of Extra Medium / Magpie</p>
+"""),
 
 ]
 
