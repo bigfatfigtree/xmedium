@@ -2521,6 +2521,46 @@ dict(slug="the-future-of-marketing-2027", cat="Marketing", cover=False,
 <p>&mdash; Jeff Rimmer, Founder of Extra Medium / Magpie</p>
 """),
 
+dict(slug="should-a-small-business-be-on-every-social-media-platform", cat="Marketing", cover=False,
+     title="Should a Small Business Be on Every Social Media Platform?",
+     dek="No. One or two platforms your customers actually use, kept up on a schedule you can hold, will beat an account on every platform that goes quiet by February.",
+     date="December 30, 2026", iso="2026-12-30", mins=6,
+     hero=("layers", "collage-work"),
+     pull="An account you cannot keep up is not a presence. It is a closed sign with your name on it.",
+     answer="No. A small business does better on one or two social platforms its customers actually use, posted on a schedule it can keep, than on every platform with accounts that go quiet. Pick by customer, not by trend, do those well, and add another only when the first ones bring inquiries.",
+     takeaways=[
+       "Be where your customers already are, not where a trend says you should be.",
+       "A quiet account hurts more than no account. It tells a checking customer the business may have stopped.",
+       "Add a platform only when the ones you have are steady and bringing inquiries you can count."],
+     faq=[
+       ("How many social media platforms should a small business use?",
+        "One or two, done well, is enough for most small businesses. Pick the platforms your customers already use to find, check, and talk to businesses like yours, and keep those current before you claim a name anywhere else."),
+       ("Is it bad to have a social media account you never post on?",
+        "Yes, if customers can find it. A profile that has not posted in a year, with old hours or an old offer, reads like a business that closed. Either keep an account current, point it clearly to where you are active, or close it."),
+       ("Should a small business join a new platform when it gets popular?",
+        "Not on the first wave of noise. Watch whether your own customers are actually there and using it to choose businesses. If they are, claim the account, learn the format with a small steady test, and judge it by inquiries, not attention.")],
+     keys=["social media platforms for small business", "how many social media platforms", "small business social media", "social media strategy", "local business marketing", "choosing social media channels", "Extra Medium"],
+     body="""
+<p>Every few months a platform gets loud. A new app, a new format, a week of posts saying every business has to be there now. So a small business does what feels safe: it claims its name everywhere. Six profiles, six passwords, six places to post. By the second month, four of them are quiet, one has last season&rsquo;s hours on it, and the owner feels behind on all of them at once.</p>
+<p>The question is not whether social media matters. For a local business it does, because customers check it the way they once checked a shop window. The question is how many windows one small team can honestly keep. The answer, for most, is one or two.</p>
+<h2>Where are your customers actually looking?</h2>
+<p>Start with the customer, not the platform list. Ask where people who buy from you actually spend time, and, more to the point, where they go when they are choosing. A customer might watch short video for an hour a night and still search a map listing when she needs a plumber. Those are different jobs. The platform that entertains your customer is not always the platform that sends her to you.</p>
+<p>Use what you already know. Which posts brought messages, calls, or people walking in saying they saw you there? Which platform&rsquo;s messages do you actually answer the same day? If one channel has quietly brought you work all year, that is evidence. A trend report about strangers is not. We set out the steady rhythm that makes one channel work in <a href=\"/magazine/how-often-should-a-small-business-post-on-social-media/\">how often a small business should post on social media</a>: a pace you can hold beats a burst you cannot.</p>
+[[pull]]
+<h2>What happens when a business spreads itself too thin?</h2>
+<p>The cost is not just time, though the time is real. Every platform wants its own format, its own size, its own habits. A post built for one place looks borrowed in another, and making six versions of the same idea turns one useful hour into an afternoon.</p>
+<p>The quieter cost is what a neglected profile says. Customers who find an account that has not posted in a year do not think the business is busy. They wonder if it is still open. An old offer, old hours, or a comment nobody answered sits there working against you while you sleep. No account at all is a neutral fact. A stale account is a small, steady argument for calling someone else.</p>
+<h2>How do you pick the first platform to do well?</h2>
+<p>Pick the one where three things line up: your customers are there, the format fits what you sell, and someone on your team can keep it up without dread. Work you can show in photos and short clips suits a visual platform. Work people research carefully before buying may earn more from search and reviews than from any feed. The right first platform is the one you will still be posting on in six months.</p>
+<p>Then do that one properly. A complete profile with current hours, a clear statement of what you do and where, and one obvious next step. Posts that show real work and real people, on the schedule you chose. Replies answered. That is the whole job, and it is why <a href=\"/magazine/how-does-a-local-business-get-customers-from-instagram/\">a local business gets customers from Instagram</a> when the profile makes visiting or booking take under a minute: the platform did not do it, the follow-through did.</p>
+<h2>When should you add another platform?</h2>
+<p>When the first ones are steady and you can point to what they brought you. Steady means the profile is current, the posting rhythm holds in a busy week, and messages get answered. Brought you means inquiries, bookings, or sales you can name, not a view count you hope means something.</p>
+<p>Add one at a time, and give it a clear job the others do not already do. A second platform should reach a different customer or serve a different moment, not repeat the same posts to the same people in a second place. Copying everything everywhere is how a business ends up busy on paper and quiet where it counts.</p>
+<h2>What should you do with the accounts you already claimed?</h2>
+<p>Audit them once, honestly. Keep the ones you will maintain. For the rest, you have two clean choices: point the profile clearly to where you are active, with current hours and a working link, or close it. What you cannot leave is the middle state, a live profile telling an old story.</p>
+<p>Claiming your name on a new platform just to hold it is fine, as long as the profile does not promise a presence that is not there. A line saying where to actually find you turns a placeholder into a signpost.</p>
+<p>One or two platforms, chosen by your customers and kept with care, is not a small social media strategy. It is the size most good local marketing actually is. If you want help choosing which channels earn a place and which to let go, that is the kind of plain call we make in <a href=\"/services/\">our services</a> at Extra Medium: fewer channels, each with a job, judged by the customers they bring.</p>
+"""),
 ]
 
 
