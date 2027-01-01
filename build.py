@@ -2561,6 +2561,48 @@ dict(slug="should-a-small-business-be-on-every-social-media-platform", cat="Mark
 <p>Claiming your name on a new platform just to hold it is fine, as long as the profile does not promise a presence that is not there. A line saying where to actually find you turns a placeholder into a signpost.</p>
 <p>One or two platforms, chosen by your customers and kept with care, is not a small social media strategy. It is the size most good local marketing actually is. If you want help choosing which channels earn a place and which to let go, that is the kind of plain call we make in <a href=\"/services/\">our services</a> at Extra Medium: fewer channels, each with a job, judged by the customers they bring.</p>
 """),
+
+dict(slug="how-can-musicians-play-live-shows-from-home", cat="Music", cover=False,
+     title="How Can Musicians Play Live Shows From Home?",
+     dek="A live show no longer needs a stage, a room full of chairs, or a drive across town. It needs a real set, a phone, decent sound, and one page where fans can watch, tip, request a song, and book the next one.",
+     date="January 1, 2027", iso="2027-01-01", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="The set is real and live. Only the room has changed.",
+     answer="A musician can play live shows from home by performing live online on a phone, in a room set up for sound and light, with a page where fans can watch, tip, request songs, and book the next show. The set is real and live. Only the room has changed.",
+     takeaways=[
+       "A home live show is a real set played live, not a recording posted later.",
+       "Fans need one place to watch, tip, request a song, and book the next show.",
+       "Playing from home sits beside busking and venue shows, it does not replace them."],
+     faq=[
+       ("Do musicians need special equipment to play live from home?",
+        "No. Start with a phone, a quiet room, light on your face, and sound a listener can hear clearly. Better gear helps later, but a clear, steady set on a phone beats a polished recording, because the point is that it is live."),
+       ("How do fans pay a musician during a home live show?",
+        "Through the show page itself: tips while the set plays, paid song requests, and bookings for a private or in-person show afterwards. One page for all of it keeps a fan from hunting for a link mid-song."),
+       ("Does playing live from home replace playing in person?",
+        "No. It sits beside it. A musician can go live from home, busk in person, and take bookings online or in person, and each one feeds the others. A fan who finds a stream can book the real room next.")],
+     keys=["live music from home", "musicians playing live online", "live shows from home", "Openhat", "live music streaming", "busking online", "song requests", "Extra Medium Labs"],
+     body="""
+<p>Live music used to need a street corner. Or a bar, a booked night, a drive across town, and a room that may or may not fill. That route still works, and for a lot of musicians it is still the best night they can have. But it is no longer the only way to play a real show.</p>
+<p>A phone changed the room. A musician can now stand in a bedroom, a kitchen, or a corner of a living room, play a full set live, and have people watch it as it happens, from wherever they are. Not a recording. Not a clip posted later. A show, with a start time, an audience, and the small risk that makes live music live.</p>
+<p>That is the idea behind <a href="https://openhat.app">Openhat</a>, a platform we built in <a href="/labs/">Extra Medium Labs</a>: musicians play live from home or busk anywhere, fans watch, tip, pay for song requests, and book the musician online or in person. Anyone can play from home. It is not confined to a list of cities, and it was never meant to be.</p>
+<h2>What does a live show from home actually look like?</h2>
+<p>It looks simpler than people expect. The musician sets up where the sound is best in the house, puts light on their face, frames the shot so the instrument is in it, and plays. A set list on the wall. A glass of water within reach. The same preparation as any small gig, minus the loading and the parking.</p>
+<p>The audience arrives on phones of their own. They can hear the set, see the player, and react while the songs are happening. That last part matters. A live show is a two-way thing. A recording asks nothing of anyone. A live set asks the room, even a room made of screens, to be there at the same time, and people can feel the difference.</p>
+[[pull]]
+<h2>How do fans support a musician during the set?</h2>
+<p>The same ways they always have, moved onto one page. A fan can tip while the music plays. A fan can pay to request a song, the way you would drop money in a case and call out a title. And a fan who likes what they hear can book the musician for a private show or an in-person one, online or face to face.</p>
+<p>Keeping those three things on the show page is the whole point. The moment a fan has to leave the set to find a payment link, a booking form, or a separate page, the moment passes. We wrote about the money side of this in <a href="/magazine/how-do-musicians-make-money-from-live-streaming/">how musicians make money from live streaming</a>: the stream itself is rarely the paycheck. It is the room where the paycheck starts. Tips, requests, and bookings are what a room is for.</p>
+<h2>What about Book a Song?</h2>
+<p>One of the four ways to take part is built for people who are not in the room at all. A fan can book a song in advance, the way you would order a cameo: pick the musician, name the song, say who it is for, and get a performance made for that person. It turns a set list into a gift, and it gives a musician work on days when no live show is booked.</p>
+<p>It also solves a plain problem. Not every fan can be awake, free, and online at the hour a musician plays. A booked song lets them ask anyway, and lets the musician answer on a schedule that fits a real life.</p>
+<h2>Does playing from home replace busking or venue shows?</h2>
+<p>No, and it should not try to. Busking puts music in a street where strangers did not expect it, and that surprise is part of its value. A venue show puts a crowd in one room, loud together. A home show does a different job: it lets a musician play for people who are nowhere near that street or that room, on a Tuesday, without waiting for a booker to say yes.</p>
+<p>The musicians this suits best treat the formats as one practice. Play live at home to stay in front of fans between gigs. Busk where the foot traffic is. Take the booking that starts in a chat window and ends in a real room. Each format sends people to the others, and none of them asks permission from a gatekeeper first.</p>
+<h2>How should a musician start?</h2>
+<p>Start with one honest set. Pick songs you can play well tired, set a time, tell the people who already follow you, and play it live even if the room is small at first. Keep the page simple: who you are, where you play, when you are live next, and one clear way to tip, request, and book.</p>
+<p>Then play again the next week at the same time. A regular hour is how a scattered audience becomes a room. Live music has always run on regulars. The only thing that changed is that the regulars no longer have to live on your street.</p>
+<p>Openhat is live now at <a href="https://openhat.app">openhat.app</a>. If you play, you can sign up there and go live from home or anywhere you busk. If you listen, that is where the shows are. The corner is still there for anyone who wants it. It just has company now.</p>
+"""),
 ]
 
 
