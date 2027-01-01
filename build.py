@@ -217,10 +217,10 @@ home = """
 <p class="note rv" style="color:rgba(245,241,234,.65);margin-top:22px">Why lead with our own product? Because a studio that launches its own thing &mdash; brand, platform, pricing, go-to-market, operations &mdash; gives different advice than one that only sells launches. <a href="/labs/" style="color:#fff">More from Labs &rarr;</a></p>
 </div></section>
 <section><div class="wrap">
-<div class="sec-head rv"><h2>New from <span class="it">Labs</span></h2><span class="mono">Find Your Twin</span></div>
-<p class="def rv" style="max-width:56ch">Spotify told a million people their audio twin exists. We built the way to actually find them.</p>
-<p class="rv" style="color:rgba(23,19,14,.72);max-width:60ch;margin-top:14px">Find Your Twin reads your two Wrapped screenshots with AI, builds your taste fingerprint, and searches everyone who joined for the person your twin card describes. Matching runs in batches as the pool grows, and email alerts switch on as the search opens. Handles stay private until you both say yes.</p>
-<div class="cta-row rv" style="margin-top:26px"><a class="btn p" href="/findtwin/">Find your twin</a><a class="btn" href="/findtwin/how-it-works/">How it works</a></div>
+<div class="sec-head rv"><h2>New from <span class="it">Labs</span></h2><span class="mono">Openhat</span></div>
+<p class="def rv" style="max-width:56ch">Live music used to need a street corner. Now it just needs a phone. We built the platform it plays on.</p>
+<p class="rv" style="color:rgba(23,19,14,.72);max-width:60ch;margin-top:14px">Openhat is our live music platform. Musicians play live from home or out busking, anywhere in the world, and fans can watch, tip, pay for song requests and book them, online or in person. There is no list of cities to wait for. If you can play, you can play.</p>
+<div class="cta-row rv" style="margin-top:26px"><a class="btn p" href="https://openhat.app">Visit openhat.app</a><a class="btn" href="https://openhat.app/how-it-works">How it works</a></div>
 </div></section>
 <section><div class="wrap">
 <div class="sec-head rv"><h2>The <span class="it">founder</span></h2><span class="mono">About</span></div>
