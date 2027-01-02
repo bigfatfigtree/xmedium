@@ -2603,6 +2603,44 @@ dict(slug="how-can-musicians-play-live-shows-from-home", cat="Music", cover=Fals
 <p>Then play again the next week at the same time. A regular hour is how a scattered audience becomes a room. Live music has always run on regulars. The only thing that changed is that the regulars no longer have to live on your street.</p>
 <p>Openhat is live now at <a href="https://openhat.app">openhat.app</a>. If you play, you can sign up there and go live from home or anywhere you busk. If you listen, that is where the shows are. The corner is still there for anyone who wants it. It just has company now.</p>
 """),
+dict(slug="how-do-local-businesses-find-creators-in-their-own-city", cat="Marketing", cover=False,
+     title="How Do Local Businesses Find Creators in Their Own City?",
+     dek="A creator with a big following somewhere else cannot fill your shop, your restaurant, or your Saturday. The creators who can are already posting from your city, to people who live there. Finding them used to mean weeks of scrolling. It does not anymore.",
+     date="January 2, 2027", iso="2027-01-02", mins=6,
+     hero=("layers", "collage-labs"),
+     pull="The right creator for a local business is not the biggest one you can find. It is the one whose audience can actually walk in.",
+     answer="A local business finds creators in its own city by using a platform built for local reach, not follower count. On Magpie, a business searches by city, compares creators by how much of their audience is actually local, then chooses, books, and pays in one place.",
+     takeaways=[
+       "Follower count says where a creator is popular. Local reach says whether their audience can walk into your business.",
+       "Search by city first, then compare creators by the local share of their audience, not by their biggest number.",
+       "One place to choose, book, and pay beats weeks of messages, rate cards, and chasing invoices."],
+     faq=[
+       ("Why does local reach matter more than follower count?",
+        "A local business sells to people nearby. A creator can have a large following spread across the country and still reach almost nobody in your city. Local reach measures the part of the audience that can actually visit, book, and buy."),
+       ("How is finding creators on Magpie different from searching social media myself?",
+        "Searching yourself means scrolling profiles, guessing where an audience lives, and handling every message, rate, and payment by hand. Magpie ranks creators by local reach in your city, so the comparison starts with the number that matters, and booking and payment stay in one place."),
+       ("Do creators set their own rates on Magpie?",
+        "Yes. Creators set their own rate and keep 97 percent of it. The business sees the rate before it books, so there is no long negotiation before the work can start.")],
+     keys=["local creators", "find creators in your city", "local reach", "creator marketing for local businesses", "Magpie", "magpielocal.com", "influencer marketing for local businesses", "Extra Medium Labs"],
+     body="""
+<p>Every local business owner has had the same thought. A creator posts about a place across town, the place fills up, and the owner wonders: how do I find someone like that for us? Then the search starts, and it usually dies in the same place. Hours of scrolling, a list of names with big follower counts, and no clear answer to the only question that matters: how many of those followers actually live here?</p>
+<p>That question is the whole problem. A creator&rsquo;s audience can be anywhere. A restaurant, a salon, a gym, or a shop can only sell to people within driving distance. When the two do not overlap, the post is entertainment for strangers and a bill for the business.</p>
+<p>That is why we built <a href="https://magpielocal.com">Magpie</a> in <a href="/labs/">Extra Medium Labs</a>. Magpie is a platform where a local business searches for creators by city and compares them by local reach: how much of a creator&rsquo;s audience is actually in that city. The business chooses the creator, books the work, and pays in one place, instead of running the whole thing out of a message thread.</p>
+<h2>Why does follower count point a local business in the wrong direction?</h2>
+<p>Follower count is a national number. It tells you a creator is known somewhere. It does not tell you where. A creator with a huge following built in another state, or spread thin across the whole country, can post about your business and reach almost nobody who could walk through your door this week.</p>
+<p>Local creators are usually the opposite case. Their following may be smaller, but it is concentrated: people who live in the same city, eat in the same places, and trust a recommendation because the person making it shops where they shop. We made this case in <a href="/magazine/why-local-reach-matters-more-than-follower-count/">why local reach matters more than follower count</a>: for a local business, a smaller audience in the right place beats a larger one in the wrong place, every time.</p>
+[[pull]]
+<h2>What should a business look at instead?</h2>
+<p>Start with place. Where does this creator actually post from, and where do the people who respond to them live? Then look at fit: does the creator cover the kind of thing you sell, in a voice your customers would trust? Then look at the work itself: recent posts, real places, real visits, not just polished photos with a location tag added later.</p>
+<p>Our earlier guide on <a href="/magazine/how-to-choose-a-local-creator-for-your-business/">how to choose a local creator for your business</a> walks through that judgment in full. The short version is simple. Place first, fit second, size last. Most businesses run that order backwards, because size is the easiest number to see.</p>
+<h2>How does the search work on Magpie?</h2>
+<p>A business signs up, names its city, and sees creators ranked by local reach there. Not by who has the most followers overall, and not by who paid to be seen first. The ranking starts with the share of the audience that is local, because that is the part of the audience the business can actually earn.</p>
+<p>From there the practical parts stay in one place. Creators set their own rate and keep 97 percent of it. The business sees the rate before it books. Payment runs through the platform, so nobody is chasing an invoice after the post goes up, and the creator is not working on a promise. The case study on our <a href="/labs/magpie/">Magpie page in the Lab</a> lays out how the platform is built and why local reach sits at the center of it.</p>
+<h2>What should you do before you book your first creator?</h2>
+<p>Know the one job you are hiring for. A full room on a slow night, a new product people need to see in a real hand, a service that is easier to trust once a local face has tried it. One job, stated plainly, makes the brief short and the result easy to judge.</p>
+<p>Then keep the offer simple. Tell the creator what to show, when to come, and what a customer should do next. Creators who post about local places for a living do their best work when the business is clear and the visit feels like a real visit, because their audience can tell the difference.</p>
+<p>Finding creators in your own city is not a research project anymore. It is a search, run on the right number. Magpie is live at <a href="https://magpielocal.com">magpielocal.com</a>. If your business sells to people in one city, start with the creators whose audience already lives there.</p>
+"""),
 ]
 
 
